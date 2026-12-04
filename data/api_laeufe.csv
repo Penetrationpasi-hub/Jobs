@@ -23,3 +23,6 @@ datum,quelle,segment,suchbegriff,abfragen,treffer_roh,im_umkreis,neu,kosten_usd,
 2026-12-03,Adzuna,S32,Büroangestellter,1,0,0,0,0.0,fehler: Adzuna hat gerade eine Störung (HTTP 503). Bitte später erneut versuchen.
 2026-12-03,Google Jobs,S32,Büroangestellter,1,1,1,1,0.015,fehler: Google hat für diese Suche keine Stellen geliefert. Bitte einen vollständigen Beruf wie „Immobilienmakler“ und e
 2026-12-03,Apify,S32,Büroangestellter,1,0,0,0,0.0001,teilweise: Apify FAILED
+2026-12-04,Adzuna,S33,Buchhalter,1,0,0,0,0.0,fehler: Adzuna hat gerade eine Störung (HTTP 503). Bitte später erneut versuchen.
+2026-12-04,Google Jobs,S33,Buchhalter,5,44,38,37,0.075,ok
+2026-12-04,Apify,S33,Buchhalter,1,100,60,60,0.2001,ok
