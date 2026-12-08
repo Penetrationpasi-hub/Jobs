@@ -35,3 +35,6 @@ datum,quelle,segment,suchbegriff,abfragen,treffer_roh,im_umkreis,neu,kosten_usd,
 2026-12-07,Adzuna,S52,Lagerarbeiter,1,0,0,0,0.0,fehler: Adzuna hat gerade eine Störung (HTTP 503). Bitte später erneut versuchen.
 2026-12-07,Google Jobs,S52,Lagerarbeiter,5,44,41,31,0.075,ok
 2026-12-07,Apify,S52,Lagerarbeiter,1,70,11,11,0.1401,ok
+2026-12-08,Adzuna,S53,Reinigungskraft,2,100,92,92,0.0,ok
+2026-12-08,Google Jobs,S53,Reinigungskraft,0,0,0,0,0.0,fehler: TimeoutError
+2026-12-08,Apify,S53,Reinigungskraft,1,100,17,17,0.2001,ok
