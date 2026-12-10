@@ -38,3 +38,6 @@ datum,quelle,segment,suchbegriff,abfragen,treffer_roh,im_umkreis,neu,kosten_usd,
 2026-12-08,Adzuna,S53,Reinigungskraft,2,100,92,92,0.0,ok
 2026-12-08,Google Jobs,S53,Reinigungskraft,0,0,0,0,0.0,fehler: TimeoutError
 2026-12-08,Apify,S53,Reinigungskraft,1,100,17,17,0.2001,ok
+2026-12-09,Adzuna,S11,Landwirt,1,0,0,0,0.0,fehler: Adzuna hat gerade eine Störung (HTTP 503). Bitte später erneut versuchen.
+2026-12-09,Google Jobs,S11,Landwirt,3,24,16,15,0.045,fehler: Google hat für diese Suche keine Stellen geliefert. Bitte einen vollständigen Beruf wie „Immobilienmakler“ und e
+2026-12-09,Apify,S11,Landwirt,1,13,5,5,0.0261,ok
