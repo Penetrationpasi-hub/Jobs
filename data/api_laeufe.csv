@@ -41,3 +41,6 @@ datum,quelle,segment,suchbegriff,abfragen,treffer_roh,im_umkreis,neu,kosten_usd,
 2026-12-09,Adzuna,S11,Landwirt,1,0,0,0,0.0,fehler: Adzuna hat gerade eine Störung (HTTP 503). Bitte später erneut versuchen.
 2026-12-09,Google Jobs,S11,Landwirt,3,24,16,15,0.045,fehler: Google hat für diese Suche keine Stellen geliefert. Bitte einen vollständigen Beruf wie „Immobilienmakler“ und e
 2026-12-09,Apify,S11,Landwirt,1,13,5,5,0.0261,ok
+2026-12-10,Adzuna,S12,Maschinenbediener,1,0,0,0,0.0,fehler: Adzuna hat gerade eine Störung (HTTP 503). Bitte später erneut versuchen.
+2026-12-10,Google Jobs,S12,Maschinenbediener,5,45,37,35,0.075,ok
+2026-12-10,Apify,S12,Maschinenbediener,1,100,15,15,0.2001,ok
