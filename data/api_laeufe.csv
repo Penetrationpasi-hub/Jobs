@@ -44,3 +44,6 @@ datum,quelle,segment,suchbegriff,abfragen,treffer_roh,im_umkreis,neu,kosten_usd,
 2026-12-10,Adzuna,S12,Maschinenbediener,1,0,0,0,0.0,fehler: Adzuna hat gerade eine Störung (HTTP 503). Bitte später erneut versuchen.
 2026-12-10,Google Jobs,S12,Maschinenbediener,5,45,37,35,0.075,ok
 2026-12-10,Apify,S12,Maschinenbediener,1,100,15,15,0.2001,ok
+2026-12-11,Adzuna,S13,Elektroniker,2,100,82,82,0.0,ok
+2026-12-11,Google Jobs,S13,Elektroniker,0,0,0,0,0.0,fehler: Google hat für diese Suche keine Stellen geliefert. Bitte einen vollständigen Beruf wie „Immobilienmakler“ und e
+2026-12-11,Apify,S13,Elektroniker,1,100,33,33,0.2001,ok
