@@ -50,3 +50,6 @@ datum,quelle,segment,suchbegriff,abfragen,treffer_roh,im_umkreis,neu,kosten_usd,
 2026-12-12,Adzuna,S14,Elektriker,1,0,0,0,0.0,fehler: Adzuna hat gerade eine Störung (HTTP 503). Bitte später erneut versuchen.
 2026-12-12,Google Jobs,S14,Elektriker,5,41,36,33,0.075,ok
 2026-12-12,Apify,S14,Elektriker,1,100,45,37,0.2001,ok
+2026-12-13,Adzuna,S21,Bäcker,0,0,0,0,0.0,übersprungen: kein Zugang
+2026-12-13,Apify,S21,Bäcker,0,0,0,0,0.0,fehler: Apify HTTP 401
+2026-12-13,Google Jobs,S21,Bäcker,0,0,0,0,0.0,fehler: TimeoutError
