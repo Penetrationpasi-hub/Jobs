@@ -25,7 +25,7 @@ BA,Aspach bei Backnang,46,innerhalb,16.14
 BA,Asperg,237,innerhalb,15.55
 BA,Auenwald,31,innerhalb,17.5
 BA,Bachhagel,14,ausserhalb,76.93
-BA,Backnang,1344,innerhalb,15.54
+BA,Backnang,1345,innerhalb,15.54
 BA,Bad Boll,4,innerhalb,30.23
 BA,Bad Ditzenbach,2,innerhalb,39.31
 BA,Bad Friedrichshall,54,innerhalb,45.31
@@ -54,7 +54,7 @@ BA,"Bretten, Baden",147,innerhalb,49.95
 BA,Bretzfeld,188,innerhalb,39.6
 BA,Burgstetten,61,innerhalb,11.4
 BA,Böbingen an der Rems,44,innerhalb,44.3
-BA,Böblingen,582,innerhalb,29.88
+BA,Böblingen,584,innerhalb,29.88
 BA,Böhmenkirch,128,innerhalb,48.16
 BA,Bönnigheim,77,innerhalb,28.25
 BA,"Börtlingen, Kreis Göppingen",8,innerhalb,24.7
@@ -63,7 +63,7 @@ BA,Bühlerzell,19,innerhalb,48.07
 BA,Calw,66,innerhalb,44.22
 BA,Cleebronn,105,innerhalb,31.23
 BA,Crailsheim,5,ausserhalb,64.55
-BA,Deckenpfronn,28,innerhalb,41.33
+BA,Deckenpfronn,29,innerhalb,41.33
 BA,Deggingen,4,innerhalb,39.45
 BA,Deizisau,116,innerhalb,14.31
 BA,"Denkendorf, Württemberg",210,innerhalb,15.22
@@ -72,10 +72,10 @@ BA,Dettingen an der Erms,29,innerhalb,33.6
 BA,Dettingen unter Teck,68,innerhalb,25.91
 BA,Dinkelsbühl,152,ausserhalb,77.87
 BA,Dischingen,72,ausserhalb,78.37
-BA,Ditzingen,586,innerhalb,18.27
+BA,Ditzingen,589,innerhalb,18.27
 BA,Donzdorf,146,innerhalb,39.74
 BA,Durlangen,7,innerhalb,35.23
-BA,Dußlingen,28,innerhalb,46.28
+BA,Dußlingen,29,innerhalb,46.28
 BA,Eberdingen,65,innerhalb,26.23
 BA,Ebersbach an der Fils,190,innerhalb,19.95
 BA,"Eberstadt, Württemberg",1,innerhalb,38.69
@@ -84,7 +84,7 @@ BA,"Ehningen, Kreis Böblingen",8,innerhalb,33.61
 BA,"Eisingen, Baden",10,innerhalb,49.27
 BA,Eislingen/Fils,48,innerhalb,32.09
 BA,"Ellenberg, Württemberg",1,ausserhalb,68.89
-BA,"Ellhofen, Württemberg",66,innerhalb,34.95
+BA,"Ellhofen, Württemberg",69,innerhalb,34.95
 BA,Ellwangen (Jagst),825,ausserhalb,62.95
 BA,Engelsbrand,5,innerhalb,48.78
 BA,Eningen unter Achalm,29,innerhalb,38.64
@@ -94,7 +94,7 @@ BA,Erligheim,27,innerhalb,26.52
 BA,Eschach bei Schwäbisch Gmünd,35,innerhalb,43.92
 BA,"Eschenbach, Württemberg",1,innerhalb,32.76
 BA,"Essingen, Württemberg",166,ausserhalb,52.14
-BA,Esslingen am Neckar,2649,innerhalb,11.15
+BA,Esslingen am Neckar,2651,innerhalb,11.15
 BA,Ettenheim,1,ausserhalb,127.86
 BA,"Fellbach, Württemberg",1116,innerhalb,3.8
 BA,Fichtenau,82,ausserhalb,70.72
@@ -129,18 +129,18 @@ BA,Gschwend bei Gaildorf,44,innerhalb,33.25
 BA,Gärtringen,25,innerhalb,37.13
 BA,Gäufelden,7,innerhalb,48.28
 BA,"Göggingen, Württemberg",13,innerhalb,41.66
-BA,Göppingen,594,innerhalb,29.7
+BA,Göppingen,595,innerhalb,29.7
 BA,Göppingen-Voralb,76,innerhalb,29.7
 BA,Güglingen,36,innerhalb,34.72
 BA,Hardthausen am Kocher,18,innerhalb,47.69
 BA,"Hattenhofen, Württemberg",20,innerhalb,26.43
 BA,Heidenheim an der Brenz,1767,ausserhalb,62.85
-BA,"Heilbronn, Neckar",626,innerhalb,37.5
+BA,"Heilbronn, Neckar",628,innerhalb,37.5
 BA,Heimsheim,22,innerhalb,33.0
 BA,"Hemmingen, Württemberg",118,innerhalb,21.06
 BA,Herbrechtingen,337,ausserhalb,67.26
 BA,Hermaringen,34,ausserhalb,74.12
-BA,Herrenberg im Gäu,100,innerhalb,42.25
+BA,Herrenberg im Gäu,101,innerhalb,42.25
 BA,Hessigheim,2,innerhalb,20.34
 BA,"Heubach, Württemberg",179,innerhalb,45.42
 BA,"Heuchlingen, Lein",8,innerhalb,45.97
@@ -184,9 +184,9 @@ BA,Leinfelden-Echterdingen,667,innerhalb,18.83
 BA,Leingarten,88,innerhalb,37.83
 BA,Leinzell,3,innerhalb,41.11
 BA,"Lenningen, Württemberg",6,innerhalb,32.42
-BA,"Leonberg, Württemberg",512,innerhalb,22.24
+BA,"Leonberg, Württemberg",514,innerhalb,22.24
 BA,"Leutenbach, Württemberg",96,innerhalb,8.32
-BA,"Lichtenstein, Württemberg",14,innerhalb,43.93
+BA,"Lichtenstein, Württemberg",15,innerhalb,43.93
 BA,"Lichtenwald, Württemberg",16,innerhalb,15.28
 BA,"Lorch, Württemberg",251,innerhalb,27.72
 BA,"Ludwigsburg, Württemberg",2993,innerhalb,13.15
@@ -195,7 +195,7 @@ BA,"Löwenstein, Württemberg",75,innerhalb,29.63
 BA,Magstadt,85,innerhalb,27.41
 BA,Maihingen,1,ausserhalb,87.1
 BA,Mainhardt,62,innerhalb,32.27
-BA,Marbach am Neckar,260,innerhalb,15.33
+BA,Marbach am Neckar,261,innerhalb,15.33
 BA,Markgröningen,222,innerhalb,19.04
 BA,Marktoffingen,4,ausserhalb,85.05
 BA,Massenbachhausen,5,innerhalb,43.27
@@ -241,21 +241,21 @@ BA,Oberderdingen,45,innerhalb,45.58
 BA,Obere Rauhmühle,2,unklar,
 BA,Oberkochen,1266,ausserhalb,58.02
 BA,Oberriexingen,5,innerhalb,23.61
-BA,Oberrot bei Gaildorf,97,innerhalb,32.66
+BA,Oberrot bei Gaildorf,98,innerhalb,32.66
 BA,Obersontheim,396,innerhalb,49.33
 BA,Oberstenfeld,74,innerhalb,21.54
 BA,Obersulm,218,innerhalb,34.06
 BA,Oedheim,1,innerhalb,45.59
 BA,"Offenau, Württemberg",7,innerhalb,47.35
 BA,Ohmden,2,innerhalb,25.85
-BA,Oppenweiler,82,innerhalb,19.68
+BA,Oppenweiler,83,innerhalb,19.68
 BA,Ostelsheim,7,innerhalb,36.28
 BA,Ostfildern,400,innerhalb,12.7
 BA,"Ottenbach, Württemberg",2,innerhalb,33.4
 BA,"Owen, Teck",5,innerhalb,28.95
 BA,"Pfaffenhofen, Württemberg",6,innerhalb,35.8
 BA,Pfedelbach,166,innerhalb,40.83
-BA,Pforzheim,667,innerhalb,47.91
+BA,Pforzheim,674,innerhalb,47.91
 BA,Pfullingen,35,innerhalb,41.41
 BA,Pleidelsheim,134,innerhalb,16.35
 BA,Pliezhausen,27,innerhalb,31.4
@@ -267,7 +267,7 @@ BA,Reichenbach an der Fils,99,innerhalb,17.39
 BA,Reimlingen,3,ausserhalb,87.89
 BA,Remseck am Neckar,295,innerhalb,6.24
 BA,Remshalden,253,innerhalb,8.1
-BA,Renningen,198,innerhalb,28.53
+BA,Renningen,199,innerhalb,28.53
 BA,Reutlingen,341,innerhalb,39.72
 BA,Riederich,40,innerhalb,30.46
 BA,Riesbürg,27,ausserhalb,81.76
@@ -286,7 +286,7 @@ BA,"Schlierbach, Württemberg",73,innerhalb,23.03
 BA,"Schorndorf, Württemberg",892,innerhalb,15.72
 BA,Schurrenhof,3,unklar,
 BA,"Schwaigern, Württemberg",43,innerhalb,39.63
-BA,Schwaikheim,148,innerhalb,5.55
+BA,Schwaikheim,149,innerhalb,5.55
 BA,Schwieberdingen,99,innerhalb,18.37
 BA,Schwäbisch Gmünd,1228,innerhalb,37.08
 BA,Schwäbisch Hall,358,innerhalb,43.75
@@ -303,7 +303,7 @@ BA,Steinheim an der Murr,101,innerhalb,14.82
 BA,Steinächle,1,unklar,
 BA,Sternenfels,45,innerhalb,41.83
 BA,Stimpfach,186,ausserhalb,62.15
-BA,Stuttgart,17681,innerhalb,15.34
+BA,Stuttgart,17685,innerhalb,15.34
 BA,Stödtlen,6,ausserhalb,74.25
 BA,Sulzbach an der Murr,141,innerhalb,23.25
 BA,Sulzbach-Laufen,78,innerhalb,41.77
@@ -316,7 +316,7 @@ BA,"Tannhausen bei Ellwangen, Jagst",7,ausserhalb,78.08
 BA,Tiefenbronn,4,innerhalb,37.72
 BA,Traubenmühle,3,unklar,
 BA,Täferrot,2,innerhalb,38.24
-BA,Tübingen,297,innerhalb,40.7
+BA,Tübingen,303,innerhalb,40.7
 BA,Uhingen,122,innerhalb,24.31
 BA,Untereisesheim,4,innerhalb,42.93
 BA,Unterensingen,62,innerhalb,20.02
@@ -324,7 +324,7 @@ BA,Untergruppenbach,77,innerhalb,28.73
 BA,Untermünkheim,5,innerhalb,46.84
 BA,Unterschneidheim,15,ausserhalb,77.61
 BA,"Urbach, Rems",261,innerhalb,19.15
-BA,Vaihingen an der Enz,217,innerhalb,28.45
+BA,Vaihingen an der Enz,218,innerhalb,28.45
 BA,Vellberg,1,innerhalb,49.72
 BA,"Waiblingen, Rems",1538,innerhalb,0.5
 BA,Walddorfhäslach,2,innerhalb,29.03
@@ -410,50 +410,63 @@ Karriereseite,70174 Stuttgart Baden-Württemberg DE / 70569 Stuttgart Baden-Wür
 Karriereseite,70174 Stuttgart Deutschland,19,innerhalb,12.18
 Karriereseite,70174 Stuttgart Stuttgart-Nord BW DE,1,innerhalb,12.18
 Karriereseite,70174 Stuttgart/Mitte Bade DE,1,innerhalb,12.18
+Karriereseite,70176 Stuttgart,7,innerhalb,13.2
 Karriereseite,70176 Stuttgart Baden-Württemberg DE,10,innerhalb,13.2
+Karriereseite,70178 Stuttgart,2,innerhalb,13.25
 Karriereseite,70178 Stuttgart BW DE,1,innerhalb,13.25
 Karriereseite,70178 Stuttgart DE,31,innerhalb,13.25
+Karriereseite,70180 Stuttgart,3,innerhalb,13.25
 Karriereseite,70180 Stuttgart BW DE,1,innerhalb,13.25
 Karriereseite,70180 Stuttgart Deutschland,4,innerhalb,13.25
+Karriereseite,70180 Stuttgart-Mitte,1,innerhalb,13.25
 Karriereseite,70180 Süd Deutschland,2,innerhalb,13.25
+Karriereseite,70182 Stuttgart,1,innerhalb,12.18
 Karriereseite,70182 Stuttgart Baden-Württemberg DE,3,innerhalb,12.18
 Karriereseite,70182 Stuttgart DE,16,innerhalb,12.18
 Karriereseite,70184 Stuttgart Baden-Württemberg DE,8,innerhalb,13.25
-Karriereseite,70188 Stuttgart DE,2,innerhalb,12.18
+Karriereseite,70188 Stuttgart,4,innerhalb,12.18
+Karriereseite,70188 Stuttgart DE,3,innerhalb,12.18
 Karriereseite,70188 Stuttgart Deutschland,4,innerhalb,12.18
 Karriereseite,70188 Stuttgart Stuttgart-Ost BW DE,1,innerhalb,12.18
 Karriereseite,70188 Stuttgart/Ost Bade DE,5,innerhalb,12.18
 Karriereseite,70190 Stuttgart Baden-Württemberg DE,1,innerhalb,12.18
 Karriereseite,70190 Stuttgart Stuttgart-Mitte BW DE,1,innerhalb,12.18
 Karriereseite,70190 Stuttgart/Ost Bade DE,3,innerhalb,12.18
+Karriereseite,70191 Stuttgart,1,innerhalb,12.18
 Karriereseite,70191 Stuttgart Baden-Württemberg DE,5,innerhalb,12.18
 Karriereseite,70191 Stuttgart DE,10,innerhalb,12.18
 Karriereseite,70192 Stuttgart DE,5,innerhalb,12.18
 Karriereseite,70193 Stuttgart DE,12,innerhalb,13.21
 Karriereseite,70193 Stuttgart Deutschland,15,innerhalb,13.21
 Karriereseite,70195 Stuttgart DE,16,innerhalb,14.99
+Karriereseite,70197 Stuttgart,2,innerhalb,14.29
 Karriereseite,70197 Stuttgart BW DE,3,innerhalb,14.29
 Karriereseite,70197 Stuttgart Bade DE,2,innerhalb,14.29
 Karriereseite,70197 Stuttgart Baden-Württemberg DE,1,innerhalb,14.29
 Karriereseite,70197 Stuttgart DE,9,innerhalb,14.29
 Karriereseite,70197 Stuttgart Stuttgart-West BW DE,1,innerhalb,14.29
+Karriereseite,70199 Stuttgart,39,innerhalb,14.66
 Karriereseite,70199 Stuttgart Baden-Württemberg DE,2,innerhalb,14.66
 Karriereseite,70199 Stuttgart Baden-Württemberg Deutschland,3,innerhalb,14.66
 Karriereseite,70327 Stuttgart Baden-Württemberg DE,4,innerhalb,12.18
-Karriereseite,70327 Stuttgart DE,9,innerhalb,12.18
+Karriereseite,70327 Stuttgart DE,55,innerhalb,12.18
 Karriereseite,70327 Stuttgart Deutschland,2,innerhalb,12.18
 Karriereseite,70327 Stuttgart Wangen BW DE,1,innerhalb,12.18
+Karriereseite,70329 Stuttgart,3,innerhalb,12.18
 Karriereseite,70329 Stuttgart BW DE,1,innerhalb,12.18
 Karriereseite,70329 Stuttgart Baden-Württemberg DE,2,innerhalb,12.18
-Karriereseite,70329 Stuttgart DE,17,innerhalb,12.18
+Karriereseite,70329 Stuttgart DE,18,innerhalb,12.18
 Karriereseite,70329 Stuttgart Deutschland,2,innerhalb,12.18
+Karriereseite,70372 Stuttgart,2,innerhalb,8.06
 Karriereseite,70372 Stuttgart Baden-Württemberg DE,1,innerhalb,8.06
 Karriereseite,70372 Stuttgart Baden-Württemberg Deutschland,3,innerhalb,8.06
-Karriereseite,70372 Stuttgart DE,40,innerhalb,8.06
+Karriereseite,70372 Stuttgart DE,54,innerhalb,8.06
 Karriereseite,70372 Stuttgart Deutschland,12,innerhalb,8.06
+Karriereseite,70374 Stuttgart,2,innerhalb,12.18
 Karriereseite,70374 Stuttgart Baden-Württemberg DE,6,innerhalb,12.18
 Karriereseite,70374 Stuttgart/Bad Cannstatt Bade DE,3,innerhalb,12.18
 Karriereseite,70376 Eislingen BW DE,2,innerhalb,12.18
+Karriereseite,70376 Stuttgart,2,innerhalb,12.18
 Karriereseite,70376 Stuttgart BW DE,1,innerhalb,12.18
 Karriereseite,70376 Stuttgart Bade DE,2,innerhalb,12.18
 Karriereseite,70376 Stuttgart Baden-Württemberg DE,100,innerhalb,12.18
@@ -464,28 +477,35 @@ Karriereseite,70378 Stuttgart BW DE,2,innerhalb,6.56
 Karriereseite,70378 Stuttgart Baden-Württemberg DE,5,innerhalb,6.56
 Karriereseite,70378 Stuttgart DE,6,innerhalb,6.56
 Karriereseite,70378 Stuttgart Deutschland,6,innerhalb,6.56
+Karriereseite,70378 Stuttgart-Neugereut,2,innerhalb,6.56
+Karriereseite,70435 Stuttgart,2,innerhalb,12.18
 Karriereseite,70435 Stuttgart Baden-Württemberg DE,1,innerhalb,12.18
 Karriereseite,70435 Stuttgart DE,9,innerhalb,12.18
 Karriereseite,70435 Stuttgart Deutschland,2,innerhalb,12.18
 Karriereseite,70435 Stuttgart-Zuffenhausen DE,4,innerhalb,12.18
+Karriereseite,70437 Stuttgart,5,innerhalb,12.18
 Karriereseite,70437 Stuttgart Baden-Württemberg DE,1,innerhalb,12.18
 Karriereseite,70437 Stuttgart Rot BW DE,2,innerhalb,12.18
 Karriereseite,70469 Feuerbach Deutschland,2,innerhalb,12.18
+Karriereseite,70469 Stuttgart,2,innerhalb,12.18
 Karriereseite,70469 Stuttgart Baden-Württemberg DE,2,innerhalb,12.18
-Karriereseite,70469 Stuttgart DE,6,innerhalb,12.18
+Karriereseite,70469 Stuttgart DE,7,innerhalb,12.18
 Karriereseite,70469 Stuttgart Deutschland,2,innerhalb,12.18
 Karriereseite,70469 Stuttgart Feuerbach BW DE,1,innerhalb,12.18
+Karriereseite,70469 Stuttgart-Feuerbach,1,innerhalb,12.18
 Karriereseite,70469 Stuttgart-Feuerbach DE,1,innerhalb,12.18
+Karriereseite,70469 Stuttgart-Feuerbach Germany,13,innerhalb,12.18
 Karriereseite,70499 Stuttgart Baden-Württemberg DE,3,innerhalb,17.2
 Karriereseite,70499 Stuttgart DE,16,innerhalb,17.2
 Karriereseite,70499 Stuttgart Deutschland,8,innerhalb,17.2
 Karriereseite,70499 Stuttgart Giebel BW DE,2,innerhalb,17.2
 Karriereseite,70499 Stuttgart Weilimdorf BW DE,3,innerhalb,17.2
+Karriereseite,70499 Stuttgart-Weilimdorf Germany,2,innerhalb,17.2
 Karriereseite,70499 Stuttgart/Weilimdorf Bade DE,1,innerhalb,17.2
-Karriereseite,70563 Stuttgart DE,15,innerhalb,19.38
+Karriereseite,70563 Stuttgart DE,17,innerhalb,19.38
 Karriereseite,70565 Stuttgart BW DE,2,innerhalb,20.05
 Karriereseite,70565 Stuttgart Baden-Württemberg DE,2,innerhalb,20.05
-Karriereseite,70565 Stuttgart DE,13,innerhalb,20.05
+Karriereseite,70565 Stuttgart DE,77,innerhalb,20.05
 Karriereseite,70565 Stuttgart Deutschland,4,innerhalb,20.05
 Karriereseite,70565 Stuttgart-Vaihingen BW DE,1,innerhalb,20.05
 Karriereseite,70565 Stuttgart/Vaihingen Bade DE,2,innerhalb,20.05
@@ -495,7 +515,7 @@ Karriereseite,70567 Stuttgart DE,22,innerhalb,17.19
 Karriereseite,70567 Stuttgart Möhringen BW DE,1,innerhalb,17.19
 Karriereseite,70569 Stuttgart Baden-Württemberg DE,1,innerhalb,19.57
 Karriereseite,70569 Stuttgart Deutschland,4,innerhalb,19.57
-Karriereseite,70597 Stuttgart Baden-Württemberg DE,1,innerhalb,17.24
+Karriereseite,70597 Stuttgart Baden-Württemberg DE,2,innerhalb,17.24
 Karriereseite,70597 Stuttgart DE,6,innerhalb,17.24
 Karriereseite,70597 Stuttgart Degerloch BW DE,1,innerhalb,17.24
 Karriereseite,70597 Stuttgart Deutschland,3,innerhalb,17.24
@@ -506,7 +526,7 @@ Karriereseite,70619 Stuttgart DE,4,innerhalb,13.11
 Karriereseite,70619 Stuttgart-Riedenberg DE,5,innerhalb,13.11
 Karriereseite,70619 Stuttgart-Sillenbuch DE,7,innerhalb,13.11
 Karriereseite,70619 Stuttgart/Heumaden Bade DE,3,innerhalb,13.11
-Karriereseite,70734 Fellbach,6,innerhalb,3.8
+Karriereseite,70734 Fellbach,8,innerhalb,3.8
 Karriereseite,70734 Fellbach BW DE,1,innerhalb,3.8
 Karriereseite,70734 Fellbach Baden-Württemberg DE,10,innerhalb,3.8
 Karriereseite,70734 Fellbach Deutschland,10,innerhalb,3.8
@@ -526,15 +546,17 @@ Karriereseite,70771 Leinfelden-Echterdingen Bade DE,7,innerhalb,18.83
 Karriereseite,70771 Leinfelden-Echterdingen Baden-Württemberg DE,4,innerhalb,18.83
 Karriereseite,70771 Leinfelden-Echterdingen DE,43,innerhalb,18.83
 Karriereseite,70771 Leinfelden-Echterdingen Deutschland,10,innerhalb,18.83
+Karriereseite,70771 Leinfelden-Echterdingen Germany,1,innerhalb,18.83
 Karriereseite,70794 Filderstadt,8,innerhalb,20.73
 Karriereseite,70794 Filderstadt / Bonlanden Bade DE,2,innerhalb,20.73
 Karriereseite,70794 Filderstadt BW DE,6,innerhalb,20.73
 Karriereseite,70794 Filderstadt Baden-Württemberg DE,17,innerhalb,20.73
 Karriereseite,70794 Filderstadt DE,29,innerhalb,20.73
 Karriereseite,70794 Filderstadt Deutschland,1,innerhalb,20.73
+Karriereseite,70794 Filderstadt-Bernhausen,2,innerhalb,20.73
 Karriereseite,70794 Filderstadt/Bernhausen Bade DE,3,innerhalb,20.73
 Karriereseite,70794 Filderstadt/Plattenhardt Bade DE,2,innerhalb,20.73
-Karriereseite,70806 Kornwestheim,21,innerhalb,10.1
+Karriereseite,70806 Kornwestheim,25,innerhalb,10.1
 Karriereseite,70806 Kornwestheim / Pattonville Bade DE,2,innerhalb,10.1
 Karriereseite,70806 Kornwestheim BW DE,7,innerhalb,10.1
 Karriereseite,70806 Kornwestheim Bade DE,5,innerhalb,10.1
@@ -576,24 +598,25 @@ Karriereseite,71032 Böblingen,15,innerhalb,27.9
 Karriereseite,71032 Böblingen BW DE,3,innerhalb,27.9
 Karriereseite,71032 Böblingen Bade DE,3,innerhalb,27.9
 Karriereseite,71032 Böblingen Baden-Württemberg DE,1,innerhalb,27.9
-Karriereseite,71032 Böblingen DE,9,innerhalb,27.9
+Karriereseite,71032 Böblingen DE,21,innerhalb,27.9
 Karriereseite,71032 Böblingen Deutschland,6,innerhalb,27.9
 Karriereseite,71032 Böblingen/Ost Bade DE,3,innerhalb,27.9
+Karriereseite,71034 Böblingen,2,innerhalb,29.88
 Karriereseite,71034 Böblingen / Flugfeld Bade DE,4,innerhalb,29.88
 Karriereseite,71034 Böblingen BW DE,11,innerhalb,29.88
 Karriereseite,71034 Böblingen Baden-Württemberg DE,52,innerhalb,29.88
-Karriereseite,71034 Böblingen DE,8,innerhalb,29.88
+Karriereseite,71034 Böblingen DE,18,innerhalb,29.88
 Karriereseite,71034 Böblingen Deutschland,14,innerhalb,29.88
 Karriereseite,71034 Böblingen-Dagersheim DE,4,innerhalb,29.88
 Karriereseite,71034 Böblingen-Hulb DE,10,innerhalb,29.88
 Karriereseite,71063 Sindelfingen,14,innerhalb,27.0
 Karriereseite,71063 Sindelfingen BW DE,1,innerhalb,27.0
 Karriereseite,71063 Sindelfingen Baden-Württemberg DE,2,innerhalb,27.0
-Karriereseite,71063 Sindelfingen DE,35,innerhalb,27.0
+Karriereseite,71063 Sindelfingen DE,164,innerhalb,27.0
 Karriereseite,71063 Sindelfingen Deutschland,4,innerhalb,27.0
 Karriereseite,71065 Sindelfingen,13,innerhalb,25.98
 Karriereseite,71065 Sindelfingen Baden-Württemberg DE,4,innerhalb,25.98
-Karriereseite,71065 Sindelfingen DE,14,innerhalb,25.98
+Karriereseite,71065 Sindelfingen DE,28,innerhalb,25.98
 Karriereseite,71065 Sindelfingen Deutschland,6,innerhalb,25.98
 Karriereseite,71069 Sindeflingen BW DE,1,innerhalb,28.54
 Karriereseite,71069 Sindelfingen -Darmsheim DE,2,innerhalb,28.54
@@ -646,7 +669,7 @@ Karriereseite,71229 Leonberg,11,innerhalb,22.24
 Karriereseite,71229 Leonberg BW DE,14,innerhalb,22.24
 Karriereseite,71229 Leonberg Bade DE,2,innerhalb,22.24
 Karriereseite,71229 Leonberg Baden-Württemberg DE,4,innerhalb,22.24
-Karriereseite,71229 Leonberg DE,25,innerhalb,22.24
+Karriereseite,71229 Leonberg DE,26,innerhalb,22.24
 Karriereseite,"71229 Leonberg, Württemberg Deutschland",2,innerhalb,22.24
 Karriereseite,71229 Renningen BW DE,4,innerhalb,22.24
 Karriereseite,71254 Ditzingen,5,innerhalb,18.27
@@ -659,7 +682,7 @@ Karriereseite,71263 Altbach BW DE,1,innerhalb,33.85
 Karriereseite,71263 Weil der Stadt,1,innerhalb,33.85
 Karriereseite,71263 Weil der Stadt DE,14,innerhalb,33.85
 Karriereseite,71263 Weil der Stadt Deutschland,6,innerhalb,33.85
-Karriereseite,71272 Renningen,15,innerhalb,28.53
+Karriereseite,71272 Renningen,18,innerhalb,28.53
 Karriereseite,71272 Renningen DE,8,innerhalb,28.53
 Karriereseite,71272 Renningen Deutschland,9,innerhalb,28.53
 Karriereseite,71277 Rutesheim,1,innerhalb,27.3
@@ -672,6 +695,7 @@ Karriereseite,71287 Weissach BW DE,1,innerhalb,28.45
 Karriereseite,71287 Weissach Baden-Württemberg DE,2,innerhalb,28.45
 Karriereseite,71287 Weissach DE,8,innerhalb,28.45
 Karriereseite,71292 Friolzheim BW DE,1,innerhalb,35.36
+Karriereseite,71296 Heimsheim,5,innerhalb,33.0
 Karriereseite,71296 Heimsheim BW DE,1,innerhalb,33.0
 Karriereseite,71296 Heimsheim Baden-Württemberg DE,5,innerhalb,33.0
 Karriereseite,71296 Heimsheim DE,12,innerhalb,33.0
@@ -681,6 +705,7 @@ Karriereseite,71299 Wimsheim BW DE,1,innerhalb,35.41
 Karriereseite,71299 Wimsheim Baden-Württemberg DE,1,innerhalb,35.41
 Karriereseite,71299 Wimsheim DE,1,innerhalb,35.41
 Karriereseite,71332 Schorndorf BW DE,1,innerhalb,0.5
+Karriereseite,71332 Stuttgart/Bietigheim Germany,1,innerhalb,0.5
 Karriereseite,71332 Stuttgarter Str. 83 BW DE,1,innerhalb,0.5
 Karriereseite,71332 Waiblingen / Kernstadt-Süd Bade DE,2,innerhalb,0.5
 Karriereseite,71332 Waiblingen BW DE,1,innerhalb,0.5
@@ -757,6 +782,7 @@ Karriereseite,71540 Murrhardt BW DE,8,innerhalb,24.92
 Karriereseite,71540 Murrhardt Bade DE,1,innerhalb,24.92
 Karriereseite,71540 Murrhardt Baden-Württemberg DE,7,innerhalb,24.92
 Karriereseite,71540 Murrhardt DE,12,innerhalb,24.92
+Karriereseite,71540 Murrhardt Germany,1,innerhalb,24.92
 Karriereseite,71543 Wüstenrot,3,innerhalb,29.56
 Karriereseite,71543 Wüstenrot BW DE,4,innerhalb,29.56
 Karriereseite,71543 Wüstenrot Bade DE,2,innerhalb,29.56
@@ -775,7 +801,7 @@ Karriereseite,71560 Sulzbach an der Murr Baden-Württemberg DE,3,innerhalb,23.25
 Karriereseite,71560 Sulzbach/Murr BW DE,2,innerhalb,23.25
 Karriereseite,71563 Affalterbach,1,innerhalb,10.05
 Karriereseite,71563 Affalterbach Baden-Württemberg DE,3,innerhalb,10.05
-Karriereseite,71563 Affalterbach DE,21,innerhalb,10.05
+Karriereseite,71563 Affalterbach DE,26,innerhalb,10.05
 Karriereseite,71566 Althütte,2,innerhalb,20.71
 Karriereseite,71566 Althütte Deutschland,2,innerhalb,20.71
 Karriereseite,71570 Oppenweiler,4,innerhalb,19.68
@@ -851,6 +877,7 @@ Karriereseite,71701 Schwieberdingen BW DE,1,innerhalb,18.37
 Karriereseite,71701 Schwieberdingen Bade DE,1,innerhalb,18.37
 Karriereseite,71701 Schwieberdingen Baden-Württemberg DE,1,innerhalb,18.37
 Karriereseite,71701 Schwieberdingen DE,5,innerhalb,18.37
+Karriereseite,71701 Schwieberdingen Germany,4,innerhalb,18.37
 Karriereseite,71706 Markgrönigen BW DE,1,innerhalb,19.04
 Karriereseite,71706 Markgröningen,7,innerhalb,19.04
 Karriereseite,71706 Markgröningen Bade DE,1,innerhalb,19.04
@@ -941,7 +968,7 @@ Karriereseite,72581 Dettingen an der Erms Baden-Württemberg DE,1,innerhalb,33.6
 Karriereseite,72585 Riederich,1,innerhalb,30.46
 Karriereseite,72585 Riederich BW DE,1,innerhalb,30.46
 Karriereseite,72589 Westerheim Baden-Württemberg DE,1,innerhalb,41.9
-Karriereseite,72622 Nürtingen,28,innerhalb,23.07
+Karriereseite,72622 Nürtingen,29,innerhalb,23.07
 Karriereseite,72622 Nürtingen BW DE,1,innerhalb,23.07
 Karriereseite,72622 Nürtingen Baden-Württemberg DE,26,innerhalb,23.07
 Karriereseite,72622 Nürtingen Baden-Württemberg DE / 72 Nürtingen Baden-Württemberg DE,1,innerhalb,23.07
@@ -980,6 +1007,7 @@ Karriereseite,72667 Schlaitdorf,1,innerhalb,26.28
 Karriereseite,72669 Unterensingen,1,innerhalb,20.02
 Karriereseite,72669 Unterensingen BW DE,2,innerhalb,20.02
 Karriereseite,72669 Unterensingen Baden-Württemberg DE,5,innerhalb,20.02
+Karriereseite,72760 Reutlingen,1,innerhalb,36.85
 Karriereseite,72760 Reutlingen Bade DE,2,innerhalb,36.85
 Karriereseite,72760 Reutlingen Baden-Württemberg DE,3,innerhalb,36.85
 Karriereseite,72760 Reutlingen DE,19,innerhalb,36.85
@@ -990,6 +1018,7 @@ Karriereseite,72762 Reutlingen (Kundenstandort Bos BW DE,1,innerhalb,39.72
 Karriereseite,72762 Reutlingen BW DE,2,innerhalb,39.72
 Karriereseite,72762 Reutlingen Baden-Württemberg DE,5,innerhalb,39.72
 Karriereseite,72762 Reutlingen DE,8,innerhalb,39.72
+Karriereseite,72762 Reutlingen Germany,6,innerhalb,39.72
 Karriereseite,72762 Reutlingen/Hohbuch Bade DE,3,innerhalb,39.72
 Karriereseite,72762 Reutlingen/Ringelbach Bade DE,2,innerhalb,39.72
 Karriereseite,72762 reutlingen BW DE,1,innerhalb,39.72
@@ -1000,9 +1029,10 @@ Karriereseite,72764 Reutlingen DE,1,innerhalb,38.49
 Karriereseite,72766 Reutlingen BW DE,2,innerhalb,36.39
 Karriereseite,72766 Reutlingen Baden-Württemberg DE,1,innerhalb,36.39
 Karriereseite,72766 Reutlingen Mittelstadt BW DE,1,innerhalb,36.39
+Karriereseite,72770 Reutlingen,1,innerhalb,39.18
 Karriereseite,72770 Reutlingen BW DE,2,innerhalb,39.18
 Karriereseite,72770 Reutlingen Baden-Württemberg DE,2,innerhalb,39.18
-Karriereseite,72770 Reutlingen DE,11,innerhalb,39.18
+Karriereseite,72770 Reutlingen DE,12,innerhalb,39.18
 Karriereseite,72793 Pfullingen BW DE,1,innerhalb,41.41
 Karriereseite,72793 Pfullingen Baden-Württemberg DE,4,innerhalb,41.41
 Karriereseite,72793 Pfullingen DE,16,innerhalb,41.41
@@ -1040,6 +1070,7 @@ Karriereseite,73054 Eislingen BW DE,1,innerhalb,32.09
 Karriereseite,73054 Eislingen Bade DE,2,innerhalb,32.09
 Karriereseite,73054 Eislingen DE,4,innerhalb,32.09
 Karriereseite,73054 Eislingen Deutschland,1,innerhalb,32.09
+Karriereseite,"73054 Eislingen, Fils",4,innerhalb,32.09
 Karriereseite,73054 Eislingen/Fils,2,innerhalb,32.09
 Karriereseite,73054 Eislingen/Fils BW DE,1,innerhalb,32.09
 Karriereseite,73054 Eislingen/Fils Baden-Württemberg DE,1,innerhalb,32.09
@@ -1098,6 +1129,7 @@ Karriereseite,73240 Wendlingen am Neckar Baden-Württemberg DE,7,innerhalb,18.45
 Karriereseite,73249 Wernau,7,innerhalb,17.1
 Karriereseite,73249 Wernau BW DE,1,innerhalb,17.1
 Karriereseite,73249 Wernau DE,6,innerhalb,17.1
+Karriereseite,73249 Wernau Germany,2,innerhalb,17.1
 Karriereseite,73252 Lenningen,2,innerhalb,32.42
 Karriereseite,73252 Mönchengladbach BW DE,1,innerhalb,32.42
 Karriereseite,73257 Köngen,10,innerhalb,16.98
@@ -1140,8 +1172,10 @@ Karriereseite,73525 Großdeinbach BW DE,1,innerhalb,35.52
 Karriereseite,73525 Schwäbisch Gmünd,46,innerhalb,35.52
 Karriereseite,73525 Schwäbisch Gmünd BW DE,2,innerhalb,35.52
 Karriereseite,73525 Schwäbisch Gmünd DE,13,innerhalb,35.52
+Karriereseite,73527 Schwäbisch Gmünd,1,innerhalb,38.24
 Karriereseite,73527 Schwäbisch Gmünd DE,5,innerhalb,38.24
-Karriereseite,73529 Schwäbisch Gmünd DE,5,innerhalb,37.08
+Karriereseite,73527 Schwäbisch Gmünd Germany,6,innerhalb,38.24
+Karriereseite,73529 Schwäbisch Gmünd DE,6,innerhalb,37.08
 Karriereseite,73540 Heubach DE,6,innerhalb,45.42
 Karriereseite,73547 Lorch,5,innerhalb,27.72
 Karriereseite,73547 Lorch BW DE,1,innerhalb,27.72
@@ -1152,7 +1186,7 @@ Karriereseite,73547 Lorch Deutschland,2,innerhalb,27.72
 Karriereseite,73550 Bettringen BW DE,1,innerhalb,37.71
 Karriereseite,73550 Waldstetten BW DE,1,innerhalb,37.71
 Karriereseite,73550 Waldstetten DE,5,innerhalb,37.71
-Karriereseite,73553 Alfdorf,4,innerhalb,29.46
+Karriereseite,73553 Alfdorf,8,innerhalb,29.46
 Karriereseite,73553 Alfdorf Bade DE,2,innerhalb,29.46
 Karriereseite,73553 Alfdorf Baden-Württemberg DE,4,innerhalb,29.46
 Karriereseite,73557 Mutlangen,1,innerhalb,35.19
@@ -1223,12 +1257,13 @@ Karriereseite,73728 Frickenhausen BW DE,1,innerhalb,10.37
 Karriereseite,73728 Köngen BW DE,2,innerhalb,10.37
 Karriereseite,73728 Nürtingen BW DE,1,innerhalb,10.37
 Karriereseite,73730 Esslingen BW DE,3,innerhalb,11.15
+Karriereseite,73730 Esslingen Germany,2,innerhalb,11.15
 Karriereseite,73730 Esslingen am Neckar Baden-Württemberg DE,1,innerhalb,11.15
 Karriereseite,73730 Esslingen am Neckar DE,22,innerhalb,11.15
 Karriereseite,73730 Esslingen am Neckar Deutschland,4,innerhalb,11.15
 Karriereseite,73732 Esslingen am Neckar DE,1,innerhalb,7.06
 Karriereseite,73732 Kernen,2,innerhalb,7.06
-Karriereseite,73733 Esslingen am Neckar DE,24,innerhalb,9.24
+Karriereseite,73733 Esslingen am Neckar DE,32,innerhalb,9.24
 Karriereseite,73734 Esslingen BW DE,4,innerhalb,10.8
 Karriereseite,73734 Esslingen am Neckar BW DE,5,innerhalb,10.8
 Karriereseite,73734 Esslingen am Neckar Deutschland,10,innerhalb,10.8
@@ -1262,6 +1297,7 @@ Karriereseite,74072 Heilbronn,46,innerhalb,35.12
 Karriereseite,74072 Heilbronn BW DE,2,innerhalb,35.12
 Karriereseite,74072 Heilbronn Baden-Württemberg DE,1,innerhalb,35.12
 Karriereseite,74072 Heilbronn DE,54,innerhalb,35.12
+Karriereseite,"74072 Heilbronn, Neckar",3,innerhalb,35.12
 Karriereseite,"74072 Heilbronn, Neckar Deutschland",2,innerhalb,35.12
 Karriereseite,74072 Neckarsulm BW DE,2,innerhalb,35.12
 Karriereseite,74074 Heilbronn BW DE,2,innerhalb,33.66
@@ -1271,15 +1307,17 @@ Karriereseite,"74074 Heilbronn, Neckar Deutschland",2,innerhalb,33.66
 Karriereseite,74076 Heilbronn BW DE,2,innerhalb,37.31
 Karriereseite,74076 Heilbronn Bade DE,1,innerhalb,37.31
 Karriereseite,74076 Heilbronn DE,9,innerhalb,37.31
+Karriereseite,"74076 Heilbronn, Neckar",2,innerhalb,37.31
 Karriereseite,"74076 Heilbronn, Neckar Deutschland",8,innerhalb,37.31
 Karriereseite,74078 Heilbronn DE,21,innerhalb,37.5
+Karriereseite,74078 Heilbronn Germany,1,innerhalb,37.5
 Karriereseite,"74078 Heilbronn, Neckar Deutschland",2,innerhalb,37.5
 Karriereseite,74080 Heilbronn BW DE,4,innerhalb,35.17
 Karriereseite,74080 Heilbronn DE,13,innerhalb,35.17
 Karriereseite,74080 Heilbronn/Boeckingen Bade DE,3,innerhalb,35.17
 Karriereseite,74081 Heilbronn DE,6,innerhalb,33.53
 Karriereseite,74167 Neckarsulm DE,131,innerhalb,39.42
-Karriereseite,74172 Neckarsulm,6,innerhalb,40.22
+Karriereseite,74172 Neckarsulm,10,innerhalb,40.22
 Karriereseite,74172 Neckarsulm BW DE,1,innerhalb,40.22
 Karriereseite,74172 Neckarsulm Bade DE,3,innerhalb,40.22
 Karriereseite,74172 Neckarsulm DE,108,innerhalb,40.22
@@ -1289,7 +1327,7 @@ Karriereseite,74177 Bad Friedrichshall DE,14,innerhalb,45.31
 Karriereseite,74182 Obersulm,7,innerhalb,34.06
 Karriereseite,74182 Obersulm BW DE,3,innerhalb,34.06
 Karriereseite,74182 Obersulm DE,4,innerhalb,34.06
-Karriereseite,74189 Weinsberg,9,innerhalb,35.52
+Karriereseite,74189 Weinsberg,10,innerhalb,35.52
 Karriereseite,74189 Weinsberg DE,13,innerhalb,35.52
 Karriereseite,74193 Schwaigern,10,innerhalb,39.63
 Karriereseite,74193 Schwaigern DE,5,innerhalb,39.63
@@ -1311,6 +1349,7 @@ Karriereseite,74226 Nordheim Bade DE,3,innerhalb,33.66
 Karriereseite,74226 Nordheim DE,3,innerhalb,33.66
 Karriereseite,74229 Oedheim BW DE,2,innerhalb,45.59
 Karriereseite,74232 Abstatt,1,innerhalb,26.29
+Karriereseite,74232 Abstatt Germany,5,innerhalb,26.29
 Karriereseite,74239 Lampoldshausen BW DE,1,innerhalb,47.69
 Karriereseite,74243 Langenbrettach,2,innerhalb,43.24
 Karriereseite,74248 Ellhofen DE,8,innerhalb,34.95
@@ -1326,6 +1365,7 @@ Karriereseite,74336 Brackenheim Deutschland,2,innerhalb,32.86
 Karriereseite,74343 Sachsenheim BW DE,1,innerhalb,22.77
 Karriereseite,74343 Sachsenheim Bade DE,2,innerhalb,22.77
 Karriereseite,74343 Sachsenheim DE,2,innerhalb,22.77
+Karriereseite,"74343 Sachsenheim, Württemberg",2,innerhalb,22.77
 Karriereseite,74348 Lauffen DE,4,innerhalb,29.55
 Karriereseite,74348 Lauffen am Neckar,10,innerhalb,29.55
 Karriereseite,74354 Besigheim,7,innerhalb,22.36
@@ -1373,7 +1413,7 @@ Karriereseite,74423 Obersontheim DE,1,innerhalb,49.33
 Karriereseite,74424 Bühlertann,3,innerhalb,49.12
 Karriereseite,74427 Fichtenberg,3,innerhalb,33.58
 Karriereseite,74429 Sulzbach-Laufen,7,innerhalb,41.77
-Karriereseite,74523 Schwäbisch Hall,54,innerhalb,43.75
+Karriereseite,74523 Schwäbisch Hall,55,innerhalb,43.75
 Karriereseite,74523 Schwäbisch Hall BW DE,1,innerhalb,43.75
 Karriereseite,74523 Schwäbisch Hall DE,32,innerhalb,43.75
 Karriereseite,74535 Mainhardt,3,innerhalb,32.27
@@ -1394,7 +1434,7 @@ Karriereseite,74626 Bretzfeld,12,innerhalb,39.6
 Karriereseite,74626 Bretzfeld BW DE,1,innerhalb,39.6
 Karriereseite,74626 Bretzfeld DE,3,innerhalb,39.6
 Karriereseite,74626 Bretzfeld/Rappach Bade DE,3,innerhalb,39.6
-Karriereseite,74629 Pfedelbach,7,innerhalb,40.83
+Karriereseite,74629 Pfedelbach,9,innerhalb,40.83
 Karriereseite,74629 Pfedelbach BW DE,1,innerhalb,40.83
 Karriereseite,74629 Pfedelbach Bade DE,3,innerhalb,40.83
 Karriereseite,74629 Pfedelbach DE,8,innerhalb,40.83
@@ -1541,10 +1581,12 @@ Karriereseite,"Backnang, Baden-Württemberg, deutschlandweit",10,unklar,
 Karriereseite,Backnang-Waldrems,1,innerhalb,15.54
 Karriereseite,Backnang-Waldrems suchen wir,1,innerhalb,15.54
 Karriereseite,Bad Boll,5,innerhalb,30.23
+Karriereseite,Bad Friedrichshall,1,innerhalb,45.31
 Karriereseite,Bad Friedrichshall / Heilbronn,1,innerhalb,45.31
 Karriereseite,"Bad Friedrichshall, 74177, BW",1,innerhalb,45.31
 Karriereseite,Bad Rappenau,11,innerhalb,47.79
 Karriereseite,"Bad Rappenau, 74906, BW",4,innerhalb,47.79
+Karriereseite,Bad Urach,2,innerhalb,38.45
 Karriereseite,"Bad Urach, 72574, BW",1,innerhalb,38.45
 Karriereseite,"Bangalore, Karnataka, IN",1,unklar,
 Karriereseite,"Barcelona, ES, 08908",1,unklar,
@@ -1552,23 +1594,25 @@ Karriereseite,Bayreuth Bayern Deutschland,2,ausserhalb,203.96
 Karriereseite,"Beilstein, 71717, BW",2,innerhalb,23.02
 Karriereseite,"Belgrade, RS",2,unklar,
 Karriereseite,Beringen CH,9,unklar,
-Karriereseite,Besigheim,6,innerhalb,22.36
+Karriereseite,Besigheim,7,innerhalb,22.36
 Karriereseite,Besigheim Baden-Württemberg DE,1,innerhalb,22.36
 Karriereseite,"Besigheim, 74354, BW",1,innerhalb,22.36
-Karriereseite,Bietigheim-Bissingen,33,innerhalb,19.12
+Karriereseite,Bietigheim-Bissingen,34,innerhalb,19.12
 Karriereseite,"Bietigheim-Bissingen, 74321, BW",3,innerhalb,19.12
 Karriereseite,"Bonneuil-sur-Marne, FR, 94865",1,unklar,
 Karriereseite,Brackenheim,3,innerhalb,32.86
 Karriereseite,"Brackenheim, 74336, BW",2,innerhalb,32.86
-Karriereseite,Bretten,2,innerhalb,49.95
+Karriereseite,Bretten,3,innerhalb,49.95
 Karriereseite,"Bretten, 75015, BW",3,innerhalb,49.95
 Karriereseite,"Budapest, HU, 1037",3,unklar,
 Karriereseite,Bundesweit,4,unklar,
 Karriereseite,"Burg, CH, 5736",1,unklar,
-Karriereseite,Böblingen,3,innerhalb,29.88
+Karriereseite,Böblingen,4,innerhalb,29.88
 Karriereseite,Böblingen Baden-Württemberg DE,2,innerhalb,29.88
 Karriereseite,"Böblingen, 71032, BW",2,innerhalb,27.9
 Karriereseite,"Böblingen, 71034, BW",3,innerhalb,29.88
+Karriereseite,Bühlertann,1,innerhalb,49.12
+Karriereseite,Bühlerzell,1,innerhalb,48.07
 Karriereseite,Calw,15,innerhalb,44.22
 Karriereseite,"Calw-Hirsau, 75365, BW",1,innerhalb,44.22
 Karriereseite,Crailsheim DE,6,ausserhalb,64.55
@@ -1582,18 +1626,19 @@ Karriereseite,"Delmenhorst, DE, 27755",6,ausserhalb,468.88
 Karriereseite,"Detroit, 48201, IL",1,unklar,
 Karriereseite,"Dettingen/Erms, 72581, BW",3,innerhalb,33.6
 Karriereseite,Deutschlandweit,2,unklar,
-Karriereseite,Ditzingen,2,innerhalb,18.27
+Karriereseite,Ditzingen,30,innerhalb,18.27
 Karriereseite,"Ditzingen, 71254, BW",2,innerhalb,18.27
 Karriereseite,Donauwörth Deutschland,1,ausserhalb,107.95
 Karriereseite,Dußlingen / Metzingen / Tübingen,1,innerhalb,46.28
 Karriereseite,"Dällikon, CH, 8108",1,unklar,
+Karriereseite,Eberdingen,2,innerhalb,26.23
 Karriereseite,"Ebersbach a.d.Fils, 73061, BW",2,innerhalb,19.95
 Karriereseite,Ebersbach an der Fils Baden-Württemberg DE,2,innerhalb,19.95
 Karriereseite,"Eislingen, DE, 73054",1,innerhalb,32.09
 Karriereseite,Engelsbrand,5,innerhalb,48.78
 Karriereseite,"Eningen unter Achalm, 72800, BW",1,innerhalb,38.64
 Karriereseite,"Eppingen, 75031, BW",2,innerhalb,44.86
-Karriereseite,Esslingen am Neckar,4,innerhalb,11.15
+Karriereseite,Esslingen am Neckar,5,innerhalb,11.15
 Karriereseite,Esslingen am Neckar / Göppingen,1,innerhalb,29.7
 Karriereseite,Esslingen am Neckar / Göppingen / Kornwestheim / Ludwigsburg / Pforzheim / Waiblingen / Stuttgart / ,2,innerhalb,47.91
 Karriereseite,Esslingen am Neckar / Göppingen / Kornwestheim / Ludwigsburg / Plochingen / Reutlingen / Pforzheim /,1,innerhalb,47.91
@@ -1628,6 +1673,7 @@ Karriereseite,"Gammelshausen, 73108, BW",1,innerhalb,32.52
 Karriereseite,"Geislingen, 73312, BW",1,innerhalb,45.53
 Karriereseite,Gemmingen,1,innerhalb,43.51
 Karriereseite,"Gemmrigheim, 74376, BW",1,innerhalb,24.75
+Karriereseite,Gerlingen,4,innerhalb,18.9
 Karriereseite,Gerlingen Baden-Württemberg DE,1,innerhalb,18.9
 Karriereseite,"Gerokstraße, Stuttgart, Baden-Württemberg",1,innerhalb,15.34
 Karriereseite,Gomaringen,1,innerhalb,45.14
@@ -1642,7 +1688,7 @@ Karriereseite,"Göppingen, 73033, BW",2,innerhalb,28.21
 Karriereseite,"Göppingen, 73037, BW",3,innerhalb,29.7
 Karriereseite,Hagen,1,ausserhalb,305.22
 Karriereseite,"Headquarters (Backnang, Eugen-Adolff-Straße) Deutschland",11,innerhalb,15.54
-Karriereseite,Heilbronn,13,innerhalb,37.5
+Karriereseite,Heilbronn,22,innerhalb,37.5
 Karriereseite,Heilbronn Baden-Württemberg DE,1,innerhalb,37.5
 Karriereseite,"Heilbronn, 74074, BW",2,innerhalb,33.66
 Karriereseite,"Heilbronn, 74076, BW",2,innerhalb,37.31
@@ -1650,6 +1696,7 @@ Karriereseite,"Heilbronn, 74078, BW",3,innerhalb,37.5
 Karriereseite,"Heilbronn, 74081, BW",2,innerhalb,33.53
 Karriereseite,"Heinsdorfergrund, DE, 08468",4,ausserhalb,292.76
 Karriereseite,"Hemmingen, 71282, BW",2,innerhalb,21.06
+Karriereseite,Herrenberg,1,innerhalb,42.25
 Karriereseite,"Herrenberg, 71083, BW",2,innerhalb,42.25
 Karriereseite,"Hilpoltstein, DE, 91161",7,ausserhalb,142.37
 Karriereseite,"Hohenheimer Straße 21, Stuttgart, 70184, Baden-Württemberg",4,innerhalb,13.25
@@ -1657,11 +1704,12 @@ Karriereseite,"Hohenheimer Straße 70, Stuttgart, 70184, Baden-Württemberg",1,i
 Karriereseite,"Hohenheimer Straße, Stuttgart, Baden-Württemberg",2,innerhalb,15.34
 Karriereseite,Holzgerlingen Baden-Württemberg DE,1,innerhalb,30.97
 Karriereseite,IT Cinisello Balsamo Italien,2,unklar,
-Karriereseite,Ilsfeld,6,innerhalb,25.33
+Karriereseite,Ilsfeld,7,innerhalb,25.33
 Karriereseite,Kaisersbach Baden-Württemberg DE,1,innerhalb,25.98
 Karriereseite,"Kaunas, LT",3,unklar,
 Karriereseite,"Kernen im Remstal, 71394, BW",6,innerhalb,2.8
 Karriereseite,"Kirchentellinsfurt, 72138, BW",2,innerhalb,35.52
+Karriereseite,Kirchheim unter Teck,11,innerhalb,22.97
 Karriereseite,Kirchheim unter Teck Baden-Württemberg DE,3,innerhalb,22.97
 Karriereseite,"Kirchheim/Teck, 73230, BW",7,innerhalb,22.97
 Karriereseite,Korntal-Münchingen Baden-Württemberg DE,2,innerhalb,14.72
@@ -1681,7 +1729,7 @@ Karriereseite,Lenningen,1,innerhalb,32.42
 Karriereseite,Leonberg Baden-Württemberg DE,3,innerhalb,22.24
 Karriereseite,"Leonberg, 71229, BW",5,innerhalb,22.24
 Karriereseite,"Leutenbach, 71397, BW",3,innerhalb,8.32
-Karriereseite,Ludwigsburg,6,innerhalb,13.15
+Karriereseite,Ludwigsburg,49,innerhalb,13.15
 Karriereseite,Ludwigsburg / Plochingen / Stuttgart,1,innerhalb,15.5
 Karriereseite,Ludwigsburg Baden-Württemberg DE,1,innerhalb,13.15
 Karriereseite,Ludwigsburg DE,2,innerhalb,13.15
@@ -1709,15 +1757,18 @@ Karriereseite,Mühlacker / Pforzheim / Waiblingen / Vaihingen an der Enz / Maulb
 Karriereseite,"Mühlacker, 75417, BW",3,innerhalb,37.33
 Karriereseite,"Mühlacker, DE, 75417",5,innerhalb,37.33
 Karriereseite,NL Dordrecht Niederlande,1,unklar,
+Karriereseite,Neckarsulm,2,innerhalb,40.22
 Karriereseite,"Neckartenzlingen, 72654, BW",4,innerhalb,27.63
+Karriereseite,Neuenstadt am Kocher,1,innerhalb,44.78
 Karriereseite,"Neuenstadt am Kocher, 74196, BW",1,innerhalb,44.78
-Karriereseite,Niefern-Öschelbronn,4,innerhalb,40.1
+Karriereseite,Niefern-Öschelbronn,5,innerhalb,40.1
 Karriereseite,"Nordrhein-Westfalen, Niedersachsen · Vollzeit",1,unklar,
 Karriereseite,Nürnberg Bayern Deutschland,1,ausserhalb,139.73
 Karriereseite,Nürtingen Baden-Württemberg DE,1,innerhalb,23.07
 Karriereseite,"Nürtingen, 72622, BW",5,innerhalb,23.07
 Karriereseite,"Oberboihingen, 72644, BW",4,innerhalb,20.61
 Karriereseite,"Oberderdingen/Flehingen, 75038, BW",3,innerhalb,45.58
+Karriereseite,Obersontheim,6,innerhalb,49.33
 Karriereseite,"Obersontheim, DE, 74423",2,innerhalb,49.33
 Karriereseite,Oberstenfeld Baden-Württemberg DE,1,innerhalb,21.54
 Karriereseite,"Obersulm, 74182, BW",1,innerhalb,34.06
@@ -1726,7 +1777,7 @@ Karriereseite,Ostfildern Baden-Württemberg DE,2,innerhalb,12.7
 Karriereseite,"Ostfildern Scharn.Park, 73760, BW",1,innerhalb,12.7
 Karriereseite,"Ostfildern, DE, 73760",2,innerhalb,12.7
 Karriereseite,"Ostfildern-Ruit, 73760, BW",3,innerhalb,12.7
-Karriereseite,Pforzheim,3,innerhalb,47.91
+Karriereseite,Pforzheim,16,innerhalb,47.91
 Karriereseite,Pforzheim / Vaihingen an der Enz,1,innerhalb,47.91
 Karriereseite,"Pforzheim, 75173, BW",2,innerhalb,45.45
 Karriereseite,"Pforzheim, 75175, BW",2,innerhalb,44.44
@@ -1734,7 +1785,7 @@ Karriereseite,"Pforzheim, 75177, BW",2,innerhalb,45.45
 Karriereseite,"Pforzheim, 75179, BW",4,innerhalb,47.91
 Karriereseite,"Pforzheim, 75181, BW",2,innerhalb,43.25
 Karriereseite,"Pliezhausen, 72124, BW",3,innerhalb,31.4
-Karriereseite,Plochingen,10,innerhalb,15.5
+Karriereseite,Plochingen,11,innerhalb,15.5
 Karriereseite,Plochingen / Stuttgart,1,innerhalb,15.5
 Karriereseite,"Plochingen, 73207, BW",3,innerhalb,15.5
 Karriereseite,"Quistello, IT, 46026",1,unklar,
@@ -1750,7 +1801,7 @@ Karriereseite,"Remshalden, 73630, BW",1,innerhalb,8.1
 Karriereseite,"Remshalden, DE, 73630",3,innerhalb,8.1
 Karriereseite,Renningen Baden-Württemberg DE,12,innerhalb,28.53
 Karriereseite,"Renningen, 71272, BW",1,innerhalb,28.53
-Karriereseite,Reutlingen,2,innerhalb,39.72
+Karriereseite,Reutlingen,5,innerhalb,39.72
 Karriereseite,Reutlingen / Tübingen,1,innerhalb,40.7
 Karriereseite,"Reutlingen, 72760, BW",2,innerhalb,36.85
 Karriereseite,"Reutlingen, 72762, BW",2,innerhalb,39.72
@@ -1763,6 +1814,7 @@ Karriereseite,"Rutesheim, 71277, BW",1,innerhalb,27.3
 Karriereseite,Sachsenheim / Besigheim / Kirchheim am Neckar,1,innerhalb,26.85
 Karriereseite,Sachsenheim Baden-Württemberg DE,1,innerhalb,22.77
 Karriereseite,"Sachsenheim, 74343, BW",5,innerhalb,22.77
+Karriereseite,"Sachsenheim, Württemberg",1,innerhalb,22.77
 Karriereseite,Salach,1,innerhalb,34.56
 Karriereseite,"Salach, 73084, BW",3,innerhalb,34.56
 Karriereseite,"Santa Ana, CA, 92604, CA",1,unklar,
@@ -1781,18 +1833,21 @@ Karriereseite,"Schwaikheim, DE, 71409 Schw",1,innerhalb,5.55
 Karriereseite,Schwäbisch Gmünd,1,innerhalb,37.08
 Karriereseite,Schwäbisch Gmünd de,4,innerhalb,37.08
 Karriereseite,"Schwäbisch Gmünd, 73529, BW",7,innerhalb,37.08
+Karriereseite,Schwäbisch Hall,3,innerhalb,43.75
 Karriereseite,"Schwäbisch Hall, 74523, BW",9,innerhalb,43.75
 Karriereseite,Schönaich,8,innerhalb,26.95
 Karriereseite,Schönaich / Stuttgart,4,innerhalb,26.95
 Karriereseite,Sersheim,3,innerhalb,26.51
-Karriereseite,Sindelfingen,1,innerhalb,28.54
+Karriereseite,Sindelfingen,4,innerhalb,28.54
 Karriereseite,"Sindelfingen, 71063, BW",2,innerhalb,27.0
 Karriereseite,"Sindelfingen, 71069, BW",2,innerhalb,28.54
 Karriereseite,"St. Ingbert, DE, 66386",6,ausserhalb,167.74
 Karriereseite,"Steinenbronn, 71144, BW",4,innerhalb,23.53
 Karriereseite,Steinheim an der Murr Baden-Württemberg DE,1,innerhalb,14.82
 Karriereseite,"Steinheim, 71711, BW",1,innerhalb,15.02
-Karriereseite,Stuttgart,139,innerhalb,15.34
+Karriereseite,Stuttgart,183,innerhalb,15.34
+Karriereseite,Stuttgart (Rot),2,innerhalb,9.06
+Karriereseite,Stuttgart (Süd und Bad Cannstatt),1,innerhalb,15.34
 Karriereseite,Stuttgart / Heilbronn,2,innerhalb,37.5
 Karriereseite,Stuttgart / Tübingen,1,innerhalb,40.7
 Karriereseite,Stuttgart Baden-Württemberg DE,142,innerhalb,15.34
