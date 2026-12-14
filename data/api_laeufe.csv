@@ -53,3 +53,6 @@ datum,quelle,segment,suchbegriff,abfragen,treffer_roh,im_umkreis,neu,kosten_usd,
 2026-12-13,Adzuna,S21,Bäcker,0,0,0,0,0.0,übersprungen: kein Zugang
 2026-12-13,Apify,S21,Bäcker,0,0,0,0,0.0,fehler: Apify HTTP 401
 2026-12-13,Google Jobs,S21,Bäcker,0,0,0,0,0.0,fehler: TimeoutError
+2026-12-14,Adzuna,S22,Medizinische Fachangestellte,0,0,0,0,0.0,fehler: TimeoutError
+2026-12-14,Google Jobs,S22,Medizinische Fachangestellte,5,43,41,36,0.075,ok
+2026-12-14,Apify,S22,Medizinische Fachangestellte,1,100,41,40,0.2001,ok
