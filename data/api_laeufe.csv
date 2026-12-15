@@ -56,3 +56,6 @@ datum,quelle,segment,suchbegriff,abfragen,treffer_roh,im_umkreis,neu,kosten_usd,
 2026-12-14,Adzuna,S22,Medizinische Fachangestellte,0,0,0,0,0.0,fehler: TimeoutError
 2026-12-14,Google Jobs,S22,Medizinische Fachangestellte,5,43,41,36,0.075,ok
 2026-12-14,Apify,S22,Medizinische Fachangestellte,1,100,41,40,0.2001,ok
+2026-12-15,Adzuna,S23,Sozialarbeiter,0,0,0,0,0.0,fehler: TimeoutError
+2026-12-15,Google Jobs,S23,Sozialarbeiter,5,42,41,37,0.075,ok
+2026-12-15,Apify,S23,Sozialarbeiter,1,100,28,28,0.2001,ok
