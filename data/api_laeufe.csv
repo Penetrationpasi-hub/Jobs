@@ -59,3 +59,6 @@ datum,quelle,segment,suchbegriff,abfragen,treffer_roh,im_umkreis,neu,kosten_usd,
 2026-12-15,Adzuna,S23,Sozialarbeiter,0,0,0,0,0.0,fehler: TimeoutError
 2026-12-15,Google Jobs,S23,Sozialarbeiter,5,42,41,37,0.075,ok
 2026-12-15,Apify,S23,Sozialarbeiter,1,100,28,28,0.2001,ok
+2026-12-16,Adzuna,S31,Einzelhandel,1,0,0,0,0.0,fehler: Adzuna hat gerade eine Störung (HTTP 503). Bitte später erneut versuchen.
+2026-12-16,Google Jobs,S31,Einzelhandel,0,0,0,0,0.0,fehler: TimeoutError
+2026-12-16,Apify,S31,Einzelhandel,1,100,82,74,0.2001,ok
