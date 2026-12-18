@@ -65,3 +65,6 @@ datum,quelle,segment,suchbegriff,abfragen,treffer_roh,im_umkreis,neu,kosten_usd,
 2026-12-17,Adzuna,S32,Sachbearbeiter,1,0,0,0,0.0,fehler: Adzuna hat gerade eine Störung (HTTP 503). Bitte später erneut versuchen.
 2026-12-17,Google Jobs,S32,Sachbearbeiter,5,48,44,42,0.075,ok
 2026-12-17,Apify,S32,Sachbearbeiter,1,100,45,44,0.2001,ok
+2026-12-18,Adzuna,S33,Steuerfachangestellter,0,0,0,0,0.0,fehler: TimeoutError
+2026-12-18,Google Jobs,S33,Steuerfachangestellter,5,42,39,34,0.075,ok
+2026-12-18,Apify,S33,Steuerfachangestellter,1,100,73,64,0.2001,ok
