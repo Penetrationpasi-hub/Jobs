@@ -500,6 +500,7 @@ def update_scrapjobs(today: str):
         "aktualisiert": doc.get("aktualisiert"),
         "abgerufen": today,
         "quellen_gesamt": len(quellen),
+        "erfolgreiche_quellen": sorted(q["key"] for q in quellen if q.get("status") == "done" and q.get("key")),
         "quellen_ok": sum(1 for q in quellen if q.get("status") == "done"),
         "stellen": len(stellen),
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -2136,7 +2137,7 @@ def build_excel():
         boersen = boersen_zeilen(api_roh, log)
         bs = wb.create_sheet("Börsen-Stichprobe")
         bs.append(["Stichprobe aus Börsen-APIs: je Tag ein rotierendes "
-                   "Berufssegment, gedeckelt durch ein Tagesbudget. Nicht "
+                   "Berufssegment. Die Ergebnisse sind nicht "
                    "hochrechenbar und nicht in Summen/Zeitreihen enthalten."])
         bs.append([])
         bs.append(["Branche", "Stellen", "davon nicht in BA-Daten",
@@ -2199,6 +2200,9 @@ def build_excel():
     for pos, name in enumerate(vorn, start=1):
         ws = wb[name]
         wb.move_sheet(ws, offset=pos - wb.worksheets.index(ws))
+    from wochenbericht import weekly
+    weekly(wb, DATA, alle, stand, norm_ag, norm_titel,
+           online='--nur-auswertung' not in sys.argv and bool(os.getenv('MARKET_SYNC_TOKEN')))
     wb.save(OUT)
     print(f"Excel geschrieben: {OUT}")
     print(f"Stand {stand}, {len(daten)} Erhebungstage, "

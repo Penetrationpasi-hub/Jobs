@@ -79,20 +79,46 @@ für ganze Kreise/Agenturbezirke vor. Sie sind ausdrücklich als **separate
 Vergleichsdaten, keine 50-km-Statistik** gekennzeichnet, auch in
 `arbeitsmarkt_historie.xlsx`.
 
+## Wochenbericht
+
+Der Sonntagslauf speichert die aggregierte regionale Bestandsaufnahme in
+`data/wochenstaende.json`. Der erste erfolgreiche Lauf der Folgewoche erzeugt
+das erste Excel-Blatt und aktualisiert `data/wochenberichte.json` (52 Wochen).
+Die App liest dieselben Zahlen. Die Startberichte KW 48–50 stammen aus den
+Sonntagsständen f35bd01, 676e054 und 0fae3f8. Bei fehlendem Sonntagsstand
+wird eine Rekonstruktion gekennzeichnet. Bei wechselnder Quellenabdeckung
+entfallen Prozentvergleiche. Neu erfasst bezeichnet die erste Beobachtung
+in den Daten. Eine neu angebundene Quelle kann sehr viele ältere Anzeigen liefern.
+
+Das öffentliche Repository enthält im Wochenarchiv ausschließlich aggregierte
+Zahlen und daraus formulierte Hinweise. Einzelne App-Treffer fließen nur im
+Speicher ein. Deren Titel, Arbeitgeber und Arbeitsort werden normalisiert und
+gegen den regionalen Bestand und die Börsenstichprobe abgeglichen. Zusätzliche
+Treffer verändern keine regulären Zeitreihen. Qualifikationen und Arbeitsformen
+sind Nennungen aus Titeln und verfügbaren Merkmalen, keine zwingenden Anforderungen.
+
+Die Actions-Secrets `BOERSEN_URL` (direkter HTTPS-Ursprung der App) und
+`MARKET_SYNC_TOKEN` (identisch zum Server) aktivieren den geschützten Export
+über `/api/market-sync`. Der Lauf liest die letzte abgeschlossene Woche in
+Seiten von höchstens fünf Datenpaketen. Ohne Token oder bei einem Lesefehler
+bleiben die App-Zahlen unbekannt und es erfolgt keine Nachsuche.
+`python collect_jobs.py --nur-auswertung` unterbindet die Synchronisierung.
+
+Bei einem belegten Ausfall von BA oder Karriereseiten mit Vergleichswert oder
+bei eingeschränkter Abdeckung und weniger als der Hälfte des Medians der
+vier vollständigen Vorwochen darf nur montags das am stärksten betroffene
+Segment ergänzt werden. Vorhandene zusätzliche Treffer reduzieren die Lücke.
+Maximal zwei Google-Anfragen pro Kalenderwoche, kalkuliert mit je 0,015 USD.
+Die Kosten der Montagsnachsuche werden dem abgeschlossenen Bericht zugeordnet.
+Der Server reserviert die Woche vor dem Abruf. Bei unklarem Ausgang erfolgt
+keine automatische Wiederholung. Die Preiskalkulation ersetzt keine Rechnung.
+
 ## Börsen-APIs (Stichprobe)
 
-Täglich fragt die App (Repo N-chster-Schritt2, geplante Netlify-Funktionen
-`boersen-*`) Adzuna, Google Jobs (SerpApi) und den Apify-Job-Feed (LinkedIn,
-StepStone, XING, Indeed …) für Waiblingen, 50 km ab. **Die API-Schlüssel liegen
-nur in Netlify**, hier ist nur die App-Adresse `BOERSEN_URL` hinterlegt. `api_quellen.py` holt das
-Ergebnis über den öffentlichen Lese-Link
-`<BOERSEN_URL>/api/boersen-export?seit=JJJJ-MM-TT` ab (Repo-Secret
-`BOERSEN_URL`, z. B. `https://meine-app.netlify.app`).
-
-Je Tag wird ein Berufssegment der KldB abgefragt (rotierend, nach 14 Tagen
-ist jedes einmal dran, danach wechselt der Suchbegriff). Das Tagesbudget für
-die kostenpflichtigen Quellen ist in Netlify `API_BUDGET_USD` (Standard
-0,25 $).
+Der tägliche Lauf in der App fragt Adzuna ab. Das Berufssegment rotiert
+über 14 Tage. Automatische Apify-Starts entfallen. Historische Daten bleiben
+erhalten. `api_quellen.py` liest den öffentlichen Tagesexport unter
+`<BOERSEN_URL>/api/boersen-export?seit=JJJJ-MM-TT`.
 
 - `data/api_jobs_log.csv` (je Stelle) und `data/api_laeufe.csv` (je Quelle und
   Tag: Treffer, Kosten, Status). Hier greift der 50-km-Filter (`umkreis.py`).
@@ -101,7 +127,7 @@ die kostenpflichtigen Quellen ist in Netlify `API_BUDGET_USD` (Standard
   Börse, alle Stellen, Kostenübersicht.
 - **Keine Hochrechnung:** die Stichprobe fließt weder in Summen noch in
   Zeitreihen ein, sondern zeigt, was an der BA vorbeiläuft.
-- Fehlt `BOERSEN_URL` oder ist Netlify nicht erreichbar, wird übersprungen.
+- Fehlt `BOERSEN_URL` oder ist die App nicht erreichbar, wird übersprungen.
 - Prüfen ohne Schreiben: `python api_quellen.py --dry-run`.
 
 ## Quellen

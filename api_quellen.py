@@ -1,20 +1,8 @@
-"""Boersen-Stichprobe (Adzuna, Google Jobs, Apify) aus Netlify abholen.
+"""Öffentliche Tagesstichprobe aus der App lesen, regional filtern und archivieren.
 
-Die taeglichen Abfragen laufen in der App (Repo N-chster-Schritt2, geplante
-Netlify-Funktionen boersen-*) mit den dort hinterlegten Schluesseln. Dieses
-Modul holt nur das Ergebnis ueber den oeffentlichen Lese-Link
-`<BOERSEN_URL>/api/boersen-export?seit=JJJJ-MM-TT`, wendet den
-50-km-Filter an (umkreis.im_umkreis) und schreibt zwei Dateien:
-
-  data/api_jobs_log.csv  eine Zeile je Stelle (first_seen/last_seen)
-  data/api_laeufe.csv    eine Zeile je Quelle und Tag (Treffer, Kosten, Status)
-
-Es ist eine **Stichprobe** (je Tag ein rotierendes Berufssegment, Tagesbudget
-in Netlify), keine Vollerhebung. Sie fliesst nicht in BA-Summen oder
-Zeitreihen ein. Keine Zugangsdaten noetig; fehlt BOERSEN_URL oder ist
-Netlify nicht erreichbar, wird uebersprungen. Der Datenlauf bricht nie ab.
-
-Pruefen ohne Schreiben:  python api_quellen.py --dry-run
+Der private App-Export und die wöchentliche Lückenprüfung sind in wochenbericht.py
+getrennt implementiert. Diese Datei startet keine kostenpflichtige Suche.
+Prüfen ohne Schreiben mit python api_quellen.py --dry-run.
 """
 import csv
 import json
