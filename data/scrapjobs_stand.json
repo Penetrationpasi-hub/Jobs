@@ -1,6 +1,6 @@
 {
- "aktualisiert": "2026-12-20T07:00:26+00:00",
- "abgerufen": "2026-12-20",
+ "aktualisiert": "2026-12-21T07:01:35+00:00",
+ "abgerufen": "2026-12-21",
  "quellen_gesamt": 137,
  "erfolgreiche_quellen": [
   "airbus",
@@ -135,5 +135,5 @@
   "zvw"
  ],
  "quellen_ok": 130,
- "stellen": 11509
+ "stellen": 11532
 }
