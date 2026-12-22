@@ -120,7 +120,8 @@ def test_sammlung_behaelt_archiv_und_importiert_nur_lokale(tmp_path, monkeypatch
     ], 2))
     monkeypatch.setattr(c, "lade_scrapjobs_json", lambda: {
         "aktualisiert": c.date.today().isoformat(), "stellen": [
-            {"id": "lokal", "location": "71332 Waiblingen DE"},
+            {"id": "lokal", "location": "71332 Waiblingen DE", "title": "Koch",
+             "company": "Muster", "url": "https://firma.de/jobs/1"},
             {"id": "fern", "location": "Heidenheim an der Brenz"},
         ],
     })

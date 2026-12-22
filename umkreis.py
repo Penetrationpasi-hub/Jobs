@@ -148,3 +148,64 @@ def zeitreihen(log, snapshots, beobachtungen):
         berufe.extend({"datum": day, "region": REGION, "beruf": b, "anzahl": n}
                       for b, n in sorted(counts.items()))
     return berufe, snaps
+
+
+def einsatzort(job):
+    """Pro Anzeige genau einen bestätigten Einsatzort wählen. Den BA-Filter unverändert lassen."""
+    if job.get("arbeitsmodell") == "remote" or job.get("ortQuelle", "arbeitsort") != "arbeitsort":
+        return ""
+    sites = job.get("arbeitsorte")
+    if not isinstance(sites, list) or not sites:
+        raw = job.get("location") or ""
+        if job.get("source") in {"iss_de", "hws", "dkms"}:
+            raw = re.sub(r"\s+und Homeoffice$", "", raw)
+            raw = raw.replace(",", " / ")
+        sites = re.split(r"\s+/\s+|[;|\n]", raw)
+    options = []
+    for site in sites:
+        if not isinstance(site, str):
+            continue
+        site = " ".join(site.split())
+        if re.search(r"\b(?:landkreis|region|grossraum|raum|umkreis|bundesweit)\b", norm(site)):
+            continue
+        status, km = pruefe_ort(site)
+        if status == "innerhalb":
+            # pruefe_ort prüft auch den entferntesten Punkt. Für die Auswahl
+            # unter bestätigten Orten gilt der nächste Punkt wie in der App.
+            name, code = ortskennung(site)
+            names, postal, _ = index()
+            points = postal.get(code) if code else names.get(name)
+            if points:
+                km = min(entfernung(lat, lon) for lat, lon, _ in points)
+            options.append((km, site))
+    return min(options)[1] if options else ""
+
+
+@lru_cache(maxsize=8192)
+def ortskennung(ort):
+    """Konkreter Ort mit PLZ als zusätzlichem Gegenindiz für verschiedene Filialen."""
+    _, _, pattern = index()
+    code = re.search(r"\b\d{5}\b", ort)
+    text = norm(ort)
+    if text in ALIASES:
+        text = ALIASES[text]
+    if text.isdigit() or code:
+        plz = text if text.isdigit() else code[0]
+        names_for_code = plz_orte().get(plz, ())
+        if names_for_code:
+            # Verschiedene Gemeinden einer PLZ nur über den genannten Ort
+            # auflösen. Stadtteile mit demselben Stadtnamen sind eindeutig.
+            shared = [name for name in names_for_code
+                      if all(other == name or other.startswith(name + " ") for other in names_for_code)]
+            if shared:
+                return shared[0], code[0] if code else ""
+    matches = {m.group() for m in pattern.finditer(text)}
+    return (matches.pop() if len(matches) == 1 else ""), code[0] if code else ""
+
+
+@lru_cache(maxsize=1)
+def plz_orte():
+    result = defaultdict(set)
+    for code, name, *_ in json.loads((DATA / "geo_orte.json").read_text(encoding="utf-8"))["orte"]:
+        result[code].add(norm(name))
+    return result

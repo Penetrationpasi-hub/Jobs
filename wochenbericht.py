@@ -136,8 +136,10 @@ def build_report(data, jobs, end, current, history, norm_ag, norm_title, online)
     base = set()
     catalog = {}
     features = {}
-    def include(row):
-        key = identity(row)
+    by_text = {}
+    def include(row, key=None):
+        key = key or row.get('stellen_id') or identity(row)
+        by_text.setdefault(identity(row), set()).add(key)
         skills, forms = features.setdefault(key, (set(), set()))
         skills.update(set(row.get('skills', [])) & SKILLS.keys())
         forms.update(set(row.get('forms', [])) & FORMS.keys())
@@ -159,9 +161,11 @@ def build_report(data, jobs, end, current, history, norm_ag, norm_title, online)
     def supplement(r):
         if not im_umkreis(r['ort']) or not r['arbeitgeber'] or not r['titel']:
             return
-        known = identity(r) in features
-        include(r)
-        if not known:
+        matches = by_text.get(identity(r), set())
+        if len(matches) > 1:
+            return  # Zusatzinformationen keiner von mehreren Filialen zuschreiben.
+        include(r, next(iter(matches), None))
+        if not matches:
             extra[einordnung(r['titel']).segment] += 1
 
     for row in rows(data / 'api_jobs_log.csv'):

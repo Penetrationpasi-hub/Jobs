@@ -31,7 +31,7 @@ from collections import Counter
 from datetime import date
 from pathlib import Path
 from umkreis import (REGION, RADIUS_KM, filter_stellen, im_umkreis,
-                     schreibe_pruefung, zeitreihen)
+                     einsatzort, ortskennung, schreibe_pruefung, zeitreihen)
 
 # Die BA hat pc/v4/jobs Anfang August 2026 abgeschaltet (Antwort:
 # "403 No match found for request"). Aktuell ist pc/v6/jobs; die
@@ -422,7 +422,8 @@ SCRAPJOBS_URL = (os.environ.get("SCRAPJOBS_URL", "").strip()
                  or "https://raw.githubusercontent.com/"
                     "Penetrationpasi-hub/ScrapJobs/main/stellen.json")
 SCRAPJOBS_FIELDS = ["id", "quelle", "arbeitgeber", "titel", "ort", "url",
-                    "veroeffentlicht", "first_seen", "last_seen", "aktiv"]
+                    "veroeffentlicht", "first_seen", "last_seen", "aktiv",
+                    "bewerbungsfrist", "kennzahl", "einrichtung", "anstellung", "orte_original"]
 # Stand der zuletzt gelesenen stellen.json (fuer die Zusammenfassung)
 SCRAPJOBS_STAND = "scrapjobs_stand.json"
 # aelter als das: Warnung im Actions-Log (ScrapJobs-Lauf ausgefallen?)
@@ -439,41 +440,73 @@ def lade_scrapjobs_json():
         return json.loads(r.read().decode("utf-8"))
 
 
+def gueltige_anzeige(row):
+    if not all(isinstance(row.get(k), str) and row[k].strip() for k in ("title", "company", "url")):
+        return False
+    try:
+        url = urllib.parse.urlsplit(row["url"])
+        return (url.scheme == "https" and url.hostname and "." in url.hostname and not url.username
+                and not url.password and not url.port and bool(url.path.strip("/") or url.query or url.fragment))
+    except ValueError:
+        return False
+
+
+def noch_aktuell(last, deadline, today):
+    try:
+        age = (date.fromisoformat(today) - date.fromisoformat(last)).days
+        return 0 <= age <= 7 and (not deadline or date.fromisoformat(deadline) >= date.fromisoformat(today))
+    except (ValueError, TypeError):
+        return False
+
+
+def schreibe_scrapjobs(path, rows):
+    with path.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=SCRAPJOBS_FIELDS)
+        writer.writeheader()
+        writer.writerows(rows)
+
+
 def update_scrapjobs(today: str):
     """data/scrapjobs_log.csv fortschreiben (id -> first_seen/last_seen).
 
     first_seen/last_seen kommen aus ScrapJobs selbst (erstmalsGesehen,
     zuletztGesehen), nicht vom Abrufdatum: ist stellen.json veraltet, weil
     der ScrapJobs-Lauf ausfiel, gilt eine Stelle sonst faelschlich als
-    'heute gesehen'. aktiv = steht in der aktuellen stellen.json.
+    'heute gesehen'. Nur gültige regionale Anzeigen bleiben aktiv.
     """
     path = DATA_DIR / "scrapjobs_log.csv"
+    existing = {}
+    if path.exists():
+        with path.open(newline="", encoding="utf-8") as f:
+            existing = {row["id"]: row for row in csv.DictReader(f)}
     try:
         doc = lade_scrapjobs_json()
         stellen = doc["stellen"]
+        if not isinstance(stellen, list):
+            raise ValueError("Keine Stellenliste")
+        stand = (doc.get("aktualisiert") or "")[:10] or today
+        alter = (date.fromisoformat(today) - date.fromisoformat(stand)).days
     except Exception as e:
         print(f"[scrapjobs] Abruf fehlgeschlagen, uebersprungen: {e}",
               file=sys.stderr)
+        if existing:
+            for row in existing.values():
+                if not noch_aktuell(row["last_seen"], row.get("bewerbungsfrist"), today):
+                    row["aktiv"] = "nein"
+            schreibe_scrapjobs(path, existing.values())
         return
-    stand = (doc.get("aktualisiert") or "")[:10] or today
     quellen = doc.get("quellen") or []
-    alter = (date.fromisoformat(today) - date.fromisoformat(stand)).days
     if alter > SCRAPJOBS_MAX_ALTER_TAGE:
         print(f"::warning::ScrapJobs-Daten sind {alter} Tage alt (Stand "
               f"{stand}) - Lauf im Repo ScrapJobs pruefen.", file=sys.stderr)
 
-    existing: dict[str, dict] = {}
-    if path.exists():
-        with path.open(newline="", encoding="utf-8") as f:
-            for row in csv.DictReader(f):
-                row["aktiv"] = "nein"
-                # Reparatur: last_seen kann nie juenger als die Quelle sein
-                # (alte Laeufe schrieben hier das Abrufdatum hinein)
-                row["last_seen"] = min(row["last_seen"], stand)
-                row["first_seen"] = min(row["first_seen"], row["last_seen"])
-                existing[row["id"]] = row
+    for row in existing.values():
+        row["aktiv"] = "nein"
     for s in stellen:
-        if not im_umkreis(s.get("location") or ""):
+        if not isinstance(s, dict) or not gueltige_anzeige(s):
+            continue
+        ort = einsatzort(s)
+        if not ort or not noch_aktuell(s.get("zuletztGesehen") or stand, s.get("bewerbungsfrist"), today):
             continue
         sid = s.get("id") or s.get("url")
         if not sid:
@@ -485,23 +518,22 @@ def update_scrapjobs(today: str):
             "quelle": s.get("sourceLabel") or s.get("source") or "",
             "arbeitgeber": (s.get("company") or "").strip()[:150],
             "titel": (s.get("title") or "").strip()[:200],
-            "ort": (s.get("location") or "").strip()[:100],
+            "ort": ort,
+            "orte_original": s.get("location") or "",
+            **{k: s.get(k) or "" for k in ("bewerbungsfrist", "kennzahl", "einrichtung", "anstellung")},
             "url": s.get("url") or "",
             "veroeffentlicht": s.get("posted") or "",
             "first_seen": min(row["first_seen"], erst),
             "last_seen": zuletzt,
             "aktiv": "ja",
         })
-    with path.open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=SCRAPJOBS_FIELDS)
-        w.writeheader()
-        w.writerows(existing.values())
+    schreibe_scrapjobs(path, existing.values())
     (DATA_DIR / SCRAPJOBS_STAND).write_text(json.dumps({
         "aktualisiert": doc.get("aktualisiert"),
         "abgerufen": today,
         "quellen_gesamt": len(quellen),
-        "erfolgreiche_quellen": sorted(q["key"] for q in quellen if q.get("status") == "done" and q.get("key")),
-        "quellen_ok": sum(1 for q in quellen if q.get("status") == "done"),
+        "erfolgreiche_quellen": sorted(q["key"] for q in quellen if q.get("status") == "done" and q.get("vollstaendig", True) and q.get("key")),
+        "quellen_ok": sum(1 for q in quellen if q.get("status") == "done" and q.get("vollstaendig", True)),
         "stellen": len(stellen),
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"[scrapjobs] {len(stellen)} Stellen abgerufen (Stand {stand}), "
@@ -722,6 +754,14 @@ def norm_ag(x):
     return re.sub(r"[^a-zäöüß0-9]", "", x)
 
 
+def stellen_ag(x):
+    # Nur die genaue Verwaltungsbezeichnung als Alias zulassen. Niederlassungen
+    # und eigenständige Vermittler behalten ihre vollständige Kennung.
+    k = norm_ag(x)
+    return {"landeshauptstadtstuttgarthauptundpersonalamt": "landeshauptstadtstuttgart",
+            "pennymarktverwaltung": "pennymarkt"}.get(k, k)
+
+
 def norm_titel(x):
     x = _GENDER.sub(" ", (x or "").lower())
     return re.sub(r"[^a-zäöüß0-9]", "", x)
@@ -769,6 +809,48 @@ HERKUNFT_BEIDE = "beide"
 ABGLEICH_TOLERANZ_TAGE = 14
 
 
+def stellenpaare(log, sj, ba_stand=None):
+    """Eindeutige Partner aus BA und zweiter Quelle nach Ort und Zeitraum."""
+    ba_idx = {}
+    for r in log:
+        ba_idx.setdefault(stellen_ag(r["arbeitgeber"]), {}).setdefault(norm_titel(r["titel"]), []).append(r)
+    # Ein Texttreffer ist nur dann eindeutig, wenn es in beiden Richtungen
+    # genau einen passenden Datensatz gibt. Aktive Paare zuerst bewerten.
+    candidates = {}
+    for r in sj:
+        name, title = stellen_ag(r["arbeitgeber"]), norm_titel(r["titel"])
+        if not name or not title:
+            continue
+        place, code = ortskennung(r["ort"])
+        if not place:
+            continue
+        for b in ba_idx.get(name, {}).get(title, ()):
+            town, postal = ortskennung(b["ort"])
+            if town != place or (code and postal and code != postal):
+                continue
+            if any(r.get(k) and b.get(k) and r[k] != b[k]
+                   for k in ("kennzahl", "einrichtung", "anstellung", "refnr")):
+                continue
+            gap = max((as_date(r["first_seen"]) - as_date(b["last_seen"])).days,
+                      (as_date(b["first_seen"]) - as_date(r["last_seen"])).days)
+            if gap <= ABGLEICH_TOLERANZ_TAGE:
+                active = bool(ba_stand and r.get("aktiv", "ja") == "ja" and ba_ist_offen(b, ba_stand))
+                candidates.setdefault(active, []).append((r["id"], b))
+    partner, assigned, used = {}, set(), set()
+    for active in (True, False):
+        pairs = [(sid, b) for sid, b in candidates.get(active, ())
+                 if sid not in used and b["refnr"] not in assigned]
+        per_sj = Counter(sid for sid, _ in pairs)
+        per_ba = Counter(b["refnr"] for _, b in pairs)
+        for sid, b in pairs:
+            if per_sj[sid] == per_ba[b["refnr"]] == 1:
+                partner[sid] = b
+        assigned.update(per_ba)
+        used.update(per_sj)
+
+    return partner
+
+
 def baue_stellen_alle(log, sj, ba_stand):
     """BA-Log und ScrapJobs-Log in ein gemeinsames Format bringen.
 
@@ -780,19 +862,17 @@ def baue_stellen_alle(log, sj, ba_stand):
     """
     # Vor dem Quellenabgleich filtern: ein auswaertiger Treffer darf keine
     # lokale Karriereseiten-Stelle schlucken (oder umgekehrt).
-    log, sj = filter_stellen(log), filter_stellen(sj)
-    # BA-Index: Arbeitgeber-Schluessel -> Titel-Schluessel -> BA-Zeilen
-    ba_idx = {}
+    log = [r for r in filter_stellen(log) if r["titel"].strip() and r["arbeitgeber"].strip()]
+    sj = filter_stellen(sj)
     titel_beruf = {}
     ag_branche = {}
     for r in log:
         k = norm_ag(r["arbeitgeber"])
         t = norm_titel(r["titel"])
-        ba_idx.setdefault(k, {}).setdefault(t, []).append(r)
         if r["beruf"] and r["beruf"] != "unbekannt":
             titel_beruf.setdefault(t, Counter())[r["beruf"]] += 1
         ag_branche.setdefault(k, Counter())[einordnung(r["beruf"]).hauptgruppe] += 1
-    ba_keys = [k for k in ba_idx if len(k) >= 6]
+    ba_keys = [k for k in ag_branche if len(k) >= 6]
     key_cache = {}
 
     def passende_keys(name):
@@ -801,28 +881,7 @@ def baue_stellen_alle(log, sj, ba_stand):
             key_cache[k] = [b for b in ba_keys if ag_passt(k, b)]
         return key_cache[k]
 
-    verbraucht = set()
-    partner = {}        # scrapjobs id -> BA-Zeile
-    for r in sorted(sj, key=lambda r: r["first_seen"]):
-        t = norm_titel(r["titel"])
-        if not t:
-            continue
-        sj_von = as_date(r["first_seen"])
-        sj_bis = as_date(r["last_seen"])
-        kandidaten = []
-        for k in passende_keys(r["arbeitgeber"]):
-            for b in ba_idx[k].get(t, ()):
-                if b["refnr"] in verbraucht:
-                    continue
-                luecke = max((sj_von - as_date(b["last_seen"])).days,
-                             (as_date(b["first_seen"]) - sj_bis).days, 0)
-                if luecke <= ABGLEICH_TOLERANZ_TAGE:
-                    kandidaten.append((luecke, not ba_ist_offen(b, ba_stand),
-                                       b["refnr"], b))
-        if kandidaten:
-            b = min(kandidaten, key=lambda x: x[:3])[3]
-            verbraucht.add(b["refnr"])
-            partner[r["id"]] = b
+    partner = stellenpaare(log, sj, ba_stand)
 
     def zeile(ba=None, s=None):
         quelle = ba or s
@@ -899,21 +958,17 @@ def baue_stellen_alle(log, sj, ba_stand):
 def boersen_zeilen(api, ba_log):
     """Boersen-Stichprobe (api_jobs_log.csv) gegen die BA-Stellen abgleichen.
 
-    Gleiche Stelle = gleicher Arbeitgeber (ag_passt) und gleicher Titel
-    (norm_titel), egal wann gesehen. Nur im Umkreis. Rueckgabe: Liste
+    Es gelten dieselben Regeln für Ort, Arbeitgeber, Titel und Zeitraum
+    wie in der Gesamtübersicht. Nur im Umkreis. Rueckgabe: Liste
     von Dicts mit zusaetzlich 'auch_bei_ba' ('ja'/'nein') und 'branche'.
     Die Stichprobe steht nur in ihrem eigenen Blatt und fliesst nicht in
     BA-Summen oder Zeitreihen ein.
     """
-    ba_idx = {}
-    for r in ba_log:
-        ba_idx.setdefault(norm_ag(r["arbeitgeber"]), set()).add(norm_titel(r["titel"]))
-    ba_keys = [k for k in ba_idx if len(k) >= 6]
+    regional = filter_stellen(api)
+    partner = stellenpaare(filter_stellen(ba_log), regional)
     out = []
-    for r in filter_stellen(api):
-        t = norm_titel(r["titel"])
-        k = norm_ag(r["arbeitgeber"])
-        auch = bool(t) and any(t in ba_idx[b] for b in ba_keys if ag_passt(k, b))
+    for r in regional:
+        auch = r["id"] in partner
         hg = einordnung(r["titel"]).hauptgruppe
         branche = (SEGMENTE[HAUPTGRUPPEN[hg][1]] if hg in HAUPTGRUPPEN
                    else SONSTIGE)
@@ -2063,8 +2118,8 @@ def build_excel():
         sj_ag = {}
         for r in sj_offen:
             sj_ag.setdefault(r["arbeitgeber"], []).append(r)
-        ba_offen_je_key = Counter(norm_ag(r["arbeitgeber"]) for r in log
-                                  if ba_ist_offen(r, stand))
+        ba_offen_je_key = Counter(stellen_ag(r["arbeitgeber"]) for r in log
+                                  if r["titel"].strip() and ba_ist_offen(r, stand))
         sa = wb.create_sheet("ScrapJobs-Abgleich")
         sa.append(["Arbeitgeber", "Offen (Karriereseite)",
                    "davon auch in BA", "Nur auf Karriereseite",
@@ -2072,8 +2127,7 @@ def build_excel():
         zeilen = []
         for a, rs in sj_ag.items():
             auch = sum(1 for r in rs if in_ba(r))
-            k = norm_ag(a)
-            ba_n = sum(n for b, n in ba_offen_je_key.items() if ag_passt(k, b))
+            ba_n = ba_offen_je_key[stellen_ag(a)]
             zeilen.append((a, len(rs), auch, len(rs) - auch, ba_n))
         zeilen.sort(key=lambda z: (-z[3], -z[1], z[0]))
         for i, (a, n, auch, nur, ba_n) in enumerate(zeilen, start=2):
@@ -2092,11 +2146,9 @@ def build_excel():
         sa.cell(row=len(zeilen) + 3, column=3, value=gauch)
         sa.cell(row=len(zeilen) + 3, column=4, value=gn - gauch)
         sa.cell(row=len(zeilen) + 5, column=1, value=(
-            "Abgleich: gleicher Arbeitgeber (Name ohne Rechtsform, "
-            "ineinander enthalten), gleicher Stellentitel (ohne m/w/d) und "
-            f"Zeitraum hoechstens {ABGLEICH_TOLERANZ_TAGE} Tage auseinander; "
-            "jede BA-Stelle zaehlt hoechstens einmal. 'Nur auf Karriereseite' "
-            "ist der Mehrwert gegenueber der BA-Auswertung."))
+            "Für den Abgleich müssen Arbeitgeber, Titel und Einsatzort übereinstimmen. "
+            f"Die Beobachtungszeiträume dürfen höchstens {ABGLEICH_TOLERANZ_TAGE} Tage auseinanderliegen. "
+            "Jede Stelle zählt höchstens einmal. Mehrdeutige Zuordnungen bleiben getrennt."))
         stand_sj = {}
         try:
             with open(os.path.join(DATA, "scrapjobs_stand.json"),

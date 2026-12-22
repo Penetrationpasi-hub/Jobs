@@ -66,3 +66,40 @@ def test_baue_stellen_alle(tmp_path, monkeypatch):
     assert all(r["kreis"] == "Rems-Murr-Kreis" for r in alle)
     with open(tmp_path / "stellen_alle.csv", encoding="utf-8") as fh:
         assert len(list(csv.DictReader(fh))) == 5
+
+
+def test_eindeutige_paare_und_verschiedene_filialen(tmp_path, monkeypatch):
+    monkeypatch.setattr(c, "DATA", str(tmp_path))
+    date = "2026-12-22"
+    b = _ba("a", "Markt GmbH", "Verkauf", "Verkäufer", date, date)
+    s = _sj("b", "Markt", "Verkauf (w/m/d)", date, date)
+    assert len(c.baue_stellen_alle([b], [s], date)) == 1
+    assert len(c.baue_stellen_alle([b, dict(b, refnr="c")], [s], date)) == 3
+    assert len(c.baue_stellen_alle([b], [s, dict(s, id="c")], date)) == 3
+    for changes in (dict(ort="Fellbach"), dict(ort="71334 Waiblingen"),
+                    dict(arbeitgeber="Markt Süd GmbH")):
+        assert len(c.baue_stellen_alle([dict(b, **changes)], [s], date)) == 2
+    assert len(c.baue_stellen_alle([dict(b, anstellung="Teilzeit")], [dict(s, anstellung="Vollzeit")], date)) == 2
+
+
+def test_standorte_ablauf_und_ausfall(tmp_path, monkeypatch):
+    monkeypatch.setattr(c, "DATA_DIR", tmp_path)
+    job = dict(id="1", title="Koch", company="Küche", url="https://firma.de/1",
+               location="Köln", arbeitsorte=["Köln", "Stuttgart", "Waiblingen"],
+               zuletztGesehen="2026-12-15", erstmalsGesehen="2026-11-30")
+    monkeypatch.setattr(c, "lade_scrapjobs_json", lambda: {
+        "aktualisiert": "2026-12-22", "stellen": [job, dict(job, id="2", arbeitsmodell="remote"),
+            dict(job, id="3", ortQuelle="arbeitgebersitz"), dict(job, id="4", bewerbungsfrist="2026-12-21"),
+            dict(job, id="5", url="javascript:alert()"), dict(job, id="6", title=""),
+            dict(job, id="7", zuletztGesehen="2026-12-14")]})
+    def read():
+        with (tmp_path / "scrapjobs_log.csv").open() as f:
+            return list(csv.DictReader(f))
+    c.update_scrapjobs("2026-12-22")
+    assert [(r["id"], r["ort"], r["aktiv"]) for r in read()] == [("1", "Waiblingen", "ja")]
+    def offline():
+        raise OSError("offline")
+    monkeypatch.setattr(c, "lade_scrapjobs_json", offline)
+    c.update_scrapjobs("2026-12-23")
+    assert [(r["first_seen"], r["last_seen"], r["aktiv"]) for r in read()] == [
+        ("2026-11-30", "2026-12-15", "nein")]

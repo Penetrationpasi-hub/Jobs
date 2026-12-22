@@ -76,3 +76,11 @@ def test_luecke_nur_einmal_montags(tmp_path, monkeypatch):
     for _ in range(2):
         w.weekly(Workbook(), tmp_path, [], '2026-12-14', str.lower, str.lower, True)
     assert calls == [dict(date='2026-12-14', segment='S22')]
+
+
+def test_verschiedene_stellen_ids_trotz_gleichem_titel(tmp_path):
+    job = dict(arbeitgeber="Firma", ort="Stuttgart", titel="Verkauf", first_seen="2026-12-11",
+               last_seen="2026-12-13", stellen_id="BA:1")
+    report = w.build_report(tmp_path, [job, dict(job, stellen_id="BA:2")], date(2026, 12, 13),
+                            state(), [], str.lower, str.lower, False)
+    assert report["sample"] == 2
