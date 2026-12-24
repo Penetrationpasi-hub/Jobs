@@ -1,11 +1,14 @@
 {
- "aktualisiert": "2026-12-23T06:58:31+00:00",
- "abgerufen": "2026-12-23",
- "quellen_gesamt": 161,
+ "aktualisiert": "2026-12-24T06:18:48+00:00",
+ "abgerufen": "2026-12-24",
+ "quellen_gesamt": 162,
  "erfolgreiche_quellen": [
   "absolut_personal",
+  "alexander_stift",
+  "amadeus_fire",
   "auto_0e8696c8173b8bd272",
   "auto_2e3c09de4d44b7d211",
+  "auto_52cc0ef0542298311e",
   "auto_62eeb52a233f12e56b",
   "auto_6bf97723da40e3cb7f",
   "auto_89c604b8a3d142f3c2",
@@ -24,6 +27,7 @@
   "caritas_stuttgart",
   "catalent",
   "daimler_truck",
+  "db_audiotechnik",
   "dekra_arbeit",
   "deutsche_bahn",
   "deutsche_post",
@@ -60,7 +64,6 @@
   "ik_hofmann",
   "impact",
   "iss_de",
-  "jobs_bb",
   "jobs_ludwigsburg",
   "judo",
   "kaercher",
@@ -146,6 +149,6 @@
   "zfp_winnenden",
   "zvw"
  ],
- "quellen_ok": 142,
- "stellen": 14014
+ "quellen_ok": 145,
+ "stellen": 14089
 }
