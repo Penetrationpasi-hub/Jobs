@@ -1349,8 +1349,8 @@ refnr,region,beruf,titel,arbeitgeber,ort,first_seen,last_seen
 13644-306695-S,waiblingen_15km,Anwendungsprogrammierer/in,Junior Software-Entwickler (m/w/d) für den Berufseinstieg,isacon,Stuttgart,2026-07-06,2026-10-26
 13644-233223-S,waiblingen_15km,IT-Berater/in,IT-Consultant Business Analyse (m/w/d),PTA,Stuttgart,2026-07-06,2026-08-03
 13644-304764-S,waiblingen_15km,Anwendungsprogrammierer/in,Entwickler für dynamische elektronische Sparkassenformulare (m/w/d),DSV-Gruppe,Stuttgart,2026-07-06,2026-12-17
-13644-306474-S,waiblingen_15km,IT-Berater/in,Senior Consultant Energy Utilities (all genders),BCG Platinion,Stuttgart,2026-07-06,2026-12-23
-13644-306472-S,waiblingen_15km,IT-Projektkoordinator/in,AI Architect (all genders),BCG Platinion,Stuttgart,2026-07-06,2026-12-23
+13644-306474-S,waiblingen_15km,IT-Berater/in,Senior Consultant Energy Utilities (all genders),BCG Platinion,Stuttgart,2026-07-06,2026-12-24
+13644-306472-S,waiblingen_15km,IT-Projektkoordinator/in,AI Architect (all genders),BCG Platinion,Stuttgart,2026-07-06,2026-12-24
 13644-306471-S,waiblingen_15km,IT-Berater/in,Senior Consultant SAP BTP & Agentic AI (all genders),BCG Platinion,Stuttgart,2026-07-06,2026-12-24
 13644-306470-S,waiblingen_15km,IT-Berater/in,Consultant SAP BTP & Agentic AI (all genders),BCG Platinion,Stuttgart,2026-07-06,2026-12-24
 13644-243618-S,waiblingen_15km,IT-Berater/in,Senior Consultant Cybersecurity (all genders),BCG Platinion,Stuttgart,2026-07-06,2026-12-24
@@ -17802,18 +17802,18 @@ im Kaufmännischen Gebäudemanagement",Vermögen und Bau Baden-Württemberg Betr
 16134-k57824.5162-S,stuttgart_ost,Betriebsschlosser/in,Schlosser (w/m/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-24
 15874-44180423-515-S,stuttgart_ost,Koch/Köchin,Koch (m/w/d),Aramark Holding Deutschland GmbH,Stuttgart,2026-07-11,2026-08-03
 15874-44180401-515-S,stuttgart_ost,Servicekraft - Gastronomie und Gastgewerbe,Servicekraft (m/w/d),Aramark Holding Deutschland GmbH,Stuttgart,2026-07-11,2026-08-03
-16134-k57824.8192-S,stuttgart_ost,CNC-Fräser/in,CNC Dreher und CNC Fräser (m/w/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-22
-16134-k57824.8191-S,stuttgart_ost,Betriebsschlosser/in,Schlosser (w/m/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-22
-16134-k57824.7719-S,stuttgart_ost,CNC-Fräser/in,CNC Dreher und CNC Fräser (m/w/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-22
-16134-k57824.7717-S,stuttgart_ost,Betriebsschlosser/in,Schlosser (w/m/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-22
-16134-k57824.7259-S,stuttgart_ost,Betriebsschlosser/in,Schlosser (w/m/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-22
-16134-k57824.7258-S,stuttgart_ost,CNC-Fräser/in,CNC Dreher und CNC Fräser (m/w/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-22
-16134-k57824.5165-S,stuttgart_ost,"Helfer/in - Lagerwirtschaft, Transport",Mitarbeiter/in Warenannahme / Zentrallager (m/ w/ d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-22
-16134-k57824.5164-S,stuttgart_ost,CNC-Fräser/in,CNC Dreher und CNC Fräser (m/w/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-22
-16134-k57824.4830-S,stuttgart_ost,"Helfer/in - Lagerwirtschaft, Transport",Mitarbeiter/in Warenannahme / Zentrallager (m/ w/ d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-22
-16134-k57824.4827-S,stuttgart_ost,Betriebsschlosser/in,Schlosser (w/m/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-22
-16134-k57824.4708-S,stuttgart_ost,"Helfer/in - Lagerwirtschaft, Transport",Mitarbeiter/in Warenannahme / Zentrallager (m/ w/ d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-22
-16134-k57824.3958-S,stuttgart_ost,CNC-Fräser/in,CNC Dreher und CNC Fräser (m/w/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-22
+16134-k57824.8192-S,stuttgart_ost,CNC-Fräser/in,CNC Dreher und CNC Fräser (m/w/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-24
+16134-k57824.8191-S,stuttgart_ost,Betriebsschlosser/in,Schlosser (w/m/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-24
+16134-k57824.7719-S,stuttgart_ost,CNC-Fräser/in,CNC Dreher und CNC Fräser (m/w/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-24
+16134-k57824.7717-S,stuttgart_ost,Betriebsschlosser/in,Schlosser (w/m/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-24
+16134-k57824.7259-S,stuttgart_ost,Betriebsschlosser/in,Schlosser (w/m/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-24
+16134-k57824.7258-S,stuttgart_ost,CNC-Fräser/in,CNC Dreher und CNC Fräser (m/w/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-24
+16134-k57824.5165-S,stuttgart_ost,"Helfer/in - Lagerwirtschaft, Transport",Mitarbeiter/in Warenannahme / Zentrallager (m/ w/ d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-24
+16134-k57824.5164-S,stuttgart_ost,CNC-Fräser/in,CNC Dreher und CNC Fräser (m/w/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-24
+16134-k57824.4830-S,stuttgart_ost,"Helfer/in - Lagerwirtschaft, Transport",Mitarbeiter/in Warenannahme / Zentrallager (m/ w/ d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-24
+16134-k57824.4827-S,stuttgart_ost,Betriebsschlosser/in,Schlosser (w/m/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-24
+16134-k57824.4708-S,stuttgart_ost,"Helfer/in - Lagerwirtschaft, Transport",Mitarbeiter/in Warenannahme / Zentrallager (m/ w/ d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-24
+16134-k57824.3958-S,stuttgart_ost,CNC-Fräser/in,CNC Dreher und CNC Fräser (m/w/d),Socco Group GmbH NL Stuttgart-City,Stuttgart,2026-07-11,2026-12-24
 10001-1000484790-S,stuttgart_ost,IT-Administrator/in,IT-Systemadministrator in der Cannabis-Industrie gesucht,,Stuttgart,2026-07-11,2026-12-22
 13468-MC24000000814-1-S,stuttgart_ost,Kinderpflegehelfer/in,Kinderpfleger (m/w/d),ABSOLUT PersonalManagement GmbH,Stuttgart,2026-07-11,2026-08-03
 17189-w3n3mq5o5i-S,stuttgart_ost,Koch/Köchin,Commis de Cuisine (d/w/m),MHP Hotel an der Oper GmbH,Stuttgart,2026-07-11,2026-10-22
@@ -18277,7 +18277,7 @@ im Kaufmännischen Gebäudemanagement",Vermögen und Bau Baden-Württemberg Betr
 10001-1002170164-S,stuttgart_ost,Sales-Manager/in,"Springer im Außendienst (w/m/d) Neukundenakquise Direktvertrieb Bauhandwerk, Großraum Stuttgart",BTI Befestigungstechnik GmbH & Co. KG,Stuttgart,2026-07-11,2026-07-12
 12456-1503982-1-S,stuttgart_ost,Ingenieur/in - Elektrotechnik,Bauüberwacher:in Elektrotechnik,Deutsche Bahn AG,Stuttgart,2026-07-11,2026-10-27
 10001-1002168114-S,stuttgart_ost,Werkzeugmacher/in,Werkzeugmacher (m/w/d),mi FACHpersonal GmbH,Stuttgart,2026-07-11,2026-11-21
-12811-1997800-S,stuttgart_ost,Ergotherapeut/in,"ERGOTHERAPEUTIN (m/w/d)  Standort Stuttgart · Unbefristet · Voll- oder Teil..., Melius Therapie GmbH","melius Therapie GmbH - Praxis für Logopädie, Ergotherapie und Physiotherapie",Stuttgart,2026-07-11,2026-12-23
+12811-1997800-S,stuttgart_ost,Ergotherapeut/in,"ERGOTHERAPEUTIN (m/w/d)  Standort Stuttgart · Unbefristet · Voll- oder Teil..., Melius Therapie GmbH","melius Therapie GmbH - Praxis für Logopädie, Ergotherapie und Physiotherapie",Stuttgart,2026-07-11,2026-12-24
 12456-1503287-1-S,stuttgart_ost,Elektroniker/in - Geräte und Systeme,Bauleiter:in oder Bauüberwacher:in Hochbau,Deutsche Bahn AG,Stuttgart,2026-07-11,2026-07-31
 12456-1503288-1-S,stuttgart_ost,Ingenieur/in - Automatisierungstechnik,Bauüberwacher:in Telekommunikationstechnik,Deutsche Bahn AG,Stuttgart,2026-07-11,2026-08-03
 12456-1500375-1-S,stuttgart_ost,Ingenieur/in - Elektrotechnik,Senior Fachplaner:in und Prüfsachverständige:r (PSV PP) Leit- und Sicherungstechnik,Deutsche Bahn AG,Stuttgart,2026-07-11,2026-08-03
@@ -21419,7 +21419,7 @@ im Kaufmännischen Gebäudemanagement",Vermögen und Bau Baden-Württemberg Betr
 10001-1002049468-S,rems-murr-kreis,Gesundheits- und Krankenpflegehelfer/in,Pflegehilfskraft (m|w|d) für unsere ambulante Tourenpflege in Plüderhausen,Pflegedienst Lebenswert  GmbH,Plüderhausen,2026-07-17,2026-11-21
 10000-1206193163-S,rems-murr-kreis,Berufskraftfahrer/in,Berufskraftfahrer im Fernverkehr (m/w/d),Schweitzer GmbH & Co. KG,"Ludwigsburg, Württemberg",2026-07-17,2026-11-21
 10001-1003094624-S,rems-murr-kreis,Gesundheitsmanager/in,Projektmanager (w/m/d) für die  Stabstelle Projektmanagement und Unternehmensentwicklung,Ortema GmbH,Markgröningen,2026-07-17,2026-07-31
-10001-1001658600-S,rems-murr-kreis,Verkäufer/in,Verkäufer (m/w/d),Action Deutschland GmbH,"Ludwigsburg, Württemberg",2026-07-17,2026-12-22
+10001-1001658600-S,rems-murr-kreis,Verkäufer/in,Verkäufer (m/w/d),Action Deutschland GmbH,"Ludwigsburg, Württemberg",2026-07-17,2026-12-24
 13635-02654ba1_JB5142761-S,rems-murr-kreis,Pflegefachmann/-frau (Altenpflege),Pflegefachkraft ambulante Pflege (m/w/d),Evangelische Heimstiftung GmbH,Bietigheim-Bissingen,2026-07-17,2026-07-21
 10000-1206490820-S,rems-murr-kreis,Löter/in,Kabelkonfektionierer/in (m/w/d),elko Verbindungstechnik GmbH,Kirchheim am Neckar,2026-07-17,2026-07-24
 10001-1002425858-S,rems-murr-kreis,Zahntechniker/in,Zahntechniker (m/w/d) ab sofort gesucht,Dr. Jens Faßnacht - Facharzt MKG-Chirurgie,"Ludwigsburg, Württemberg",2026-07-17,2026-11-21
@@ -24815,7 +24815,7 @@ im Kaufmännischen Gebäudemanagement",Vermögen und Bau Baden-Württemberg Betr
 10001-1003425815-S,waiblingen_30km,HR Business Partner,HR Business Partner,Westhouse Professionals GmbH,Renningen,2026-07-23,2026-08-01
 12456-1572845-1-S,waiblingen_30km,Gärtner/in - Garten- und Landschaftsbau,Facharbeiter:in für Bau und Vegetationspflege,Deutsche Bahn AG,Kornwestheim,2026-07-23,2026-11-25
 12456-1574430-1-S,waiblingen_30km,Garten-/Landschaftsgestalter/in,Gärtner:in im Garten- und Landschaftsbau zur Vegetationspflege,Deutsche Bahn AG,Stuttgart,2026-07-23,2026-11-21
-18279-405-7890-e167c-S,waiblingen_30km,Verkäufer/in,Verkäufer (m/w/d) Vollzeit,Netto Marken-Discount Stiftung & Co. KG,"Ludwigsburg, Württemberg",2026-07-23,2026-12-22
+18279-405-7890-e167c-S,waiblingen_30km,Verkäufer/in,Verkäufer (m/w/d) Vollzeit,Netto Marken-Discount Stiftung & Co. KG,"Ludwigsburg, Württemberg",2026-07-23,2026-12-24
 19220-ea16abdb28a50e24-S,rems-murr-kreis,"Filialleiter/in, Verkaufsstellenleiter/in",Filialleiter Region Gaildorf (m/w/d),Lidl Dienstleistung GmbH & Co. KG,Gaildorf,2026-07-23,2026-10-29
 19220-bad52d4e5fbec4c8-S,rems-murr-kreis,Verkäufer/in,Verkäufer Teilzeit (m/w/d),Lidl Dienstleistung GmbH & Co. KG,Gaildorf,2026-07-23,2026-10-13
 19192-251007-68339534-S,rems-murr-kreis,Buchbindermeister/in/Bachelor Professional im Buchbinder-Handwerk,Walzenfahrer:in (m/w/d) Asphalteinbau,"STRABAG GmbH, Direktion Baden-Württemberg, Bereich Bretzfeld",Bretzfeld,2026-07-23,2026-07-24
@@ -33805,7 +33805,7 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 12513-0007656718-S,waiblingen_30km,Softwareentwickler/in,System Engineer / Elektrotechniker  (gn),ICS - Informatik Consulting Systems GmbH (THINK SAFE THINK ICS),Stuttgart,2026-10-08,2026-10-21
 16134-k57824.43663-S,waiblingen_30km,Betriebsschlosser/in,Schlosser (m/w/d),SOCCO Leonberg GmbH,Erdmannhausen,2026-10-08,2026-10-20
 18394-973469313-S,waiblingen_30km,"Filialleiter/in, Verkaufsstellenleiter/in","STELLVERTRETENDE/R FILIALLEITER/IN (M/W/D) - Schorndorf (32-37,5 Std)",JYSK SE,"Schorndorf, Württemberg",2026-10-08,2026-10-26
-19220-9fc4f383dc6ee0ff-S,waiblingen_30km,"Filialleiter/in, Verkaufsstellenleiter/in",Filialleiter Region Esslingen-Mettingen (m/w/d),Lidl Dienstleistung GmbH & Co. KG,Esslingen am Neckar,2026-10-08,2026-12-23
+19220-9fc4f383dc6ee0ff-S,waiblingen_30km,"Filialleiter/in, Verkaufsstellenleiter/in",Filialleiter Region Esslingen-Mettingen (m/w/d),Lidl Dienstleistung GmbH & Co. KG,Esslingen am Neckar,2026-10-08,2026-12-24
 14922-143782-S,waiblingen_30km,Verkäufer/in - Nahrungsmittelhandwerk,Verkäufer Bäckerei / Bäckereifachkraft (m/w/d),DEM Personalservice GmbH,"Murr, Württemberg",2026-10-08,2026-10-25
 10001-1003573416-S,waiblingen_30km,Speditionskaufmann/-frau,Industriekaufmann (aGw*),Lindner SE,Stuttgart,2026-10-08,2026-10-15
 10001-1003573381-S,waiblingen_30km,Speditionskaufmann/-frau,Logistikkoordinator (aGw*),Lindner SE,Stuttgart,2026-10-08,2026-10-15
@@ -35885,7 +35885,7 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 12811-2331543-S,waiblingen_30km,Assistent/in - Steuerberatung,"Senior Consultant im Bereich Steuern (m/w/d), Stuttgart",Baker Tilly,Stuttgart,2026-10-08,2026-10-22
 12811-2331463-S,waiblingen_30km,Betriebswirt/in (Hochschule) - Rechnungswesen und Controlling,"Senior Consultant im Bereich Tax & Accounting (m/w/d),Düsseldorf,Berlin,Dor...",Baker Tilly,Stuttgart,2026-10-08,2026-10-14
 14087-F0BI6SRR688BORNA-S,waiblingen_30km,Maler- und Lackierermeister/in/Bachelor Professional im Maler- und Lackierer-Handwerk,Monteurleiter (m/w/d) Bausanierung,avanti GmbH,Stuttgart,2026-10-08,2026-10-12
-10000-1207653126-S,waiblingen_30km,Verwaltungsfachangestellte/r - Kirchenverwaltung - evangelische Kirche,Verwaltungsfachkraft – Assistenz der Gemeindeleitung,Ev. Gesamtkirchengemeinde Esslingen,Esslingen am Neckar,2026-10-08,2026-12-23
+10000-1207653126-S,waiblingen_30km,Verwaltungsfachangestellte/r - Kirchenverwaltung - evangelische Kirche,Verwaltungsfachkraft – Assistenz der Gemeindeleitung,Ev. Gesamtkirchengemeinde Esslingen,Esslingen am Neckar,2026-10-08,2026-12-24
 19146-100014470490-S,waiblingen_30km,Kaufmann/-frau - Büromanagement,Finanzsachbearbeitung (m/w/d),Evang. Gesamtkirchengemeinde Esslingen am Neckar,Esslingen am Neckar,2026-10-08,2026-10-28
 10000-1208112665-S,waiblingen_30km,Musiker/in - Instrumentalmusik,Tenorsaxophonistin / Tenorsaxophonist (w/m/d),"Präsidium Technik,Logistik Service der Polizei Land BW",Böblingen,2026-10-08,2026-10-12
 12147-20260924225664-S,waiblingen_30km,Kommissionierer/in,Kommissionierer (m/w/d),JobImpulse Süd GmbH Esslingen,Neuhausen auf den Fildern,2026-10-08,2026-10-17
@@ -56994,8 +56994,8 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 18989-984542061-S,waiblingen_30km,CRM-Consultant,Consultant CRM - SAP Customer Experience (w/m/d),PricewaterhouseCoopers GmbH WPG,Stuttgart,2026-11-18,2026-11-18
 18989-984542088-S,waiblingen_30km,Berater/in - digitale Transformation,Consultant Salesforce (w/m/d),PricewaterhouseCoopers GmbH WPG,Stuttgart,2026-11-18,2026-11-18
 18989-984542034-S,waiblingen_30km,Wirtschaftsprüfer/in,Senior Consultant Audit (w/m/d),PricewaterhouseCoopers GmbH WPG,Stuttgart,2026-11-18,2026-12-24
-18989-984542019-S,waiblingen_30km,Leiter/in - Controlling,Manager Controlling & Performance Management (w/m/d),PricewaterhouseCoopers GmbH WPG,Stuttgart,2026-11-18,2026-12-23
-18989-984541977-S,waiblingen_30km,ERP-Berater/in - ERP-Consultant,Senior Consultant SAP HCM Payroll (w/m/d),PricewaterhouseCoopers GmbH WPG,Stuttgart,2026-11-18,2026-12-23
+18989-984542019-S,waiblingen_30km,Leiter/in - Controlling,Manager Controlling & Performance Management (w/m/d),PricewaterhouseCoopers GmbH WPG,Stuttgart,2026-11-18,2026-12-24
+18989-984541977-S,waiblingen_30km,ERP-Berater/in - ERP-Consultant,Senior Consultant SAP HCM Payroll (w/m/d),PricewaterhouseCoopers GmbH WPG,Stuttgart,2026-11-18,2026-12-24
 18989-984541897-S,waiblingen_30km,Berater/in - digitale Transformation,Consultant Projektmanagement Public Sector (w/m/d),PricewaterhouseCoopers GmbH WPG,Stuttgart,2026-11-18,2026-11-18
 18989-984545106-S,waiblingen_30km,Steuerberater/in,Volljurist Tax Litigation (w/m/d),PricewaterhouseCoopers GmbH WPG,Stuttgart,2026-11-18,2026-11-19
 18989-984545046-S,waiblingen_30km,Unternehmensberater/in,Senior Manager AWS Cloud & AI Strategy (w/m/d),PricewaterhouseCoopers GmbH WPG,Stuttgart,2026-11-18,2026-12-24
@@ -58893,8 +58893,8 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 10001-1004051576-S,waiblingen_50km,Tischlermeister/in/Bachelor Professional im Tischler-Handwerk,Meister/Abteilungsleiter m/w/d,TeamPower Personaldienstleistungs GmbH,Pforzheim,2026-11-22,2026-11-25
 14471-MC5N7I16U98T5NRL-S,waiblingen_50km,Bürokaufmann/-frau,Bürokauffrau (m/w/d),Trio Personalmanagement Bretten GmbH Niederlassung Heilbronn,Pforzheim,2026-11-22,2026-11-25
 14471-Y4ILWLQSQN3W5UFJ-S,waiblingen_50km,Buchhalter/in,Sachbearbeiter Einkauf (m/w/d),Trio Personalmanagement Bretten GmbH Niederlassung Heilbronn,Pforzheim,2026-11-22,2026-11-25
-12982-JS-SAM28552216-S,waiblingen_50km,Sozialarbeiter/in / Sozialpädagoge/-pädagogin,SozialpädagogIn (m/w/d),FAZIT GmbH,Pforzheim,2026-11-22,2026-12-14
-16339-JS-BAX28552216-S,waiblingen_50km,Erzieher/in - Jugend- und Heimerziehung,Erzieher/in (m/w/d) Mädchenwohngruppe,FAZIT - Gesellschaft für lösungsorientierte Jugendhilfe mbH,Pforzheim,2026-11-22,2026-12-12
+12982-JS-SAM28552216-S,waiblingen_50km,Erzieher/in - Jugend- und Heimerziehung,SozialpädagogIn / SozialarbeiterIn / ErzieherIn (m/w/d),FAZIT - Gesellschaft für lösungsorientierte Jugendhilfe mbH,Pforzheim,2026-11-22,2026-12-24
+16339-JS-BAX28552216-S,waiblingen_50km,Erzieher/in - Jugend- und Heimerziehung,Erzieher/in (m/w/d) Vollzeit,FAZIT - Gesellschaft für lösungsorientierte Jugendhilfe mbH,Pforzheim,2026-11-22,2026-12-24
 14927-vci1h1le2a-S,waiblingen_50km,Einzelhandelskaufmann/-frau,stellvertretende Filialleitung (m/w/d) - Pforzheim-Am Mühlkanal,dennree GmbH,Pforzheim,2026-11-22,2026-12-17
 17338-48bcafc89aa7d8c25f-S,waiblingen_50km,Softwareentwickler/in,Software Engineer (m/w) – Digital Solutions,Delta-A Business Services GmbH,Gäufelden,2026-11-22,2026-11-29
 17560-74969d29c4af47d-S,waiblingen_50km,Qualitätskontrolleur/in,Helfer/in in der Qualitätskontrolle (m/w/d),AlphaConsult Premium KG,Mühlacker,2026-11-22,2026-11-25
@@ -64078,9 +64078,9 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 14751-373A151582-S,waiblingen_50km,Chemielaborant/in,Chemielaborant / Chemisch-technischer Assistent (m/w/d),Tempton Personaldienstleistungen GmbH NL Ludwigsburg,"Ludwigsburg, Württemberg",2026-12-02,2026-12-24
 14751-373A151565-S,waiblingen_50km,CNC-Fachkraft/NC-Anwendungsfachmann/-frau,CNC-Programmierer Siemens (m/w/d),Tempton Personaldienstleistungen GmbH NL Ludwigsburg,"Ludwigsburg, Württemberg",2026-12-02,2026-12-24
 14751-373A151563-S,waiblingen_50km,Lohn- und Gehaltsbuchhalter/in,Lohn- und Gehaltsbuchhalter / Payroll / HR (m/w/d),Tempton Personaldienstleistungen GmbH NL Ludwigsburg,"Ludwigsburg, Württemberg",2026-12-02,2026-12-14
-14751-373A152140-S,waiblingen_50km,Berufskraftfahrer/in,LKW-Fahrer / Berufskraftfahrer Fernverkehr (m/w/d),Tempton Personaldienstleistungen GmbH NL Ludwigsburg,"Ludwigsburg, Württemberg",2026-12-02,2026-12-23
+14751-373A152140-S,waiblingen_50km,Berufskraftfahrer/in,LKW-Fahrer / Berufskraftfahrer Fernverkehr (m/w/d),Tempton Personaldienstleistungen GmbH NL Ludwigsburg,"Ludwigsburg, Württemberg",2026-12-02,2026-12-24
 14751-373A152122-S,waiblingen_50km,Disponent/in - Güterverkehr,Disponent (m/w/d),Tempton Personaldienstleistungen GmbH NL Ludwigsburg,"Ludwigsburg, Württemberg",2026-12-02,2026-12-14
-14751-373A152411-S,waiblingen_50km,Servicetechniker/in - Land- und Baumaschinen,Servicetechniker (m/w/d),Tempton Personaldienstleistungen GmbH NL Ludwigsburg,"Ludwigsburg, Württemberg",2026-12-02,2026-12-23
+14751-373A152411-S,waiblingen_50km,Servicetechniker/in - Land- und Baumaschinen,Servicetechniker (m/w/d),Tempton Personaldienstleistungen GmbH NL Ludwigsburg,"Ludwigsburg, Württemberg",2026-12-02,2026-12-24
 14751-373A151571-S,waiblingen_50km,Schweißer/in,Schweißer (m/w/d),Tempton Personaldienstleistungen GmbH NL Ludwigsburg,"Ludwigsburg, Württemberg",2026-12-02,2026-12-24
 14751-373A151553-S,waiblingen_50km,Mechatroniker/in,Mechatroniker bis 24€ (m/w/d),Tempton Personaldienstleistungen GmbH NL Ludwigsburg,"Ludwigsburg, Württemberg",2026-12-02,2026-12-24
 14751-373A151968-S,waiblingen_50km,"Maschinen- und Anlagenführer/in - Metall-, Kunststofftechnik",Maschinenbediener (m/w/d),Tempton Personaldienstleistungen GmbH NL Ludwigsburg,"Ludwigsburg, Württemberg",2026-12-02,2026-12-24
@@ -64140,8 +64140,8 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 12951-1deb3da9-0f61-4080--S,waiblingen_50km,Außendienstmitarbeiter/in,Außendienstmitarbeiter (m/w/d) - Schorndorf,Thermondo,"Schorndorf, Württemberg",2026-12-02,2026-12-21
 10000-1208828028-S,waiblingen_50km,Zimmerermeister/in/Bachelor Professional im Zimmerer-Handwerk,Technischer Objektmanager / Bautechniker (m/w/d),Massivbau GmbH,Stuttgart,2026-12-02,2026-12-24
 12811-2389270-S,waiblingen_50km,ERP-Organisator/in,"SAP Berater als Dozent / Trainer (m/w/d),Berlin,Leipzig,Frankf...",COMCAVE.GROUP®,Stuttgart,2026-12-02,2026-12-16
-12147-20261201228735-S,waiblingen_50km,Werkzeugmacher/in,Werkzeugmacher (m/w/d),JobImpulse Süd GmbH Esslingen,Esslingen am Neckar,2026-12-02,2026-12-23
-12147-20261201228717-S,waiblingen_50km,Werkzeugmacher/in,Werkzeugmacher (m/w/d),JobImpulse Süd GmbH Esslingen,Esslingen am Neckar,2026-12-02,2026-12-23
+12147-20261201228735-S,waiblingen_50km,Werkzeugmacher/in,Werkzeugmacher (m/w/d),JobImpulse Süd GmbH Esslingen,Esslingen am Neckar,2026-12-02,2026-12-24
+12147-20261201228717-S,waiblingen_50km,Werkzeugmacher/in,Werkzeugmacher (m/w/d),JobImpulse Süd GmbH Esslingen,Esslingen am Neckar,2026-12-02,2026-12-24
 12147-20261201228715-S,waiblingen_50km,Metallbauer/in - Konstruktionstechnik,Metallbauer (m/w/d) Konstruktionstechnik,JobImpulse Süd GmbH Esslingen,Esslingen am Neckar,2026-12-02,2026-12-24
 14751-373A154527-S,waiblingen_50km,Lager- und Transportarbeiter/in,Kommissionierer (m/w/d),Tempton Personaldienstleistungen GmbH NL Esslingen,Esslingen am Neckar,2026-12-02,2026-12-24
 14751-373A153932-S,waiblingen_50km,Fachlagerist/in,Fachkraft für Lagerlogistik (m/w/d),Tempton Personaldienstleistungen GmbH NL Esslingen,Esslingen am Neckar,2026-12-02,2026-12-24
@@ -71074,7 +71074,7 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 12265-333396_JB5321947-S,waiblingen_50km,Projektingenieur/in,Projektmanager Automotive (m/w/d),FERCHAU GmbH Niederlassung Stuttgart Mobility,Stuttgart,2026-12-14,2026-12-24
 12265-401383_JB5321925-S,waiblingen_50km,Mechatroniker/in,Mechatroniker Automotive (m/w/d),FERCHAU GmbH Niederlassung Stuttgart Mobility,Stuttgart,2026-12-14,2026-12-24
 12688-REG-48611-RJA-S,waiblingen_50km,Büroassistent/in,Private Banking Assistenz (m/w/d) Vollzeit / Teilzeit,Fürst Fugger Privatbank Aktiengesellschaft,Stuttgart,2026-12-14,2026-12-24
-12951-379caa4b-c77a-4834--S,waiblingen_50km,Ingenieur/in - Elektrotechnik,Technischer Projektkoordinator (m/w/d) | Anlagenmechaniker SHK (m/w/d),Ista Express Service GmbH,Stuttgart,2026-12-14,2026-12-23
+12951-379caa4b-c77a-4834--S,waiblingen_50km,Ingenieur/in - Elektrotechnik,Technischer Projektkoordinator | Anlagenmechaniker SHK (m/w/d),Ista Express Service GmbH,Stuttgart,2026-12-14,2026-12-24
 12518-BTYLEZ-D4V-S,waiblingen_50km,Restaurantfachmann/-frau,Schichtleitung Cube Restaurant (m/w/d),Cube Restaurant GmbH & Co. KG,Stuttgart,2026-12-14,2026-12-24
 12518-NINW3Y-PGF-S,waiblingen_50km,Betriebsleiter/in - Hotel und Gaststätten/Bachelor Professional in Ernährungs- und Versorgungsmanagement,Schichtleitung o.T. Bar m/w/d in Voll-/ oder Teilzeit,Cube Restaurant GmbH & Co. KG,Stuttgart,2026-12-14,2026-12-24
 12518-8PTPR6-IG7-S,waiblingen_50km,Hostess/Host,Hostess/Empfangsmitarbeiter m/w/d,Cube Restaurant GmbH & Co. KG,Stuttgart,2026-12-14,2026-12-24
@@ -71303,13 +71303,13 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 10001-1004152440-S,waiblingen_50km,Servicefahrer/in,Servicefahrer (m/w/d) – Entsorgungslogistik im Großraum Stuttgart,enretec GmbH,Stuttgart,2026-12-15,2026-12-24
 15006-k40180.6384-S,waiblingen_50km,Ingenieur/in - Verpackungstechnik,Logistik- und Verpackungsplaner (m/w/d),prognum Automotive GmbH,Stuttgart,2026-12-15,2026-12-24
 13410-k13572.16017-S,waiblingen_50km,Prozessmanager/in - Produktionstechnologie,Architekt Senior (w/m/d),Guldberg GmbH,Stuttgart,2026-12-15,2026-12-24
-12688-REG-48685-RJA-S,waiblingen_50km,Verkäufer/in,Verkaufsberater (m/w/d) - Stuttgart,BYD Mobility GmbH,Stuttgart,2026-12-15,2026-12-23
-12456-1663751-1-S,waiblingen_50km,Ingenieur/in - Bau,Technische:r Betriebsleiter:in - Brandschutz (w/m/d),Deutsche Bahn AG,Stuttgart,2026-12-15,2026-12-23
-12513-0007664994-S,waiblingen_50km,Key-Account-Manager/in,Key Account Manager (m/w/d) Intralogistik,AFT Automatisierungs- und Fördertechnik GmbH & Co.KG,Stuttgart,2026-12-15,2026-12-23
-12688-REG-48716-RJA-S,waiblingen_50km,Büroassistent/in,Assistenz Private Banking Stuttgart (m/w/d),Fürst Fugger Privatbank Aktiengesellschaft,Stuttgart,2026-12-15,2026-12-23
+12688-REG-48685-RJA-S,waiblingen_50km,Verkäufer/in,Verkaufsberater (m/w/d) - Stuttgart,BYD Mobility GmbH,Stuttgart,2026-12-15,2026-12-24
+12456-1663751-1-S,waiblingen_50km,Ingenieur/in - Bau,Technische:r Betriebsleiter:in - Brandschutz (w/m/d),Deutsche Bahn AG,Stuttgart,2026-12-15,2026-12-24
+12513-0007664994-S,waiblingen_50km,Key-Account-Manager/in,Key Account Manager (m/w/d) Intralogistik,AFT Automatisierungs- und Fördertechnik GmbH & Co.KG,Stuttgart,2026-12-15,2026-12-24
+12688-REG-48716-RJA-S,waiblingen_50km,Büroassistent/in,Assistenz Private Banking Stuttgart (m/w/d),Fürst Fugger Privatbank Aktiengesellschaft,Stuttgart,2026-12-15,2026-12-24
 13635-b9a1ef8e_JB5322373-S,waiblingen_50km,Anlagenmechaniker/in,Anlagenmechaniker (m/w/d)| SHK| Wärmepumpe| unterschiedliche Standorte,Vilor GmbH,Stuttgart,2026-12-15,2026-12-21
-13635-997e944b_JB5321678-S,waiblingen_50km,Elektrotechnikermeister/in/Bachelor Professional im Elektrotechniker-Handwerk,Objektleiter Facility Management (m/w/d),Eberhardt Service Group GmbH,Stuttgart,2026-12-15,2026-12-23
-12514-202612sbbwirs01-S,waiblingen_50km,Revisor/in,Revisor- Internal Audit (m/w/d),Sparda-Bank Baden-Württemberg eG,Stuttgart,2026-12-15,2026-12-23
+13635-997e944b_JB5321678-S,waiblingen_50km,Elektrotechnikermeister/in/Bachelor Professional im Elektrotechniker-Handwerk,Objektleiter Facility Management (m/w/d),Eberhardt Service Group GmbH,Stuttgart,2026-12-15,2026-12-24
+12514-202612sbbwirs01-S,waiblingen_50km,Revisor/in,Revisor- Internal Audit (m/w/d),Sparda-Bank Baden-Württemberg eG,Stuttgart,2026-12-15,2026-12-24
 12811-2397696-S,waiblingen_50km,Application-Engineer/-Manager/in,"Specialist Business Intelligence & Application Integration (w/m/d), Stuttgart",Gleiss Lutz Support,Stuttgart,2026-12-15,2026-12-24
 14751-373A155223-S,waiblingen_50km,Kaufmann/-frau - Bürokommunikation,Teamassistenz (m/w/d),Tempton Personaldienstleistungen GmbH NL Ludwigsburg Office,"Ludwigsburg, Württemberg",2026-12-15,2026-12-24
 14751-373A155221-S,waiblingen_50km,Sachbearbeiter/in - Einkauf,Senior Sachbearbeiter (m/w/d) Einkauf & Rechnungswesen,Tempton Personaldienstleistungen GmbH NL Ludwigsburg Office,"Ludwigsburg, Württemberg",2026-12-15,2026-12-24
@@ -73002,7 +73002,7 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 14751-112A3233-S,waiblingen_50km,Finanzbuchhalter/in,Finanzbuchhalter (m/w/x) in Teilzeit,Effenberger & Klaus GmbH,Kirchheim unter Teck,2026-12-16,2026-12-24
 13151-1665189-1-S,waiblingen_50km,Sozialversicherungsfachangestellte/r - allgemeine Krankenversicherung,Kundenberater*in Mercedes-Benz BKK,Mercedes-Benz Group AG,Sindelfingen,2026-12-16,2026-12-24
 12908-065615136-S,waiblingen_50km,Elektroniker/in - Geräte und Systeme,Elektriker (m/w/d) in Vollzeit,RAS Reinhardt Maschinenbau GmbH,Sindelfingen,2026-12-16,2026-12-24
-10000-1209061910-S,waiblingen_50km,Arbeitsvorbereiter/in,TECHNIKER/ MEISTER für die AV (M/W/D),3P-Factory GmbH,"Wangen, Kreis Göppingen",2026-12-16,2026-12-23
+10000-1209061910-S,waiblingen_50km,Arbeitsvorbereiter/in,TECHNIKER/ MEISTER für die AV (M/W/D),3P-Factory GmbH,"Wangen, Kreis Göppingen",2026-12-16,2026-12-24
 17840-44630002-1213-S,waiblingen_50km,Qualitätsingenieur/in,Qualitätsingenieur (m/w/d) Elektronikbaugruppen und Endgeräte,Endress + Hauser Conducta GmbH & Co KG,"Gerlingen, Württemberg",2026-12-16,2026-12-24
 13905-k21457.2096-S,waiblingen_50km,Kundenberater/in - Gartenbau,Berater (m/w/d) im Verkauf - Gartenbau,hagebaucentrum Bolay GmbH & Co.KG,Rutesheim,2026-12-16,2026-12-24
 12147-20261216229363-S,waiblingen_50km,Lager- und Transportarbeiter/in,Lager- und Transportarbeiter (m/w/d),JobImpulse Süd GmbH Esslingen,"Lorch, Württemberg",2026-12-16,2026-12-24
@@ -74217,7 +74217,7 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 16938-3738_JB5326470-S,waiblingen_50km,Anästhesietechnische/r Assistent/in,ATA / Pflegefachkraft  Anästhesie Herzzentrum (m/w/d),Klinikum der Landeshauptstadt Stuttgart gKAöR,Stuttgart,2026-12-18,2026-12-24
 16938-3724_JB5326469-S,waiblingen_50km,Gesundheits- und Krankenpfleger/in,Pflegefachkraft mit Onkologischer Fachweiterbildung (m/w/d),Klinikum der Landeshauptstadt Stuttgart gKAöR,Stuttgart,2026-12-18,2026-12-24
 16938-3715_JB5326468-S,waiblingen_50km,Operationstechnische/r Assistent/in,OTA/ Pflegefachkraft für den Hyprid-OP (m/w/d),Klinikum der Landeshauptstadt Stuttgart gKAöR,Stuttgart,2026-12-18,2026-12-24
-16938-3712_JB5326467-S,waiblingen_50km,Gesundheits- und Krankenpfleger/in,Pflegefachkraft IMC Station (m/w/d),Klinikum der Landeshauptstadt Stuttgart gKAöR,Stuttgart,2026-12-18,2026-12-23
+16938-3712_JB5326467-S,waiblingen_50km,Gesundheits- und Krankenpfleger/in,Pflegefachkraft IMC Station (m/w/d),Klinikum der Landeshauptstadt Stuttgart gKAöR,Stuttgart,2026-12-18,2026-12-24
 16938-2392_JB5326466-S,waiblingen_50km,Medizinisch-technische/r Radiologieassistent/in,Medizinischer Technologe in der Strahlentherapie (w/m/d),Klinikum der Landeshauptstadt Stuttgart gKAöR,Stuttgart,2026-12-18,2026-12-24
 16938-1920_JB5326465-S,waiblingen_50km,Assistenzarzt/-ärztin,Assistenzarzt/ Assistenzärztin  Psychiatrie  Psychotherapie (m/w/d),Klinikum der Landeshauptstadt Stuttgart gKAöR,Stuttgart,2026-12-18,2026-12-24
 16938-1802_JB5326464-S,waiblingen_50km,Lehrkraft - Schulen im Gesundheitswesen,Pflegepädagogin (m/w/d) 80 -100 %,Klinikum der Landeshauptstadt Stuttgart gKAöR,Stuttgart,2026-12-18,2026-12-24
@@ -74368,7 +74368,7 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 12688-REG-49010-RJA-S,waiblingen_50km,Kaufmann/-frau - Einzelhandel,Verkäufer / Einzelhandelskaufmann Getränke (m/w/d),Thomas Auracher,Güglingen,2026-12-18,2026-12-24
 10001-1004179773-S,waiblingen_50km,Schulbegleiter/in,Schulbegleitung (m/w/d) in Sindelfingen (Grundschule Darmsheim),Lebenshilfe für Menschen Ortsverein Sindelfingen e. V.,Sindelfingen,2026-12-18,2026-12-24
 12054-P8QKZMRVQLR010RX-S,waiblingen_50km,Industrieelektriker/in - Betriebstechnik,Elektriker (m/w/d),temPERSO Rummel & Glass GmbH,"Heilbronn, Neckar",2026-12-18,2026-12-24
-11858-SDE-140304-STA-S,waiblingen_50km,Pädagoge/Pädagogin,Grundschullehrer (m/w/d),Phorms Josef-Schwarz-Schule in Erlenbach / Heilbronn,"Heilbronn, Neckar",2026-12-18,2026-12-23
+11858-SDE-140304-STA-S,waiblingen_50km,Pädagoge/Pädagogin,Grundschullehrer (m/w/d),Phorms Josef-Schwarz-Schule in Erlenbach / Heilbronn,"Heilbronn, Neckar",2026-12-18,2026-12-24
 12054-DR8LJUY5WRR69DM4-S,waiblingen_50km,Gießereimechaniker/in,Gießer (m/w/d),temPERSO Rummel & Glass GmbH,"Heilbronn, Neckar",2026-12-18,2026-12-24
 12054-CHGRKENC08X3WI7X-S,waiblingen_50km,"Helfer/in - Kunststoff, Kautschuk",Produktionshelfer (m/w/d),temPERSO Rummel & Glass GmbH,"Heilbronn, Neckar",2026-12-18,2026-12-24
 12521-ZWY4YSKQBIGP60HV-S,waiblingen_50km,Bautischler/in,Schreiner (m/w/d) in Heimsheim,hsi personaldienste hart & schenk GmbH,Heimsheim,2026-12-18,2026-12-24
@@ -74647,7 +74647,7 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 12586-44638080-1218-S,waiblingen_50km,IT-Administrator/in,(Senior) Systems Engineer SIEM Administrator (m/w/d),Bausparkasse Schwäbisch Hall AG,Schwäbisch Hall,2026-12-19,2026-12-23
 13812-BB-388376-7878-6269-S,waiblingen_50km,Altenpflegehelfer/in,Pflegehelfer (w/m/d),Alpenland -Pflege-u.Altenheim Betriebsgesellschaft mbH Haus der Betreuung und Pflege,Öhringen,2026-12-19,2026-12-23
 13812-BB-388372-7878-8504-S,waiblingen_50km,Fachaltenpfleger/in - Psychiatrie,Fachkraft für Gerontopsychiatrie  (w/m/d),Alpenland -Pflege-u.Altenheim Betriebsgesellschaft mbH Haus der Betreuung und Pflege,Öhringen,2026-12-19,2026-12-23
-12456-1666006-1-S,waiblingen_50km,Fachkraft - Gastronomie,Servicespezialist für Fahrgäste im mobilen Service (w/m/d),DB Zeitarbeit GmbH,"Heilbronn, Neckar",2026-12-19,2026-12-23
+12456-1666006-1-S,waiblingen_50km,Fachkraft - Gastronomie,Servicespezialist für Fahrgäste im mobilen Service (w/m/d),DB Zeitarbeit GmbH,"Heilbronn, Neckar",2026-12-19,2026-12-24
 12288-5032162944-S,waiblingen_50km,Verkaufssachbearbeiter/in,Mitarbeiter (m/w/d) Vertriebsinnendienst – Betreuung des französischsprachigen Marktes,Talentim GmbH,Tübingen,2026-12-19,2026-12-22
 12288-5032169073-S,waiblingen_50km,Buchhalter/in,Mitarbeiter Buchhaltung (m/w/d),Talentim GmbH,Tübingen,2026-12-19,2026-12-22
 14225-a3cff6169cbf3219-S,waiblingen_50km,Chemielaborant/in,Werkstoffprüfer (m/w/d),Franz Binder GmbH & Co. Elektrische Bauelemente KG,Neckarsulm,2026-12-19,2026-12-23
@@ -74976,7 +74976,7 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 12265-400306_JB5327242-S,waiblingen_50km,Technische/r Produktdesigner/in (ohne Fachrichtungen),Technischer Produktdesigner (m/w/d),FERCHAU GmbH Niederlassung Heilbronn,"Heilbronn, Neckar",2026-12-21,2026-12-24
 10001-1004185491-S,waiblingen_50km,Recruiter/in,Praktikant:in / Werkstudent:in (m/w/d) Recruiting,Halbauer GmbH,Uhingen,2026-12-21,2026-12-24
 11119-5032903066-S,waiblingen_50km,Konstruktionsmechaniker/in - Feinblechbautechnik,"Konstruktionsmechaniker/in (m/w/d) – Technik im Kopf, Handwerk im Blut!",Benz GmbH Personaldienstleistungen,Weilheim an der Teck,2026-12-21,2026-12-24
-11119-5032904232-S,waiblingen_50km,Helfer/in - Metallbearbeitung,Maschinenbediener/in (m/w/d),Benz GmbH Personaldienstleistungen,Weilheim an der Teck,2026-12-21,2026-12-23
+11119-5032904232-S,waiblingen_50km,Helfer/in - Metallbearbeitung,Maschinenbediener/in (m/w/d),Benz GmbH Personaldienstleistungen,Weilheim an der Teck,2026-12-21,2026-12-24
 11119-5032905859-S,waiblingen_50km,Maschinen- und Anlagenführer/in - Druckweiter- und Papierverarbeitung,Maschinen- und Anlagenführer/in (m/w/d) – Technikprofi für moderne Produktionsanlagen!,Benz GmbH Personaldienstleistungen,Weilheim an der Teck,2026-12-21,2026-12-24
 11119-5032906147-S,waiblingen_50km,Lager- und Transportarbeiter/in,Mitarbeiter/in Logistik & Warenversand (m/w/d) – bringen Sie Bewegung ins Lager!,Benz GmbH Personaldienstleistungen,Weilheim an der Teck,2026-12-21,2026-12-24
 11119-5032876679-S,waiblingen_50km,Maschinen- und Anlagenführer/in (ohne Angabe des Schwerpunkts),Produktionshelfer (m/w/d),DEKRA Arbeit GmbH,Bissingen an der Teck,2026-12-21,2026-12-24
@@ -75792,8 +75792,8 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 17560-b0b61c58efba472-S,waiblingen_50km,Industriemechaniker/in,Mitarbeiter Instandhaltung (m/w/d),AlphaConsult Premium KG,Pforzheim,2026-12-22,2026-12-23
 17560-b6a176db7edf41f-S,waiblingen_50km,Industriemechaniker/in,Mitarbeiter Instandhaltung (m/w/d),AlphaConsult Premium KG,Mühlacker,2026-12-22,2026-12-23
 17560-ec3e87ee0dff446-S,waiblingen_50km,Maschineneinrichter/in (spanlose Metallbearbeitung),Einrichter (m/w/d) für Stanzautomaten,AlphaConsult Premium KG,Pforzheim,2026-12-22,2026-12-24
-17560-a6df8b157edb4ce-S,waiblingen_50km,Oberflächenbeschichter/in,Oberflächenbeschichter - Galvanik (m/w/d),AlphaConsult Premium KG,Pforzheim,2026-12-22,2026-12-23
-17560-3c6fcb77acb5475-S,waiblingen_50km,Fachkraft - Metalltechnik - Konstruktionstechnik,Facharbeiter Metall (m/w/d),AlphaConsult Premium KG,Pforzheim,2026-12-22,2026-12-23
+17560-a6df8b157edb4ce-S,waiblingen_50km,Oberflächenbeschichter/in,Oberflächenbeschichter - Galvanik (m/w/d),AlphaConsult Premium KG,Pforzheim,2026-12-22,2026-12-24
+17560-3c6fcb77acb5475-S,waiblingen_50km,Fachkraft - Metalltechnik - Konstruktionstechnik,Facharbeiter Metall (m/w/d),AlphaConsult Premium KG,Pforzheim,2026-12-22,2026-12-24
 17560-2753653d17bd4cb-S,waiblingen_50km,Kraftfahrzeugmechaniker/in,KFZ-Mechaniker (m/w/d),AlphaConsult Premium KG,Pforzheim,2026-12-22,2026-12-23
 17560-f825d67a6dac4bd-S,waiblingen_50km,Elektroniker/in - Betriebstechnik,Elektroniker - Betriebstechnik (m/w/d),AlphaConsult Premium KG,Pforzheim,2026-12-22,2026-12-24
 17560-21e8ddbe2cf3487-S,waiblingen_50km,Helfer/in - Elektro,Elektrohelfer (m/w/d),AlphaConsult Premium KG,Pforzheim,2026-12-22,2026-12-24
@@ -76143,8 +76143,8 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 12908-065697791-S,waiblingen_50km,Softwareentwickler/in,Business Analyst und Softwareentwickler (m/w/d),FairNetz GmbH,Reutlingen,2026-12-22,2026-12-24
 10000-1209125608-S,waiblingen_50km,Verfahrensmechaniker/in - Beschichtungstechnik,Pulverbeschichter / Pulverlackierer (m/w/d),Adelhelm Kunststoffbesch. GmbH,Eningen unter Achalm,2026-12-22,2026-12-24
 10000-1209125138-S,waiblingen_50km,Helfer/in - Metalloberflächenbearbeitung,Produktionsmitarbeiter (m/w/d) – Oberflächenbeschichtung,Adelhelm Kunststoffbesch. GmbH,Eningen unter Achalm,2026-12-22,2026-12-24
-20924-HD233BVU883H6H18-S,waiblingen_50km,Helfer/in - Elektro,Elektrohelfer(m/w/d),second Personalmanagement GmbH,Schwäbisch Hall,2026-12-22,2026-12-23
-11081-XNBXB7ZB1VMG5MZL-S,waiblingen_50km,Helfer/in - Metallbau,"Produktionsmitarbeiter (m/w/d) 15,90 €/h",MANPOWER GmbH & Co. KG,Schwäbisch Hall,2026-12-22,2026-12-23
+20924-HD233BVU883H6H18-S,waiblingen_50km,Helfer/in - Elektro,Elektrohelfer(m/w/d),second Personalmanagement GmbH,Schwäbisch Hall,2026-12-22,2026-12-24
+11081-XNBXB7ZB1VMG5MZL-S,waiblingen_50km,Helfer/in - Metallbau,"Produktionsmitarbeiter (m/w/d) 15,90 €/h",MANPOWER GmbH & Co. KG,Schwäbisch Hall,2026-12-22,2026-12-24
 10001-1004193791-S,waiblingen_50km,Kaufmann/-frau - Büromanagement,Assistent Indizieren (m/w/d) in Vollzeit / Teilzeit,Schwäbisch Hall Facility Management GmbH,Schwäbisch Hall,2026-12-22,2026-12-24
 12117-YF-56477-YF-S,waiblingen_50km,Kaufmännische Fachkraft,Sachbearbeiter Ausbildungsförderung in Teilzeit (m/w/d),Landratsamt Schwäbisch Hall,Schwäbisch Hall,2026-12-22,2026-12-24
 12117-YF-56478-YF-S,waiblingen_50km,Bau- und Projektkaufmann/-frau,Sachbearbeiter Baurecht in Teilzeit (m/w/d),Landratsamt Schwäbisch Hall,Schwäbisch Hall,2026-12-22,2026-12-24
@@ -76658,7 +76658,7 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 10001-1004200022-S,waiblingen_50km,Helfer/in - Metallbearbeitung,Produktionsmitarbeiter (m/w/d) gesucht!,conceptAS Gesellschaft für Personalüberlassung mbH Ludwigsburg,"Leonberg, Württemberg",2026-12-23,2026-12-24
 12787-275915221226-S,waiblingen_50km,Helfer/in - Verkauf,Warenverräumer (w/m/d) 3-6 Std./Wo. in 72631 Aichtal,dm-drogerie markt GmbH + Co.KG,Aichtal,2026-12-23,2026-12-24
 10001-1004203428-S,waiblingen_50km,Bürogehilf(e/in),MINIJOB Telefonist/in für Akquise im Vertrieb (m/w/d),STL Xpress Inh. Jan Wunderlich,Bönnigheim,2026-12-23,2026-12-24
-12908-065699395-S,waiblingen_50km,Bauabrechner/in,Kalkulator:in Elektrotechnik und Energiesysteme (m/w/d),HUMMEL SYSTEMHAUS GMBH,Nürtingen,2026-12-23,2026-12-23
+12908-065699395-S,waiblingen_50km,Bauabrechner/in,Kalkulator:in Elektrotechnik und Energiesysteme (m/w/d),HUMMEL SYSTEMHAUS GMBH,Nürtingen,2026-12-23,2026-12-24
 12521-1ERV1V1J6SIAQGHJ-S,waiblingen_50km,Maschinen- und Anlagenführer/in (ohne Angabe des Schwerpunkts),Maschinenbediener (m/w/d),hsi personaldienste hart & schenk GmbH,Nürtingen,2026-12-23,2026-12-24
 10001-1004203289-S,waiblingen_50km,Industriemechaniker/in,Qualitätsprüfer (m/w/d),W+P JobPartner GmbH,Nürtingen,2026-12-23,2026-12-24
 12521-KRIQHO2INTONV087-S,waiblingen_50km,Tischler/in,Schreiner (m/w/d),hsi personaldienste hart & schenk GmbH,Nürtingen,2026-12-23,2026-12-24
@@ -76898,7 +76898,7 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 18989-984537148-S,waiblingen_50km,Steuerberater/in,Manager Tax Tech- und Prozessberatung (w/m/d),PricewaterhouseCoopers GmbH WPG,Stuttgart,2026-12-24,2026-12-24
 18989-984537135-S,waiblingen_50km,Betriebswirt/in (Hochschule) - Steuern und Prüfungswesen,Consultant Tax Real Estate (w/m/d),PricewaterhouseCoopers GmbH WPG,Stuttgart,2026-12-24,2026-12-24
 18989-984296568-S,waiblingen_50km,Mergers-and-Acquisitions-Specialist,Manager M&A / Mergers & Acquisitions (w/m/d),PricewaterhouseCoopers GmbH WPG,Stuttgart,2026-12-24,2026-12-24
-13552-VM5ZB1N2T3RSLYT8-S,waiblingen_50km,Software-Architect,Systemingenieur für Emissionsauswertesysteme (m/w/d) Süddeutschland,N.O.C Engineering GmbH,Korntal-Münchingen,2026-12-24,2026-12-24
+13552-VM5ZB1N2T3RSLYT8-S,waiblingen_50km,Software-Architect,Systemingenieur für Emissionsauswertesysteme (m/w/d) Süddeutschland,N.O.C Engineering GmbH,"Ludwigsburg, Württemberg",2026-12-24,2026-12-24
 12122-991917714-S,waiblingen_50km,"Helfer/in - Maschinenbau, Betriebstechnik",Maschinenbediener (m/w/d),persona service AG & Co. KG Niederlassung Esslingen,Plochingen,2026-12-24,2026-12-24
 11119-5034310419-S,waiblingen_50km,Industriemechaniker/in,Industriemechaniker (m/w/d),DEKRA Arbeit GmbH,"Schorndorf, Württemberg",2026-12-24,2026-12-24
 12951-297366b0-90a5-4701--S,waiblingen_50km,Assistent/in - Produktionsleitung,Portfoliomanager Energiebeschaffung (m/w/d),Stadtwerke Bietigheim-Bissingen,Bietigheim-Bissingen,2026-12-24,2026-12-24
@@ -76989,3 +76989,79 @@ Haftetikettendruckerei",HED GmbH Haftetikettendruck,Bietigheim-Bissingen,2026-10
 13552-6JDZXD004GRAI8NB-S,waiblingen_50km,Industrieelektriker/in - Geräte und Systeme,Elektroniker mit Schwerpunkt Schaltschrankbau/Elektrifizierung/Inbetriebnahme (m/w/d),N.O.C Engineering GmbH,"Bretten, Baden",2026-12-24,2026-12-24
 19632-0IF7J4BGGJPZXMQD-S,waiblingen_50km,Helfer/in - Metallbearbeitung,Metallschleifer / Metallbearbeiter (m/w/d),PLSH Personal-Logistik-Service Heilbronn GmbH,"Bretten, Baden",2026-12-24,2026-12-24
 10001-1004186366-S,waiblingen_50km,Maler/in und Lackierer/in - Maler/in,Mitarbeiter (m/w/d) für den Bauhof,Gemeinde Untermünkheim,Untermünkheim,2026-12-24,2026-12-24
+11119-5034331189-S,waiblingen_50km,Gabelstaplerfahrer/in,Staplerfahrer / Lagerist (m/w/d) (Kopie),K-Plus Personalmanagement GmbH,Stuttgart,2026-12-24,2026-12-24
+11119-5034330707-S,waiblingen_50km,Helfer/in - Elektro,Produktionsmitarbeiterinnen (m/w/d) Kabelkonfektion / Löten / Kleinteilmontage / Tagschicht,K-Plus Personalmanagement GmbH,"Ludwigsburg, Württemberg",2026-12-24,2026-12-24
+13552-E98I1J6UZVCVEKWJ-S,waiblingen_50km,Industriemechaniker/in,Industriemechaniker (m/w/d) im Bereich Rohrfertigung,N.O.C Engineering GmbH,"Ludwigsburg, Württemberg",2026-12-24,2026-12-24
+14456-k11173.29333-S,waiblingen_50km,Bodenleger/in,Bodenleger Geselle (m/w/d),Heinrich Schmid GmbH & Co. KG,Stuttgart,2026-12-24,2026-12-24
+14456-k11173.29332-S,waiblingen_50km,Vorarbeiter/in - Bodenverlegung,Vorarbeiter Bodenbeläge (m/w/d),Heinrich Schmid GmbH & Co. KG,Stuttgart,2026-12-24,2026-12-24
+16185-T5LP08HDK7K9WNUK-S,waiblingen_50km,Gabelstaplerfahrer/in,"Staplerfahrer (m/w/d)  ab 17,50€/Std.",tempster GmbH,Stuttgart,2026-12-24,2026-12-24
+15297-a75rf2z6-S,waiblingen_50km,Systemelektroniker/in,IT-Systemelektroniker (m/w/d) - 241226-2-INI-DEU,BFI Informationssysteme GmbH,Stuttgart,2026-12-24,2026-12-24
+12982-JS-SAM28594469-S,waiblingen_50km,Einsatzleiter/in (Sicherheitsgewerbe),Teamleiter / Einsatzleiter (m/w/d) Sicherheitsdienst,Zanis Sicherheit UG,Stuttgart,2026-12-24,2026-12-24
+12982-JS-SAM28594459-S,waiblingen_50km,Sicherheitsmitarbeiter/in,Objektschutzmitarbeiter (m/w/d),Zanis Sicherheit UG,Stuttgart,2026-12-24,2026-12-24
+12982-JS-SAM28594453-S,waiblingen_50km,Detektiv/in,Kaufhausdetektiv (m/w/d),Zanis Sicherheit UG,Stuttgart,2026-12-24,2026-12-24
+16339-JS-BAX28594469-S,waiblingen_50km,Einsatzleiter/in (Sicherheitsgewerbe),Teamleiter / Einsatzleiter (m/w/d) Sicherheitsdienst,Zanis Sicherheit UG,Stuttgart,2026-12-24,2026-12-24
+16339-JS-BAX28594459-S,waiblingen_50km,Sicherheitsmitarbeiter/in,Objektschutzmitarbeiter (m/w/d),Zanis Sicherheit UG,Stuttgart,2026-12-24,2026-12-24
+16339-JS-BAX28594453-S,waiblingen_50km,Detektiv/in,Kaufhausdetektiv (m/w/d),Zanis Sicherheit UG,Stuttgart,2026-12-24,2026-12-24
+16938-4149_JB5329789-S,waiblingen_50km,Assistenzarzt/-ärztin,"Doppelapprobierter Assistenzarzt zur Weiterbildung in der Mund-, Kiefer- und Gesichtschirurgie (m/w/",Klinikum der Landeshauptstadt Stuttgart gKAöR,Stuttgart,2026-12-24,2026-12-24
+11973-c-654518-S,waiblingen_50km,Fachverkäufer/in - Lebensmittelhandwerk (Fleischerei),Wurst Fachverkäufer (m/w/d),Feinkost Böhm GmbH,Stuttgart,2026-12-24,2026-12-24
+14456-k11173.29334-S,waiblingen_50km,"Fliesen-, Platten- und Mosaikleger/in","Mosaik-, Platten- und Fliesenleger (m/w/d)",Heinrich Schmid GmbH & Co. KG,"Ludwigsburg, Württemberg",2026-12-24,2026-12-24
+14456-k11173.29331-S,waiblingen_50km,Gesundheitsberater/in,Referent Betriebliches Gesundheitsmanagement/Gesundheitsberatung (m/w/d),Heinrich Schmid GmbH & Co. KG,"Ludwigsburg, Württemberg",2026-12-24,2026-12-24
+13433-27ZFLDB6SB9WUIKX-S,waiblingen_50km,Ingenieur/in - Elektrotechnik,Fertigungsplaner/-in Montage (m/w/d),Da Vinci Engineering GmbH,Plochingen,2026-12-24,2026-12-24
+11081-W2KZVWW89GQ1HH6N-S,waiblingen_50km,Feinwerkmechaniker/in,"Industriemechaniker (m/w/d); Feinwerkmechaniker (m/w/d) Montage 23,00 €/h",MANPOWER GmbH & Co. KG,Ditzingen,2026-12-24,2026-12-24
+11081-04KBLO41PGEFDC9M-S,waiblingen_50km,Maschinen- und Anlagenführer/in (ohne Angabe des Schwerpunkts),"Maschinen- und Anlagenführer (m/w/d) Biegetechnik 23,00 €/h",MANPOWER GmbH & Co. KG,Ditzingen,2026-12-24,2026-12-24
+11081-ZYSFFD9GRI27O2PM-S,waiblingen_50km,Fachkraft - Lagerlogistik,"Mitarbeiter (m/w/d) Lager & Versand 19,50 €/h",MANPOWER GmbH & Co. KG,Ditzingen,2026-12-24,2026-12-24
+12759-JGUYKXI0GWQ2SXER-S,waiblingen_50km,Helfer/in - Metallbau,Helfer (m/w/d) Metallbau,A/S Logcare GmbH,Hochdorf bei Plochingen,2026-12-24,2026-12-24
+11119-5034330996-S,waiblingen_50km,"Helfer/in - Papier, Verpackung",Lagermitarbeiter/-in / Kommissionierer/-in / Verpacker/-in (m/w/d),K-Plus Personalmanagement GmbH,Oberstenfeld,2026-12-24,2026-12-24
+12929-RBX35VI0LKB71S30-S,waiblingen_50km,Maler/in und Lackierer/in - Maler/in,Pulverbeschichter (m/w/d),Bayer & Kastner GmbH Personaldienstleistungen,Wolfschlugen,2026-12-24,2026-12-24
+16185-PPYWUMF6A8BH1QAC-S,waiblingen_50km,Elektrofachkraft für festgelegte Tätigkeiten,Elektroinstallateur (m/w/d) für Sondermaschinenbau,tempster GmbH,Leinfelden-Echterdingen,2026-12-24,2026-12-24
+10001-1004204055-S,waiblingen_50km,"Anlagenmechaniker/in - Sanitär-, Heizungs- und Klimatechnik",Haustechniker (m/w/d) in Vollzeit,Ev. Landeskirche in Württem- berg - Tagungszentrum Bernhäuser Forst,Filderstadt,2026-12-24,2026-12-24
+20874-joblocal_308c21b7-6-S,waiblingen_50km,Lager- und Transportarbeiter/in,Warenverräumer (w/m/d) 3-6 Std./Wo. in 72631 Aichtal,dm-drogerie markt GmbH + Co. KG,Aichtal,2026-12-24,2026-12-24
+11119-5034330806-S,waiblingen_50km,Helfer/in - Metallbau,Produktionsmitarbeiter / Montierer (m/w/d) Metallbereich / 3-Schicht,K-Plus Personalmanagement GmbH,Kirchheim am Neckar,2026-12-24,2026-12-24
+20874-joblocal_9aa6c866-7-S,waiblingen_50km,Lager- und Transportarbeiter/in,Warenverräumer (w/m/d) 3 Std./Wo. in 71065 Sindelfingen,dm-drogerie markt GmbH + Co. KG,Sindelfingen,2026-12-24,2026-12-24
+20874-joblocal_282429b8-4-S,waiblingen_50km,Verkäufer/in,Verkäufer (w/m/d) 20 Std./Wo. in 71065 Sindelfingen,dm-drogerie markt GmbH + Co. KG,Sindelfingen,2026-12-24,2026-12-24
+16185-IW0WC09R897EG7FH-S,waiblingen_50km,Industriemechaniker/in,Industriemechaniker (m/w/d) Schwerpunkt Hydraulik,tempster GmbH,Böblingen,2026-12-24,2026-12-24
+16185-D5PEUPW21V4238BG-S,waiblingen_50km,Industriemechaniker/in,Industriemechaniker (m/w/d) Hydraulik,tempster GmbH,Böblingen,2026-12-24,2026-12-24
+10001-1004204125-S,waiblingen_50km,Fachverkäufer/in - Lebensmittelhandwerk (Bäckerei),Verkaufs-Aushilfe auf Minijob-Basis,VGC Backwaren GmbH & Co. KG,Böblingen,2026-12-24,2026-12-24
+10001-1004204123-S,waiblingen_50km,Verkäufer/in - Nahrungsmittelhandwerk,Verkaufstalente (m/w/d) in Teilzeit mit 15 bis 20 h/Woche,VGC Backwaren GmbH & Co. KG,Böblingen,2026-12-24,2026-12-24
+10001-1004204103-S,waiblingen_50km,Fachverkäufer/in - Lebensmittelhandwerk (Fleischerei),Mitarbeiter*in für Bedientheke auf Minijob-Basis (m/w/d),Verbrauchergenossenschaft Calw eG,Böblingen,2026-12-24,2026-12-24
+14471-27XXG5YDC3BEKNGJ-S,waiblingen_50km,Elektroniker/in - Betriebstechnik,Elektroniker für Betriebstechnik (m/w/d),Trio Personalmanagement GmbH,"Nordheim, Württemberg",2026-12-24,2026-12-24
+10001-1004204100-S,waiblingen_50km,Kaufmann/-frau - Einzelhandel,Mitarbeiter*in Kasse und Markt (m/w/d) auf Minijob-Basis,Verbrauchergenossenschaft Calw eG,Sindelfingen,2026-12-24,2026-12-24
+14471-QH5U7RZRYK7ASLQ4-S,waiblingen_50km,Helfer/in - Chemie- und Pharmatechnik,Helfer Galvanik mit Kranschein (m/w/d),Trio Personalmanagement GmbH,Güglingen,2026-12-24,2026-12-24
+14471-WYQCAXKH3D3A6NX4-S,waiblingen_50km,MAG-Schweißer/in,Handschweißer mit Krankschein (m/w/d),Trio Personalmanagement GmbH,Güglingen,2026-12-24,2026-12-24
+14471-JAYTIHNNUJG1UW93-S,waiblingen_50km,Montageleiter/in (Bau),Montagemitarbeiter (m/w/d),Trio Personalmanagement GmbH,Güglingen,2026-12-24,2026-12-24
+14471-02VOG6WVQ6TPVUQQ-S,waiblingen_50km,"Helfer/in - Lagerwirtschaft, Transport",Mitarbeiter Lager/Kommissionierer (m/w/d),Trio Personalmanagement GmbH,"Heilbronn, Neckar",2026-12-24,2026-12-24
+14225-644204e389928ce4-S,waiblingen_50km,Buchhalter/in,Teamleiter Finance & Controlling - HGB / Rechnungswesen (m/w/d),TSS Deutschland GmbH,"Metzingen, Württemberg",2026-12-24,2026-12-24
+14225-3721c52f9e63fb13-S,waiblingen_50km,Ingenieur/in - Elektrotechnik,Elektroingenieur (m/w/d),experimenta gGmbH,"Heilbronn, Neckar",2026-12-24,2026-12-24
+14471-NG4HX0PZ44SIE6IX-S,waiblingen_50km,Helfer/in - Metallbau,Metalloberflächenbearbeiter (m/w/d),Trio Personalmanagement GmbH,"Heilbronn, Neckar",2026-12-24,2026-12-24
+10001-1004204120-S,waiblingen_50km,Fachverkäufer/in - Lebensmittelhandwerk (Fleischerei),Mitarbeiter*in für Bedientheke in Teilzeit (m/w/d),Verbrauchergenossenschaft Calw eG,"Ehningen, Kreis Böblingen",2026-12-24,2026-12-24
+13552-M4UMTJACSCC5C96G-S,waiblingen_50km,Disponent/in - Lager,MATERIALDISPONENT (m/w/d),N.O.C Engineering GmbH,"Heilbronn, Neckar",2026-12-24,2026-12-24
+13552-BB14VSICAUD172RA-S,waiblingen_50km,Fachwirt/in - Industrie,FERTIGUNGSSTEUERER (m/w/d),N.O.C Engineering GmbH,"Heilbronn, Neckar",2026-12-24,2026-12-24
+13552-2KFUJDBOK49ZE3X7-S,waiblingen_50km,Leiter/in - Lagerwirtschaft,DISTRIBUTION MANAGER (m/w/d),N.O.C Engineering GmbH,"Heilbronn, Neckar",2026-12-24,2026-12-24
+13552-JIDR0S9Z770BBSGK-S,waiblingen_50km,Leiter/in - Produktion/Fertigung,SEGMENTLEITUNG  (m/w/d),N.O.C Engineering GmbH,"Heilbronn, Neckar",2026-12-24,2026-12-24
+14471-NQPIOMJRAP9VR8IK-S,waiblingen_50km,Personalreferent/in,Personalreferent / Personalsachbearbeiter (m/w/d) in der Entgeltabrechnung,Trio Personalmanagement GmbH,Mühlacker,2026-12-24,2026-12-24
+14471-P6VKSFKCRIQJO157-S,waiblingen_50km,Montierer/in,Montierer (m/w/d),Trio Personalmanagement GmbH,Leingarten,2026-12-24,2026-12-24
+14471-XW26YJ1576PKFTMA-S,waiblingen_50km,Gabelstaplerfahrer/in,Staplerfahrer(m/w/d),Trio Personalmanagement GmbH,"Schwaigern, Württemberg",2026-12-24,2026-12-24
+14471-LYA55EC7HPIETG00-S,waiblingen_50km,Löter/in,Löter (m/w/d),Trio Personalmanagement GmbH,Niefern-Öschelbronn,2026-12-24,2026-12-24
+14471-W0J4Q2MKZBT8YTB9-S,waiblingen_50km,Bürokaufmann/-frau,Industriekauffrau (m/w/d),Trio Personalmanagement GmbH,Niefern-Öschelbronn,2026-12-24,2026-12-24
+14471-O29WQM4HTU7XZGDH-S,waiblingen_50km,"Helfer/in - Kunststoff, Kautschuk",Produktionsmitarbeiter (m/w/d) in 3-Schicht,Trio Personalmanagement GmbH,Ötisheim,2026-12-24,2026-12-24
+14774-BB-567354-12683-547-S,waiblingen_50km,"Filialleiter/in, Verkaufsstellenleiter/in","Junior Store Manager (m/w/d), Trainee",Deichmann SE,Neckarsulm,2026-12-24,2026-12-24
+16185-CPAP8DUL9PBEEB3Q-S,waiblingen_50km,CAD-Fachkraft - Maschinenbau,Maschinenbediener (m/w/d),tempster GmbH,Nufringen,2026-12-24,2026-12-24
+16185-Z22POPFJ64U8LGRN-S,waiblingen_50km,"Helfer/in - Lagerwirtschaft, Transport",Lagermitarbeiter (m/w/d),tempster GmbH,Nufringen,2026-12-24,2026-12-24
+19639-k61758.2150-S,waiblingen_50km,Ergotherapeut/in,Ergotherapeut:in (m/w/d),Medischulen gGmbH,Tübingen,2026-12-24,2026-12-24
+15910-k55670.3914-S,waiblingen_50km,Automobil-Serviceberater/in,Serviceberater (m/w/d),Autohaus Kummich GmbH Bopfingen,Ammerbuch,2026-12-24,2026-12-24
+12054-GANPAEWUUUE0KCX9-S,waiblingen_50km,Werkzeugmechaniker/in,Werkzeugmechaniker (m/w/d),temPERSO Rummel & Glass GmbH Personaldienstleistungen,Öhringen,2026-12-24,2026-12-24
+15743-JLRCIBP5TCTX81U3-S,waiblingen_50km,Gebäudereiniger/in,Reinigungskraft (m/w/d) Minijob,SAAD Facility Management GmbH,Herrenberg im Gäu,2026-12-24,2026-12-24
+14340-504559636-S,waiblingen_50km,"Helfer/in - Kurier-, Zustell- und Postdienstleistungen",Postbote für Pakete und Briefe (m/w/d),DHL AG Zentrale,Bad Friedrichshall,2026-12-24,2026-12-24
+14471-ZAZFPM9QZ04D20JO-S,waiblingen_50km,Zerspanungsmechaniker/in,Zerspannungsmechaniker (m/w/d) – Fachrichtung Drehen,Trio Personalmanagement GmbH,Knittlingen,2026-12-24,2026-12-24
+15743-WACL8GDOQ8H1ZADW-S,waiblingen_50km,Gebäudereiniger/in,Reinigungskraft (m/w/d) Minijob,SAAD Facility Management GmbH,Tübingen,2026-12-24,2026-12-24
+18825-YRPYL4QLPI718RSI-S,waiblingen_50km,WIG-Schweißer/in,WIG-Schweißer (m/w/d),Kraichgau Personal GmbH,Oberderdingen,2026-12-24,2026-12-24
+10001-1004204134-S,waiblingen_50km,Helfer/in - Reinigung,Reinigungskraft (m/w/d) vormittags & abends auf Minijob-Basis in Oberderdingen gesucht,E.K. Gebäudeservice,Knittlingen,2026-12-24,2026-12-24
+10001-1004204137-S,waiblingen_50km,Helfer/in - Reinigung,Reinigungskraft (m/w/d) – Minijob in 75015 Bretten,E.K. Gebäudeservice,Knittlingen,2026-12-24,2026-12-24
+10001-1004204130-S,waiblingen_50km,Helfer/in - Reinigung,Reinigungskraft (m/w/d) auf Minijob-Basis – Bretten,E.K. Gebäudeservice,Knittlingen,2026-12-24,2026-12-24
+12054-D89QY2FDH9UFAW9T-S,waiblingen_50km,Helfer/in - Elektro,Helfer (m/w/d) Elektro,temPERSO Rummel & Glass GmbH,"Heubach, Württemberg",2026-12-24,2026-12-24
+14471-0406GCLV4QP0FAUV-S,waiblingen_50km,Buchhalter/in,Sachbearbeiter Einkauf (m/w/d),Trio Personalmanagement GmbH,Pforzheim,2026-12-24,2026-12-24
+14471-KUREI0L9BKIRB9UT-S,waiblingen_50km,Bürokaufmann/-frau,Bürokauffrau (m/w/d),Trio Personalmanagement GmbH,Pforzheim,2026-12-24,2026-12-24
+14471-14AY5HN7SP8FVJOQ-S,waiblingen_50km,Finanzbuchhalter/in,Sachbearbeiter Lohn- und Finanzbuchhaltung  (m/w/d),Trio Personalmanagement GmbH,Pforzheim,2026-12-24,2026-12-24
+14471-068GPHA3M3895OPR-S,waiblingen_50km,Mechatroniker/in,Mechatroniker (m/w/d),Trio Personalmanagement GmbH,"Eisingen, Baden",2026-12-24,2026-12-24
+20874-joblocal_c0aa90e8-8-S,waiblingen_50km,Lager- und Transportarbeiter/in,Warenverräumer (w/m/d) 3-6 Std./Wo. in 89150 Laichingen,dm-drogerie markt GmbH + Co. KG,Laichingen,2026-12-24,2026-12-24
+18825-2134NS89EQ88N8MF-S,waiblingen_50km,Kaufmann/-frau - IT-System-Management,Kaufmann für IT-Systemmanagement (m/w/d),Kraichgau Personal GmbH,"Bretten, Baden",2026-12-24,2026-12-24
