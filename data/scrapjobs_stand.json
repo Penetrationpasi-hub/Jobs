@@ -1,17 +1,19 @@
 {
- "aktualisiert": "2026-12-24T06:18:48+00:00",
- "abgerufen": "2026-12-24",
- "quellen_gesamt": 162,
+ "aktualisiert": "2026-12-25T06:23:42+00:00",
+ "abgerufen": "2026-12-25",
+ "quellen_gesamt": 164,
  "erfolgreiche_quellen": [
   "absolut_personal",
   "alexander_stift",
   "amadeus_fire",
   "auto_0e8696c8173b8bd272",
   "auto_2e3c09de4d44b7d211",
+  "auto_3b878b1b454afdbe27",
   "auto_52cc0ef0542298311e",
   "auto_62eeb52a233f12e56b",
   "auto_6bf97723da40e3cb7f",
   "auto_89c604b8a3d142f3c2",
+  "auto_bbc56cbf0544a03d41",
   "auto_f1149357b549712549",
   "avanti",
   "awo_wuerttemberg",
@@ -27,7 +29,6 @@
   "caritas_stuttgart",
   "catalent",
   "daimler_truck",
-  "db_audiotechnik",
   "dekra_arbeit",
   "deutsche_bahn",
   "deutsche_post",
@@ -149,6 +150,6 @@
   "zfp_winnenden",
   "zvw"
  ],
- "quellen_ok": 145,
- "stellen": 14089
+ "quellen_ok": 146,
+ "stellen": 13806
 }
