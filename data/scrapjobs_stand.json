@@ -1,9 +1,11 @@
 {
- "aktualisiert": "2026-12-25T06:23:42+00:00",
- "abgerufen": "2026-12-25",
- "quellen_gesamt": 164,
+ "aktualisiert": "2026-12-26T05:23:44+00:00",
+ "abgerufen": "2026-12-26",
+ "quellen_gesamt": 166,
  "erfolgreiche_quellen": [
   "absolut_personal",
+  "alb_intern",
+  "aldi_sued",
   "alexander_stift",
   "amadeus_fire",
   "auto_0e8696c8173b8bd272",
@@ -24,11 +26,12 @@
   "betty_barclay",
   "blume2000",
   "bosch",
+  "brunold",
   "bskp_stuttgart",
   "burger_schloz",
+  "c_maurer",
   "caritas_stuttgart",
   "catalent",
-  "daimler_truck",
   "dekra_arbeit",
   "deutsche_bahn",
   "deutsche_post",
@@ -54,7 +57,6 @@
   "gpm",
   "hahn_automobile",
   "harro_hoefliger",
-  "hays",
   "hdm_stuttgart",
   "hft_stuttgart",
   "hornbach",
@@ -65,6 +67,7 @@
   "ik_hofmann",
   "impact",
   "iss_de",
+  "jobs_bb",
   "jobs_ludwigsburg",
   "judo",
   "kaercher",
@@ -95,6 +98,7 @@
   "penny",
   "persona",
   "peter_hahn",
+  "pfisterer",
   "ph_ludwigsburg",
   "porsche",
   "prognum",
@@ -150,6 +154,6 @@
   "zfp_winnenden",
   "zvw"
  ],
- "quellen_ok": 146,
- "stellen": 13806
+ "quellen_ok": 150,
+ "stellen": 13971
 }
