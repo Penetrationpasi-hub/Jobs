@@ -25,7 +25,7 @@ BA,Aspach bei Backnang,47,innerhalb,16.14
 BA,Asperg,248,innerhalb,15.55
 BA,Auenwald,31,innerhalb,17.5
 BA,Bachhagel,14,ausserhalb,76.93
-BA,Backnang,1398,innerhalb,15.54
+BA,Backnang,1400,innerhalb,15.54
 BA,Bad Boll,7,innerhalb,30.23
 BA,Bad Ditzenbach,2,innerhalb,39.31
 BA,Bad Friedrichshall,77,innerhalb,45.31
@@ -81,14 +81,14 @@ BA,Ebersbach an der Fils,215,innerhalb,19.95
 BA,"Eberstadt, Württemberg",2,innerhalb,38.69
 BA,Ederheim,7,ausserhalb,84.22
 BA,"Ehningen, Kreis Böblingen",12,innerhalb,33.61
-BA,"Eisingen, Baden",12,innerhalb,49.27
+BA,"Eisingen, Baden",13,innerhalb,49.27
 BA,Eislingen/Fils,76,innerhalb,32.09
 BA,"Ellenberg, Württemberg",1,ausserhalb,68.89
 BA,"Ellhofen, Württemberg",75,innerhalb,34.95
 BA,Ellwangen (Jagst),825,ausserhalb,62.95
 BA,Engelsbrand,6,innerhalb,48.78
 BA,Eningen unter Achalm,49,innerhalb,38.64
-BA,Eppingen,84,innerhalb,44.86
+BA,Eppingen,85,innerhalb,44.86
 BA,Erdmannhausen,111,innerhalb,12.34
 BA,Erkenbrechtsweiler,5,innerhalb,31.82
 BA,Erligheim,34,innerhalb,26.52
@@ -136,7 +136,7 @@ BA,Güglingen,48,innerhalb,34.72
 BA,Hardthausen am Kocher,33,innerhalb,47.69
 BA,"Hattenhofen, Württemberg",21,innerhalb,26.43
 BA,Heidenheim an der Brenz,1767,ausserhalb,62.85
-BA,"Heilbronn, Neckar",951,innerhalb,37.5
+BA,"Heilbronn, Neckar",952,innerhalb,37.5
 BA,Heimsheim,31,innerhalb,33.0
 BA,"Hemmingen, Württemberg",121,innerhalb,21.06
 BA,Herbrechtingen,337,ausserhalb,67.26
@@ -166,7 +166,7 @@ BA,Kirchberg an der Murr,110,innerhalb,12.43
 BA,Kirchentellinsfurt,29,innerhalb,35.52
 BA,Kirchheim am Neckar,119,innerhalb,26.85
 BA,Kirchheim am Ries,3,ausserhalb,79.47
-BA,Kirchheim unter Teck,971,innerhalb,22.97
+BA,Kirchheim unter Teck,972,innerhalb,22.97
 BA,Knittlingen,42,innerhalb,46.19
 BA,"Korb, Remstal",126,innerhalb,3.58
 BA,Korntal-Münchingen,347,innerhalb,14.72
@@ -183,7 +183,7 @@ BA,Lauffen am Neckar,75,innerhalb,29.55
 BA,Lauterstein,21,innerhalb,42.45
 BA,Lehrensteinsfeld,11,innerhalb,33.22
 BA,Leinfelden-Echterdingen,719,innerhalb,18.83
-BA,Leingarten,141,innerhalb,37.83
+BA,Leingarten,143,innerhalb,37.83
 BA,Leinzell,3,innerhalb,41.11
 BA,"Lenningen, Württemberg",8,innerhalb,32.42
 BA,"Leonberg, Württemberg",580,innerhalb,22.24
@@ -224,7 +224,7 @@ BA,Neckartenzlingen,71,innerhalb,27.63
 BA,Neckarwestheim,67,innerhalb,25.58
 BA,"Nehren, Württemberg",13,innerhalb,48.17
 BA,Neidlingen,2,innerhalb,33.57
-BA,"Nellingen, Alb",9,innerhalb,47.48
+BA,"Nellingen, Alb",10,innerhalb,47.48
 BA,Neresheim,218,ausserhalb,74.77
 BA,Neu Asbach,1,ausserhalb,183.54
 BA,Neubulach,1,innerhalb,49.32
@@ -238,7 +238,7 @@ BA,"Nordheim, Württemberg",14,innerhalb,33.66
 BA,Notzingen,15,innerhalb,20.72
 BA,Nufringen,47,innerhalb,39.02
 BA,Nördlingen,773,ausserhalb,85.82
-BA,Nürtingen,952,innerhalb,23.07
+BA,Nürtingen,953,innerhalb,23.07
 BA,Oberboihingen,33,innerhalb,20.61
 BA,Oberderdingen,54,innerhalb,45.58
 BA,Obere Rauhmühle,2,unklar,
@@ -276,10 +276,10 @@ BA,Riederich,51,innerhalb,30.46
 BA,Riesbürg,27,ausserhalb,81.76
 BA,"Rosenberg, Württemberg",124,ausserhalb,56.08
 BA,"Rosengarten, Württemberg",110,innerhalb,39.53
-BA,Rottenburg am Neckar,12,innerhalb,47.57
+BA,Rottenburg am Neckar,14,innerhalb,47.57
 BA,"Rudersberg, Württemberg",137,innerhalb,16.64
 BA,Ruppertshofen bei Schwäbisch Gmünd,18,innerhalb,36.91
-BA,Rutesheim,70,innerhalb,27.3
+BA,Rutesheim,72,innerhalb,27.3
 BA,Römerstein,11,innerhalb,40.12
 BA,"Sachsenheim, Württemberg",141,innerhalb,22.77
 BA,"Salach, Württemberg",43,innerhalb,34.56
@@ -307,13 +307,13 @@ BA,Steinheim an der Murr,107,innerhalb,14.82
 BA,Steinächle,1,unklar,
 BA,Sternenfels,51,innerhalb,41.83
 BA,Stimpfach,186,ausserhalb,62.15
-BA,Stuttgart,19048,innerhalb,15.34
+BA,Stuttgart,19051,innerhalb,15.34
 BA,Stödtlen,6,ausserhalb,74.25
 BA,Sulzbach an der Murr,148,innerhalb,23.25
 BA,Sulzbach-Laufen,83,innerhalb,41.77
 BA,"Sulzfeld, Baden",7,innerhalb,45.25
 BA,"Syrgenstein, Schwaben",17,ausserhalb,75.3
-BA,Süßen,28,innerhalb,36.4
+BA,Süßen,29,innerhalb,36.4
 BA,"Talheim, Neckar",87,innerhalb,29.32
 BA,Tamm,126,innerhalb,17.62
 BA,"Tannhausen bei Ellwangen, Jagst",7,ausserhalb,78.08
@@ -342,7 +342,7 @@ BA,Wannweil,22,innerhalb,37.17
 BA,Weil der Stadt,49,innerhalb,33.85
 BA,Weil im Schönbuch,32,innerhalb,29.8
 BA,Weilheim an der Teck,75,innerhalb,29.05
-BA,Weinsberg,60,innerhalb,35.52
+BA,Weinsberg,61,innerhalb,35.52
 BA,Weinstadt,612,innerhalb,5.16
 BA,Weissach im Tal,69,innerhalb,15.99
 BA,"Weissach, Württemberg",96,innerhalb,28.45
@@ -370,7 +370,7 @@ BA,Zell unter Aichelberg,19,innerhalb,27.68
 BA,Ziertheim,4,ausserhalb,81.85
 BA,"Zweiflingen, Württemberg",1,innerhalb,49.39
 BA,Zöschingen,13,ausserhalb,76.03
-BA,Öhringen,207,innerhalb,43.05
+BA,Öhringen,210,innerhalb,43.05
 BA,Ölbronn-Dürrn,7,innerhalb,44.01
 BA,Ötisheim,18,innerhalb,40.59
 Karriereseite,,39,unklar,
