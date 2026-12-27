@@ -1,9 +1,10 @@
 {
- "aktualisiert": "2026-12-26T05:23:44+00:00",
- "abgerufen": "2026-12-26",
- "quellen_gesamt": 166,
+ "aktualisiert": "2026-12-27T05:28:37+00:00",
+ "abgerufen": "2026-12-27",
+ "quellen_gesamt": 168,
  "erfolgreiche_quellen": [
   "absolut_personal",
+  "airbus",
   "alb_intern",
   "aldi_sued",
   "alexander_stift",
@@ -14,8 +15,10 @@
   "auto_52cc0ef0542298311e",
   "auto_62eeb52a233f12e56b",
   "auto_6bf97723da40e3cb7f",
+  "auto_7daa69b1f5487e7a70",
   "auto_89c604b8a3d142f3c2",
   "auto_bbc56cbf0544a03d41",
+  "auto_dbeed9dabd5befe3bc",
   "auto_f1149357b549712549",
   "avanti",
   "awo_wuerttemberg",
@@ -32,6 +35,8 @@
   "c_maurer",
   "caritas_stuttgart",
   "catalent",
+  "daimler_truck",
+  "db_audiotechnik",
   "dekra_arbeit",
   "deutsche_bahn",
   "deutsche_post",
@@ -57,6 +62,7 @@
   "gpm",
   "hahn_automobile",
   "harro_hoefliger",
+  "hays",
   "hdm_stuttgart",
   "hft_stuttgart",
   "hornbach",
@@ -69,6 +75,7 @@
   "iss_de",
   "jobs_bb",
   "jobs_ludwigsburg",
+  "johanniter",
   "judo",
   "kaercher",
   "kaufland",
@@ -89,6 +96,7 @@
   "mahle",
   "manpower",
   "marienhospital_stuttgart",
+  "mercedes_benz",
   "mulfinger",
   "murrelektronik",
   "netze_bw",
@@ -154,6 +162,6 @@
   "zfp_winnenden",
   "zvw"
  ],
- "quellen_ok": 150,
- "stellen": 13971
+ "quellen_ok": 158,
+ "stellen": 13901
 }
