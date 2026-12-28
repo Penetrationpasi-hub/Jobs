@@ -1,5 +1,118 @@
 [
   {
+    "week": "2026-W52",
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "metrics": [
+      [
+        "Offene Stellen",
+        22849,
+        null
+      ],
+      [
+        "Neu erfasst",
+        5315,
+        null
+      ],
+      [
+        "Arbeitgeber",
+        3229,
+        null
+      ]
+    ],
+    "groups": [
+      [
+        "Handel",
+        3951,
+        null
+      ],
+      [
+        "Fertigungstechnik",
+        3618,
+        null
+      ],
+      [
+        "Verkehr & Logistik",
+        2366,
+        null
+      ],
+      [
+        "Gesundheit",
+        2218,
+        null
+      ],
+      [
+        "Fertigung",
+        2123,
+        null
+      ]
+    ],
+    "skills": [
+      [
+        "CNC",
+        419
+      ],
+      [
+        "SAP",
+        216
+      ],
+      [
+        "Staplerschein",
+        67
+      ],
+      [
+        "Englisch",
+        2
+      ],
+      [
+        "Führerschein B",
+        1
+      ]
+    ],
+    "forms": [
+      [
+        "Vollzeit",
+        468
+      ],
+      [
+        "Teilzeit",
+        1392
+      ],
+      [
+        "Minijob",
+        228
+      ],
+      [
+        "Ausbildung",
+        1421
+      ],
+      [
+        "Praktikum",
+        352
+      ]
+    ],
+    "hints": [
+      "Für die Vermittlung zuerst Handel prüfen (3951 beobachtete Stellen).",
+      "CNC in 419 Anzeigen erwähnt. Im Gespräch klären, ob ein Nachweis vorliegt."
+    ],
+    "app": null,
+    "exchange": 0,
+    "gapJobs": 0,
+    "calls": null,
+    "saved": null,
+    "cost": 0.0,
+    "fill": "Keine Nachsuche",
+    "days": 7,
+    "sources": "158/168",
+    "lost": [],
+    "failed": 7,
+    "runs": 7,
+    "comparison": false,
+    "exact": true,
+    "sample": 26000,
+    "updated": "2026-12-28T09:48+01:00"
+  },
+  {
     "week": "2026-W51",
     "start": "2026-12-14",
     "end": "2026-12-20",

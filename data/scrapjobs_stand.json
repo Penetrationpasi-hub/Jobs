@@ -1,7 +1,7 @@
 {
- "aktualisiert": "2026-12-27T05:28:37+00:00",
- "abgerufen": "2026-12-27",
- "quellen_gesamt": 168,
+ "aktualisiert": "2026-12-28T05:26:11+00:00",
+ "abgerufen": "2026-12-28",
+ "quellen_gesamt": 172,
  "erfolgreiche_quellen": [
   "absolut_personal",
   "airbus",
@@ -17,9 +17,13 @@
   "auto_6bf97723da40e3cb7f",
   "auto_7daa69b1f5487e7a70",
   "auto_89c604b8a3d142f3c2",
+  "auto_8a103cd70e498bd529",
+  "auto_93b7b67ff1be98f461",
   "auto_bbc56cbf0544a03d41",
+  "auto_c4c0d59e59336c50be",
   "auto_dbeed9dabd5befe3bc",
   "auto_f1149357b549712549",
+  "auto_f6c950c5b26f4eff1f",
   "avanti",
   "awo_wuerttemberg",
   "awrm",
@@ -73,7 +77,6 @@
   "ik_hofmann",
   "impact",
   "iss_de",
-  "jobs_bb",
   "jobs_ludwigsburg",
   "johanniter",
   "judo",
@@ -96,7 +99,6 @@
   "mahle",
   "manpower",
   "marienhospital_stuttgart",
-  "mercedes_benz",
   "mulfinger",
   "murrelektronik",
   "netze_bw",
@@ -149,6 +151,7 @@
   "swr",
   "syntegon",
   "tempton",
+  "tesat",
   "timepartner",
   "toom",
   "trabajo",
@@ -162,6 +165,6 @@
   "zfp_winnenden",
   "zvw"
  ],
- "quellen_ok": 158,
- "stellen": 13901
+ "quellen_ok": 161,
+ "stellen": 13902
 }
