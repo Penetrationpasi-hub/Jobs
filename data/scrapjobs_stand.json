@@ -1,7 +1,7 @@
 {
- "aktualisiert": "2026-12-29T05:30:41+00:00",
- "abgerufen": "2026-12-29",
- "quellen_gesamt": 174,
+ "aktualisiert": "2026-12-30T05:32:32+00:00",
+ "abgerufen": "2026-12-30",
+ "quellen_gesamt": 175,
  "erfolgreiche_quellen": [
   "absolut_personal",
   "alb_intern",
@@ -10,6 +10,7 @@
   "amadeus_fire",
   "auto_030c2113e7315b6a96",
   "auto_0e8696c8173b8bd272",
+  "auto_21db7427ee9b2dc17d",
   "auto_2b291f6885ddb3b714",
   "auto_2e3c09de4d44b7d211",
   "auto_3b878b1b454afdbe27",
@@ -100,8 +101,10 @@
   "mahle",
   "manpower",
   "marienhospital_stuttgart",
+  "mercedes_benz",
   "mulfinger",
   "murrelektronik",
+  "neckarfils_jobs",
   "netze_bw",
   "nikolauspflege",
   "orizon",
@@ -111,6 +114,7 @@
   "peter_hahn",
   "pfisterer",
   "ph_ludwigsburg",
+  "porsche",
   "prognum",
   "randstad",
   "rems",
@@ -165,6 +169,6 @@
   "zfp_winnenden",
   "zvw"
  ],
- "quellen_ok": 161,
- "stellen": 13936
+ "quellen_ok": 165,
+ "stellen": 13990
 }
