@@ -1,7 +1,7 @@
 {
- "aktualisiert": "2026-12-31T05:34:30+00:00",
- "abgerufen": "2026-12-31",
- "quellen_gesamt": 182,
+ "aktualisiert": "2027-01-01T05:40:18+00:00",
+ "abgerufen": "2027-01-01",
+ "quellen_gesamt": 184,
  "erfolgreiche_quellen": [
   "absolut_personal",
   "airbus",
@@ -10,9 +10,11 @@
   "alexander_stift",
   "amadeus_fire",
   "auto_030c2113e7315b6a96",
+  "auto_06860268e060eb72c3",
   "auto_0cd0bde7af284f5e09",
   "auto_0ce4d46a846531a3f9",
   "auto_0e8696c8173b8bd272",
+  "auto_10b492d813abfc0ced",
   "auto_21db7427ee9b2dc17d",
   "auto_2b291f6885ddb3b714",
   "auto_2e3c09de4d44b7d211",
@@ -49,6 +51,7 @@
   "c_maurer",
   "caritas_stuttgart",
   "catalent",
+  "db_audiotechnik",
   "dekra_arbeit",
   "deutsche_bahn",
   "deutsche_post",
@@ -85,7 +88,6 @@
   "ik_hofmann",
   "impact",
   "iss_de",
-  "jobs_bb",
   "jobs_ludwigsburg",
   "johanniter",
   "judo",
@@ -108,7 +110,6 @@
   "mahle",
   "manpower",
   "marienhospital_stuttgart",
-  "mercedes_benz",
   "mulfinger",
   "murrelektronik",
   "neckarfils_jobs",
@@ -176,6 +177,6 @@
   "zfp_winnenden",
   "zvw"
  ],
- "quellen_ok": 172,
- "stellen": 14074
+ "quellen_ok": 173,
+ "stellen": 13909
 }
