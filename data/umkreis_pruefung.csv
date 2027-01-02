@@ -5,7 +5,7 @@ BA,Abstatt,129,innerhalb,26.29
 BA,Abtsgmünd,316,ausserhalb,50.61
 BA,"Adelberg, Württemberg",40,innerhalb,22.18
 BA,Adelmannsfelden,13,ausserhalb,52.13
-BA,"Affalterbach, Württemberg",191,innerhalb,10.05
+BA,"Affalterbach, Württemberg",192,innerhalb,10.05
 BA,"Aichelberg, Kreis Göppingen",10,innerhalb,28.42
 BA,Aichtal,53,innerhalb,22.44
 BA,"Aichwald, Schurw",116,innerhalb,10.49
@@ -84,7 +84,7 @@ BA,"Ehningen, Kreis Böblingen",17,innerhalb,33.61
 BA,"Eisingen, Baden",13,innerhalb,49.27
 BA,Eislingen/Fils,82,innerhalb,32.09
 BA,"Ellenberg, Württemberg",1,ausserhalb,68.89
-BA,"Ellhofen, Württemberg",75,innerhalb,34.95
+BA,"Ellhofen, Württemberg",78,innerhalb,34.95
 BA,Ellwangen (Jagst),825,ausserhalb,62.95
 BA,Engelsbrand,6,innerhalb,48.78
 BA,Eningen unter Achalm,55,innerhalb,38.64
@@ -192,7 +192,7 @@ BA,"Leutenbach, Württemberg",103,innerhalb,8.32
 BA,"Lichtenstein, Württemberg",19,innerhalb,43.93
 BA,"Lichtenwald, Württemberg",16,innerhalb,15.28
 BA,"Lorch, Württemberg",280,innerhalb,27.72
-BA,"Ludwigsburg, Württemberg",3271,innerhalb,13.15
+BA,"Ludwigsburg, Württemberg",3272,innerhalb,13.15
 BA,Löchgau,38,innerhalb,24.45
 BA,"Löwenstein, Württemberg",75,innerhalb,29.63
 BA,Magstadt,97,innerhalb,27.41
@@ -230,9 +230,9 @@ BA,Neresheim,218,ausserhalb,74.77
 BA,Neu Asbach,1,ausserhalb,183.54
 BA,Neubulach,1,innerhalb,49.32
 BA,Neuenstadt am Kocher,103,innerhalb,44.78
-BA,"Neuenstein, Württemberg",12,innerhalb,45.66
+BA,"Neuenstein, Württemberg",13,innerhalb,45.66
 BA,Neuffen,7,innerhalb,31.19
-BA,Neuhausen auf den Fildern,383,innerhalb,16.76
+BA,Neuhausen auf den Fildern,384,innerhalb,16.76
 BA,Neuler,37,ausserhalb,56.04
 BA,Niefern-Öschelbronn,36,innerhalb,40.1
 BA,"Nordheim, Württemberg",15,innerhalb,33.66
@@ -298,7 +298,7 @@ BA,Schwäbisch Hall,527,innerhalb,43.75
 BA,"Schönaich, Württemberg",77,innerhalb,26.95
 BA,Sersheim,86,innerhalb,26.51
 BA,Simmozheim,1,innerhalb,38.08
-BA,Sindelfingen,1112,innerhalb,28.54
+BA,Sindelfingen,1117,innerhalb,28.54
 BA,Sperrhof,2,unklar,
 BA,"Spiegelberg, Württemberg",4,innerhalb,24.99
 BA,Spraitbach,35,innerhalb,33.05
@@ -308,7 +308,7 @@ BA,Steinheim an der Murr,110,innerhalb,14.82
 BA,Steinächle,1,unklar,
 BA,Sternenfels,63,innerhalb,41.83
 BA,Stimpfach,186,ausserhalb,62.15
-BA,Stuttgart,19378,innerhalb,15.34
+BA,Stuttgart,19379,innerhalb,15.34
 BA,Stödtlen,6,ausserhalb,74.25
 BA,Sulzbach an der Murr,151,innerhalb,23.25
 BA,Sulzbach-Laufen,87,innerhalb,41.77
@@ -340,8 +340,8 @@ BA,"Walheim, Württemberg",13,innerhalb,23.55
 BA,Wallerstein,67,ausserhalb,85.04
 BA,"Wangen, Kreis Göppingen",72,innerhalb,24.49
 BA,Wannweil,22,innerhalb,37.17
-BA,Weil der Stadt,52,innerhalb,33.85
-BA,Weil im Schönbuch,39,innerhalb,29.8
+BA,Weil der Stadt,53,innerhalb,33.85
+BA,Weil im Schönbuch,40,innerhalb,29.8
 BA,Weilheim an der Teck,86,innerhalb,29.05
 BA,Weinsberg,67,innerhalb,35.52
 BA,Weinstadt,623,innerhalb,5.16
